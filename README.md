@@ -7,7 +7,22 @@ It also has visual learning tools: flavor wheel, roast levels, barista queue, 3D
 - Live web version: https://vanler01.github.io/coffee-expert-agent/
 - UI languages: Thai, English, Chinese, Japanese, German, French, Italian
 
-## Run from source
+## Install on macOS
+
+Needs Python 3.10 or newer (`python3 --version`). If it is older, install Python from
+https://www.python.org/downloads/macos/ or run `brew install python`.
+
+```bash
+git clone https://github.com/Vanler01/CoffeeExpertAgent.git ~/CoffeeExpertAgent
+bash ~/CoffeeExpertAgent/เริ่มโปรแกรม-macOS.command
+```
+
+The first run sets up everything (about 1–2 minutes, ~80 MB) and opens the app.
+Next time, run only the second line. To update: `git -C ~/CoffeeExpertAgent pull`.
+To use the AI, put your key in `~/CoffeeExpertAgent/.env` (copy `.env.example`).
+Windows: double-click `เริ่มโปรแกรม-Windows.bat` instead.
+
+## Run from source (developers)
 
 Needs Python 3.13 and Node.js (for the web tests).
 

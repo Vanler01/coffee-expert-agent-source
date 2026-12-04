@@ -45,7 +45,7 @@ def main() -> int:
     if not exists:
         print(f"สร้าง repo สาธารณะ {REPO} (GitHub Pages ฟรีต้องเป็น public)")
         sh(["gh", "repo", "create", REPO, "--public",
-            "--description", "Coffee Expert Agent — เว็บเวอร์ชัน (PWA)"])
+            "--description", "Coffee Expert Agent — เว็บเวอร์ชัน (PWA) · source: github.com/Vanler01/CoffeeExpertAgent"])
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp) / "site"
         r = sh(["gh", "repo", "clone", REPO, str(work), "--", "--branch", branch], check=False)
