@@ -147,6 +147,9 @@ self.addEventListener("fetch", (e) => {{
 """
     (out / "sw.js").write_text(sw, encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
+    # open source (4 ธ.ค. 2569): repo เว็บมี license เดียวกับ source (github.com/Vanler01/CoffeeExpertAgent)
+    for f in ("LICENSE", "LICENSE-DATA", "THIRD_PARTY_NOTICES"):
+        shutil.copy2(ROOT / f, out / f)
 
     print("4/4 ตรวจ", flush=True)
     bad = [p.name for p in out.rglob("*") if p.suffix.lower() == ".md"]

@@ -18,7 +18,10 @@ cp .env.example .env        # add your own GEMINI_API_KEY (free at https://aistu
 .venv/bin/python check.py   # all tests, offline, no API calls (AI is mocked)
 ```
 
-Without an API key the app still answers everything it can from the local knowledge base.
+Without an API key the app still gives instant answers from the local knowledge base
+(ratios, temperatures, roast levels, origins…). Questions that need the AI ask you for a key.
+To try the AI flow without a key or quota, turn on **🧪 Test mode** in ⚙️ Settings (mock AI answers).
+On macOS, `pywebview` opens the app in its own window; elsewhere it opens in your browser.
 
 ## Project layout
 
