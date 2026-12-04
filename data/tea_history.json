@@ -1,0 +1,951 @@
+{
+ "_note": "Spread of tea as a graph. confidence: documented = supported by a source we fetched; traditional = legend/tradition; disputed = sources disagree or origin story contested. Thai tea history is poorly documented. See data/tea_quotes.json for supporting quotes.",
+ "nodes": [
+  {
+   "id": "shennong-legend",
+   "th": "ตำนานจักรพรรดิ Shennong ค้นพบชา",
+   "en": "Legend of Emperor Shennong",
+   "era": "ตำนาน ราว 2737 BCE",
+   "confidence": "traditional",
+   "summary_th": "ตำนานจีนเล่าว่าใบชาปลิวตกลงในน้ำต้มของจักรพรรดิ Shennong ราว 2737 ปีก่อนคริสตกาล เป็นตำนาน ไม่ใช่หลักฐานทางประวัติศาสตร์ ตำนานญี่ปุ่นยุคหลังเล่าว่าชาเกิดจากเปลือกตาของ Bodhidharma",
+   "summary_en": "Chinese legend says leaves blew into Emperor Shennong's boiled water around 2737 BCE. A legend, not historical evidence. A later Japanese legend says tea grew from Bodhidharma's eyelids.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea"
+   ],
+   "era_en": "Legend, c. 2737 BCE",
+   "emoji": "📜",
+   "short_th": "ตำนานเสินหนง",
+   "short_en": "Shennong legend",
+   "geo": {
+    "lat": 34.6,
+    "lon": 112.4,
+    "countries": [
+     "China"
+    ],
+    "place_th": "ภาคกลางของจีน (ตำนาน ไม่มีสถานที่จริง)",
+    "place_en": "Central China (legend, no real site)"
+   }
+  },
+  {
+   "id": "china-origin",
+   "th": "จีน/ต้นกำเนิดชา (หลักฐานฮั่นและงานเขียนยุคแรก)",
+   "en": "China and the botanical origin (Han evidence)",
+   "era": "ศตวรรษที่ 2 BCE (หลักฐานกายภาพ); 59 BCE (บันทึกต้มชา)",
+   "confidence": "documented",
+   "summary_th": "ต้นชามีถิ่นกำเนิดบริเวณรอยต่อตะวันตกเฉียงใต้ของจีน อินเดียตะวันออกเฉียงเหนือ และเมียนมาตอนเหนือ หลักฐานกายภาพที่เก่าที่สุดที่ทราบคือตัวอย่างชาจากสุสานจักรพรรดิ Jing แห่งฮั่น (พบปี 2016) บอกว่าราชสำนักฮั่นดื่มชาในศตวรรษที่ 2 BCE และสัญญาของ Wang Bao ปี 59 BCE เป็นการอ้างถึงการต้มชาที่เก่าที่สุดที่ทราบ",
+   "summary_en": "Tea originated around the borderlands of SW China, NE India and N Myanmar. The earliest physical evidence known is tea from Emperor Jing of Han's mausoleum (found 2016), showing Han emperors drank it by the 2nd century BCE; Wang Bao's 59 BCE contract is the first known reference to boiling tea.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://en.wikipedia.org/wiki/Tea"
+   ],
+   "era_en": "2nd century BCE (physical evidence); 59 BCE (record of brewing tea)",
+   "emoji": "🌱",
+   "short_th": "จีน บ้านเกิดชา",
+   "short_en": "China, birthplace of tea",
+   "geo": {
+    "lat": 24.5,
+    "lon": 101.0,
+    "countries": [
+     "China"
+    ],
+    "place_th": "ยูนนาน ตะวันตกเฉียงใต้ของจีน",
+    "place_en": "Yunnan, SW China"
+   }
+  },
+  {
+   "id": "china-tang",
+   "th": "จีนสมัยถัง: Lu Yu และ Cha Jing",
+   "en": "Tang China: Lu Yu and The Classic of Tea",
+   "era": "ค.ศ. 760–762",
+   "confidence": "documented",
+   "summary_th": "Lu Yu เขียน The Classic of Tea (Cha Jing) ระหว่างปี 760–762 ซึ่งเป็นตำราชาเล่มแรกที่ทราบของโลก ต้นฉบับหายไป ฉบับเก่าสุดที่เหลือมาจากสมัยหมิง ผงชาแบบ 'mo cha' ตีด้วยแปรงไม้ไผ่ในจีนสมัยซ่งเป็นต้นแบบที่ญี่ปุ่นรับไป",
+   "summary_en": "Lu Yu wrote The Classic of Tea between 760 and 762 CE, the first known tea monograph. His manuscript is lost; the earliest surviving editions are Ming. Song-dynasty 'mo cha' (powdered tea whisked with a bamboo whisk) is the style Japan inherited.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Classic_of_Tea",
+    "https://en.wikipedia.org/wiki/Matcha"
+   ],
+   "era_en": "760–762 CE",
+   "emoji": "📖",
+   "short_th": "ยุคถัง: ตำราชาของลู่อวี่",
+   "short_en": "Tang: Lu Yu's Classic",
+   "geo": {
+    "lat": 30.87,
+    "lon": 120.09,
+    "countries": [
+     "China"
+    ],
+    "place_th": "หูโจว ที่ลู่อวี่เขียนตำรา",
+    "place_en": "Huzhou, where Lu Yu wrote"
+   }
+  },
+  {
+   "id": "tea-horse-road",
+   "th": "ทิเบตและเส้นทางชา-ม้า",
+   "en": "Tibet and the Tea Horse Road",
+   "era": "ราชวงศ์ถัง–ซ่ง เป็นต้นมา",
+   "confidence": "documented",
+   "summary_th": "เส้นทางคาราวานในภูเขาซื่อชวน ยูนนาน และทิเบต ใช้แลกเปลี่ยนชากับม้า ตั้งแต่ราชวงศ์ถังและซ่ง ชาบางส่วนถูกส่งต่อไปอินเดียและเนปาล ปีที่เริ่มค้าอย่างแน่ชัดและช่วงสูงสุดของการค้าแหล่งที่ตรวจไม่ระบุ",
+   "summary_en": "A network of caravan paths through Sichuan, Yunnan and Tibet where tea was traded for horses from the Tang and Song dynasties onward; some tea was re-exported to India and Nepal. The exact start and peak of the trade are not stated in the source checked.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tea_Horse_Road"
+   ],
+   "era_en": "Tang–Song dynasties onward",
+   "emoji": "🏔️",
+   "short_th": "ทิเบต เส้นทางชา-ม้า",
+   "short_en": "Tibet, Tea Horse Road",
+   "geo": {
+    "lat": 29.65,
+    "lon": 91.1,
+    "countries": [],
+    "place_th": "ลาซา ทิเบต",
+    "place_en": "Lhasa, Tibet"
+   }
+  },
+  {
+   "id": "japan-intro",
+   "th": "ญี่ปุ่น: เมล็ดชาและ Eisai",
+   "en": "Japan: tea seeds and Eisai",
+   "era": "ค.ศ. 805–1191",
+   "confidence": "documented",
+   "summary_th": "ตามประวัติที่รวบรวมใน Wikipedia พระ Saichō นำเมล็ดชามาญี่ปุ่นปี 805 และ Kūkai ตามมาปี 806 ส่วนพระ Eisai นำเมล็ดชากลับจากจีนปี 1191 และเขียน Kissa Yōjōki (ดื่มชาเพื่อสุขภาพ) เล่าว่ามีการปลูกชาที่ Seburiyama และ Eisai ถูกยกย่องว่านำชาแบบผงสมัยซ่งกลับมาญี่ปุ่น (credited ไม่ใช่ยืนยันเต็มที่)",
+   "summary_en": "Per Wikipedia, priest Saichō brought tea seeds to Japan in 805 and Kūkai in 806; Eisai brought seeds back from China in 1191 and wrote Kissa Yōjōki (Drinking Tea for Health). Eisai is credited with bringing back the Song-style powdered tea (credited, not firmly verified).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://en.wikipedia.org/wiki/Eisai",
+    "https://en.wikipedia.org/wiki/Matcha"
+   ],
+   "era_en": "805–1191 CE",
+   "emoji": "🌰",
+   "short_th": "ญี่ปุ่นได้เมล็ดชา",
+   "short_en": "Japan gets tea seeds",
+   "geo": {
+    "lat": 33.37,
+    "lon": 129.55,
+    "countries": [
+     "Japan"
+    ],
+    "place_th": "ฮิราโดะ เกาะคิวชู (ที่ Eisai ขึ้นฝั่ง)",
+    "place_en": "Hirado, Kyushu (Eisai landed)"
+   }
+  },
+  {
+   "id": "japan-matcha",
+   "th": "ญี่ปุ่น: มัทฉะ พิธีชงชา และ Sen no Rikyū",
+   "en": "Japan: matcha, chanoyu and Sen no Rikyū",
+   "era": "ศตวรรษที่ 14–16",
+   "confidence": "documented",
+   "summary_th": "แปรรูปผงชาของจีนยุคซ่งเลิกนิยมในจีนสมัยหมิง แต่คงอยู่ในญี่ปุ่น ในศตวรรษที่ 14 มีโม่หินเฉพาะสำหรับชา และเกษตรกรญี่ปุ่นพัฒนาการพรางแสงเพื่อทำ tencha ซึ่งเป็นรากของมัทฉะสมัยใหม่ Sen no Rikyū (1522–1591) ปฏิรูปวัฒนธรรมชาและพิธีชงชาในศตวรรษที่ 16 ตามแนวสุนทรียะ wabi",
+   "summary_en": "Powdered tea faded in Ming China but continued in Japan. A stone mill specialised for tea appeared in the 14th century, and Japanese farmers developed shading to make tencha, the root of modern matcha. Sen no Rikyū (1522–1591) reshaped tea culture and the tea ceremony around wabi in the 1500s.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Matcha",
+    "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
+    "https://en.wikipedia.org/wiki/Sen_no_Riky%C5%AB"
+   ],
+   "era_en": "14th–16th centuries",
+   "emoji": "🍵",
+   "short_th": "มัทฉะ & พิธีชงชา",
+   "short_en": "Matcha & tea ceremony",
+   "geo": {
+    "lat": 34.88,
+    "lon": 135.8,
+    "countries": [
+     "Japan"
+    ],
+    "place_th": "อุจิ เกียวโต",
+    "place_en": "Uji, Kyoto"
+   }
+  },
+  {
+   "id": "persia-turkey-arab",
+   "th": "เปอร์เซีย ตุรกี และโลกอาหรับ (เส้นทางบก 'chai')",
+   "en": "Persia, Turkey and the Arab world (overland 'chai')",
+   "era": "บันทึกอาหรับหลัง 879; ตุรกีปลูกชา 1912–1924",
+   "confidence": "documented",
+   "summary_th": "บันทึกนักเดินทางอาหรับเขียนว่าหลังปี 879 รายได้หลักของกว่างโจวมาจากภาษีเกลือและชา ภาษาในประเทศที่ได้ชามาทางบกมักใช้คำรูป chai (WALS) และ chai ตามที่ Wikipedia อธิบายเดินทางตามเส้นทางสายไหมเข้าเอเชียกลางและเปอร์เซีย ในตุรกี ชาถูกส่งเสริมให้ดื่มแทนกาแฟหลังล่มสลายของออตโตมัน เริ่มทดลองปลูกที่ไรซ์ปี 1912 และตั้งสถานีเพาะชาปี 1924 ส่วนปีที่ชาเริ่มแพร่ในโลกอาหรับโดยรวม เราไม่พบแหล่งที่ระบุ",
+   "summary_en": "An Arab traveller's account says that after 879 Canton's main revenue was salt and tea duties. Languages that got tea overland tend to use chai-type words (WALS), which Wikipedia says travelled the Silk Road to Central Asia and Persia. In Turkey tea was encouraged as an alternative to coffee after the Ottoman Empire dissolved; trials began in Rize in 1912 and a state nursery in 1924. A date for tea spreading through the wider Arab world was not found in the sources.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://wals.info/chapter/138",
+    "https://en.wikipedia.org/wiki/Tea",
+    "https://en.wikipedia.org/wiki/Tea_in_Turkey"
+   ],
+   "era_en": "Arab records after 879; Turkey grows tea 1912–1924",
+   "emoji": "🐫",
+   "short_th": "เปอร์เซีย ตุรกี อาหรับ",
+   "short_en": "Persia, Turkey, Arabia",
+   "geo": {
+    "lat": 35.7,
+    "lon": 51.4,
+    "countries": [
+     "Iran",
+     "Turkey",
+     "Saudi Arabia"
+    ],
+    "place_th": "เปอร์เซีย (อิหร่าน)",
+    "place_en": "Persia (Iran)"
+   }
+  },
+  {
+   "id": "russia",
+   "th": "รัสเซีย",
+   "en": "Russia",
+   "era": "ศตวรรษที่ 17",
+   "confidence": "disputed",
+   "summary_th": "แหล่งต่างกันเรื่องปีแรก History of tea เล่าว่าจีนมอบชาให้ซาร์ Michael I ในปี 1618 แต่ทูตรัสเซียปฏิเสธ ส่วนบทความ Tea in Russia ว่าวัฒนธรรมชาเร่งตัวในปี 1638 เมื่อผู้ปกครองมองโกลมอบชา 4 pood ให้ซาร์ และอ้างว่าเรื่องปี 1636 กับ Starkov เป็นไปได้ ต่อมามีสนธิสัญญาส่งชาทางคาราวาน (1679) และนำเข้าสม่ำเสมอภายในปี 1689",
+   "summary_en": "Sources disagree on the first date. History of tea says China offered tea to Czar Michael I in 1618 and the Russian ambassador declined; Tea in Russia says tea culture accelerated in 1638 when a Mongol ruler gave the Tsar 4 poods (and mentions 1636 as possible). A treaty for caravan supply followed (1679) and regular imports by 1689.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://en.wikipedia.org/wiki/Tea_in_Russia"
+   ],
+   "era_en": "17th century",
+   "emoji": "🇷🇺",
+   "short_th": "รัสเซีย",
+   "short_en": "Russia",
+   "geo": {
+    "lat": 55.75,
+    "lon": 37.6,
+    "countries": [
+     "Russia"
+    ],
+    "place_th": "มอสโก",
+    "place_en": "Moscow"
+   }
+  },
+  {
+   "id": "portugal-netherlands",
+   "th": "โปรตุเกสและเนเธอร์แลนด์ (ยุโรปทางทะเล)",
+   "en": "Portugal and the Netherlands (sea route to Europe)",
+   "era": "ค.ศ. 1516–ต้นศตวรรษที่ 17",
+   "confidence": "documented",
+   "summary_th": "เรือโปรตุเกสถึงจีนปี 1516 ตั้งท่าที่มาเก๊าปี 1557 และได้คำ chá จากกวางตุ้ง ส่วนพ่อค้าดัตช์ ซึ่งเป็นผู้นำเข้าชารายใหญ่เข้ายุโรป มีคู่ค้าหลักที่เซี่ยเหมิน (Amoy) จึงได้คำ te (thee) ต้นศตวรรษที่ 17 เรือบริษัท Dutch East India Company นำชาเขียวชุดแรกเข้าอัมสเตอร์ดัม",
+   "summary_en": "Portuguese ships reached China in 1516 and set up at Macau in 1557, taking the Cantonese-derived word chá. Dutch traders, the main importers into Europe, dealt mainly through Amoy (Xiamen), hence te/thee. Early in the 17th century a Dutch East India Company ship brought the first green tea to Amsterdam.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://wals.info/chapter/138"
+   ],
+   "era_en": "1516 – early 17th century",
+   "emoji": "⛵",
+   "short_th": "โปรตุเกส & ดัตช์",
+   "short_en": "Portugal & the Dutch",
+   "geo": {
+    "lat": 38.72,
+    "lon": -9.14,
+    "countries": [
+     "Portugal",
+     "Netherlands"
+    ],
+    "place_th": "ลิสบอน โปรตุเกส",
+    "place_en": "Lisbon, Portugal"
+   }
+  },
+  {
+   "id": "britain",
+   "th": "อังกฤษ (Catherine of Braganza, afternoon tea)",
+   "en": "Britain (Catherine of Braganza, afternoon tea)",
+   "era": "ค.ศ. 1657–1664 เป็นต้นมา",
+   "confidence": "documented",
+   "summary_th": "Thomas Garway ขายชาเป็นใบและเครื่องดื่มในลอนดอนปี 1657 และมีโฆษณาชาในหนังสือพิมพ์ปี 1658 การแต่งงานของ Charles II กับ Catherine of Braganza เจ้าหญิงโปรตุเกสในปี 1662 นำนิสัยดื่มชาเข้าราชสำนัก และการค้าชาอย่างเป็นทางการเริ่มปี 1664 ส่วน afternoon tea ผูกกับ Anna Russell ดัชเชสแห่งเบดฟอร์ด ซึ่งภาพใน Wikipedia ระบุว่าเป็น 'ผู้ก่อตั้ง afternoon tea' (ถือเป็นเรื่องเล่าตามประเพณี ปีที่แน่ชัดเราไม่ยืนยัน) ศัพท์ tea ในอังกฤษมาทางดัตช์ ไม่ใช่ตรงจากจีน",
+   "summary_en": "Thomas Garway sold tea in London in 1657 and a newspaper advertised it in 1658. Charles II's 1662 marriage to Portuguese princess Catherine of Braganza brought tea drinking to court; official trade began in 1664. Afternoon tea is attributed to Anna Russell, Duchess of Bedford (traditional attribution; exact year not verified). The word 'tea' reached English via the Dutch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom",
+    "https://en.wikipedia.org/wiki/Afternoon_tea"
+   ],
+   "era_en": "1657–1664 onward",
+   "emoji": "🇬🇧",
+   "short_th": "อังกฤษ",
+   "short_en": "Britain",
+   "geo": {
+    "lat": 51.5,
+    "lon": -0.13,
+    "countries": [
+     "United Kingdom"
+    ],
+    "place_th": "ลอนดอน",
+    "place_en": "London"
+   }
+  },
+  {
+   "id": "earl-grey",
+   "th": "Earl Grey (ชาดำเบอร์กาม็อต)",
+   "en": "Earl Grey (bergamot black tea)",
+   "era": "ทศวรรษ 1830 (อ้างโดย Jacksons) ถึงทศวรรษ 1880 (โฆษณาที่ตรวจสอบได้)",
+   "confidence": "disputed",
+   "summary_th": "ที่มาของชื่อยังโต้แย้ง ชื่อน่าจะมาจาก Charles Grey, 2nd Earl Grey เรื่องเล่าว่ามีขุนนางจีนปรุงให้เขาหลังช่วยลูกชายเป็นเรื่อง 'apocryphal' Jacksons of Piccadilly อ้างว่าได้สูตรจาก Lord Grey ปี 1830 โฆษณา 'Earl Grey' ที่ตรวจสอบได้เร็วสุดมาจาก Charlton & Co. ในทศวรรษ 1880 เบอร์กาม็อตปลูกที่คาลาเบรีย อิตาลี ไม่ใช่จีน",
+   "summary_en": "The name's origin is disputed. It probably honours Charles Grey, 2nd Earl Grey, but the tale of a Chinese mandarin making it for him is 'apocryphal'. Jacksons of Piccadilly say Lord Grey gave them the recipe in 1830; the earliest verifiable 'Earl Grey' advertisements are from Charlton & Co. in the 1880s. Bergamot is grown mainly in Calabria, Italy.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Earl_Grey_tea",
+    "https://en.wikipedia.org/wiki/Black_tea"
+   ],
+   "era_en": "1830s (Jacksons' claim) to 1880s (verifiable adverts)",
+   "emoji": "🍋",
+   "short_th": "เอิร์ลเกรย์",
+   "short_en": "Earl Grey",
+   "geo": {
+    "lat": 55.45,
+    "lon": -1.6,
+    "countries": [
+     "United Kingdom"
+    ],
+    "place_th": "นอร์ธัมเบอร์แลนด์ บ้านตระกูล Grey",
+    "place_en": "Northumberland, home of the Greys"
+   }
+  },
+  {
+   "id": "india",
+   "th": "อินเดีย (อัสสัม แพลนเทชันอังกฤษ และมาซาลาชาย)",
+   "en": "India (Assam, British plantations and masala chai)",
+   "era": "ค.ศ. 1823–1836 เป็นต้นมา",
+   "confidence": "documented",
+   "summary_th": "Robert Bruce พบชาป่าในอัสสัมราวปี 1823 อังกฤษนำวัฒนธรรมชาเข้าอินเดียในปี 1836 และตั้งอุตสาหกรรมโดยให้ที่ดินในอัสสัมแก่ชาวยุโรปที่ปลูกชาส่งออก อินเดียมีชาป่าพื้นเมืองอยู่แล้ว (ชาวพื้นถิ่นมองเป็นสมุนไพร) การดื่มชาดำในอินเดียยังต่ำจนมีแคมเปญของ Indian Tea Association ชวนคนงานมีช่วงพักดื่มชา masala chai ที่เป็นชาดำ นม และเครื่องเทศ จึงเป็นเครื่องดื่มที่ตามมาทีหลัง",
+   "summary_en": "Robert Bruce reportedly found wild tea in Assam around 1823; the British introduced tea culture into India in 1836 and built an industry by offering Assam land to Europeans who would grow tea for export. Tea grew wild in Assam (viewed locally as herbal medicine); consumption stayed low until an Indian Tea Association campaign promoted tea breaks. Masala chai (black tea, milk, spices) came later.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_tea",
+    "https://en.wikipedia.org/wiki/Assam_tea",
+    "https://en.wikipedia.org/wiki/Masala_chai"
+   ],
+   "era_en": "1823–1836 onward",
+   "emoji": "🇮🇳",
+   "short_th": "อินเดีย อัสสัม",
+   "short_en": "India, Assam",
+   "geo": {
+    "lat": 26.2,
+    "lon": 92.9,
+    "countries": [
+     "India"
+    ],
+    "place_th": "อัสสัม",
+    "place_en": "Assam"
+   }
+  },
+  {
+   "id": "thailand-early",
+   "th": "ไทย: ชาในสมัยอยุธยา (ชาร้อนแบบจีน)",
+   "en": "Thailand: tea in Ayutthaya (hot, Chinese style)",
+   "era": "ค.ศ. 1685–1687",
+   "confidence": "documented",
+   "summary_th": "Wikipedia ระบุว่าชาเข้าไทยจากจีนผ่านการค้าที่ยาวนาน บันทึกของชาวยุโรประบุว่าสมัยอยุธยามีการดื่มชา: ปี 1685 de Choisy เขียนว่าซื้อชาดีในตลาด และปี 1687 de La Loubère บันทึกว่าคนไทยดื่มชาร้อนไม่หวานแบบจีนและเสิร์ฟแขก ใบชายังถูกกินเป็นอาหาร เช่น เมี่ยง ซึ่งเก่ากว่าการดื่มชาเย็น เราไม่พบแหล่งที่ยืนยันบทบาทของผู้อพยพชาวจีนต่อชาไทย จึงไม่ระบุ",
+   "summary_en": "Wikipedia says tea reached Thailand from China through long-standing trade. European accounts show tea drinking in Ayutthaya: in 1685 de Choisy wrote of buying good tea in the market, and in 1687 de La Loubère recorded Thais drinking tea hot and unsweetened in the Chinese manner. Tea leaves were also eaten (miang), predating iced tea. No source found on the role of Chinese immigrants, so none is claimed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ],
+   "era_en": "1685–1687 CE",
+   "emoji": "🏯",
+   "short_th": "ไทย สมัยอยุธยา",
+   "short_en": "Ayutthaya Siam",
+   "geo": {
+    "lat": 14.35,
+    "lon": 100.57,
+    "countries": [
+     "Thailand"
+    ],
+    "place_th": "อยุธยา",
+    "place_en": "Ayutthaya"
+   }
+  },
+  {
+   "id": "thai-tea-style",
+   "th": "ชาไทย (ชาเย็นใส่นม)",
+   "en": "Thai tea (cha yen)",
+   "era": "ไม่ทราบแน่ชัด; แบรนด์ ChaTraMue ใช้ชื่อปี 1945",
+   "confidence": "disputed",
+   "summary_th": "ที่มาของชาไทยแบบเย็นใส่นมไม่มีเอกสารยืนยันชัดเจน งานวิชาการที่ Wikipedia อ้างพบว่าการพัฒนาไม่เกี่ยวกับการดื่มอู่หลงในไทย เปรียบกับชาที่ยังดื่มในพม่า และสันนิษฐานว่านมอาจมาจากอิทธิพลตะวันตกสมัยจอมพล ป. พิบูลสงคราม นักเขียนอาหารพูดถึงข้อสันนิษฐานเรื่องธรรมเนียมชาอังกฤษต้นศตวรรษที่ 19 แต่หลักฐานน้อย ส่วนสีส้มมาจากสีผสมอาหาร ไม่ทราบเวลาและเหตุผลที่เริ่มใส่ ChaTraMue ระบุว่าใช้ชื่อปัจจุบันปี 1945",
+   "summary_en": "The origin of iced milk Thai tea is not well documented. An academic study cited by Wikipedia found it unrelated to oolong drinking in Thailand, compared it with tea still drunk in Burma, and speculated that milk may reflect Western influence in the era of Field Marshal Plaek Phibunsongkhram. Food writers mention speculation about British tea customs in the early 1800s but little documentation exists. The orange colour comes from food colouring; when and why it was added is unclear. ChaTraMue says it adopted its name in 1945.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ],
+   "era_en": "Unknown; the ChaTraMue brand cites 1945",
+   "emoji": "🧋",
+   "short_th": "ชาเย็นใส่นม",
+   "short_en": "Thai iced milk tea",
+   "geo": {
+    "lat": 13.75,
+    "lon": 100.5,
+    "countries": [
+     "Thailand"
+    ],
+    "place_th": "กรุงเทพฯ",
+    "place_en": "Bangkok"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "china-origin",
+   "to": "china-tang",
+   "th": "วัฒนธรรมชาพัฒนาเป็นตำรา (Cha Jing)",
+   "en": "Tea culture codified in The Classic of Tea",
+   "era": "ค.ศ. 760–762",
+   "confidence": "documented",
+   "era_en": "760–762 CE",
+   "mode": "local",
+   "via": [
+    [
+     27.5,
+     107
+    ],
+    [
+     29.5,
+     114
+    ]
+   ],
+   "how_th": "วัฒนธรรมชาพัฒนาต่อภายในจีน",
+   "how_en": "Tea culture developed further within China"
+  },
+  {
+   "from": "shennong-legend",
+   "to": "china-origin",
+   "th": "ตำนานเล่าต้นกำเนิด ส่วนหลักฐานจริงเริ่มสมัยฮั่น",
+   "en": "Legend of origin vs. Han-dynasty evidence",
+   "era": "2737 BCE (ตำนาน) / ศตวรรษที่ 2 BCE",
+   "confidence": "traditional",
+   "era_en": "2737 BCE (legend) / 2nd century BCE",
+   "mode": "legend",
+   "via": [],
+   "how_th": "ตำนาน ไม่ใช่การเดินทางจริง",
+   "how_en": "Legend, not a real journey"
+  },
+  {
+   "from": "china-tang",
+   "to": "tea-horse-road",
+   "th": "ค้าชาแลกม้ากับทิเบต",
+   "en": "Trade of tea for horses with Tibet",
+   "era": "ถัง–ซ่ง",
+   "confidence": "documented",
+   "era_en": "Tang–Song",
+   "mode": "land",
+   "via": [
+    [
+     30.4,
+     114.3
+    ],
+    [
+     30.66,
+     104.06
+    ],
+    [
+     30.0,
+     103.0
+    ],
+    [
+     30.05,
+     101.96
+    ],
+    [
+     29.7,
+     97.0
+    ]
+   ],
+   "how_th": "คาราวานม้าผ่านภูเขาซื่อชวนสู่ทิเบต",
+   "how_en": "Horse caravans over the Sichuan mountains to Tibet"
+  },
+  {
+   "from": "china-tang",
+   "to": "japan-intro",
+   "th": "เมล็ดชาจากจีนสู่ญี่ปุ่น (Saichō 805, Eisai 1191)",
+   "en": "Tea seeds from China to Japan (Saichō 805, Eisai 1191)",
+   "era": "ค.ศ. 805–1191",
+   "confidence": "documented",
+   "era_en": "805–1191 CE",
+   "mode": "sea",
+   "via": [
+    [
+     29.9,
+     122.6
+    ],
+    [
+     31.0,
+     125.5
+    ],
+    [
+     32.6,
+     128.2
+    ]
+   ],
+   "how_th": "เรือจากท่าหนิงปัวข้ามทะเลจีนตะวันออก",
+   "how_en": "By ship from Ningbo across the East China Sea"
+  },
+  {
+   "from": "japan-intro",
+   "to": "japan-matcha",
+   "th": "ชาผงแบบซ่งพัฒนาเป็นมัทฉะและพิธีชงชาในญี่ปุ่น",
+   "en": "Song-style powdered tea becomes matcha and chanoyu in Japan",
+   "era": "ศตวรรษที่ 14–16",
+   "confidence": "documented",
+   "era_en": "14th–16th centuries",
+   "mode": "local",
+   "via": [],
+   "how_th": "ชาผงแบบซ่งพัฒนาต่อในญี่ปุ่น",
+   "how_en": "Song-style powdered tea developed further within Japan"
+  },
+  {
+   "from": "china-tang",
+   "to": "persia-turkey-arab",
+   "th": "ชาไปทางบกตามเส้นทางสายไหมในชื่อ chai (ปีที่แน่ชัดไม่ทราบ)",
+   "en": "Tea overland via the Silk Road as 'chai' (exact date unknown)",
+   "era": "ไม่ระบุ",
+   "confidence": "documented",
+   "era_en": "Not specified",
+   "mode": "land",
+   "via": [
+    [
+     34.3,
+     108.9
+    ],
+    [
+     36.06,
+     103.8
+    ],
+    [
+     40.14,
+     94.66
+    ],
+    [
+     39.47,
+     75.99
+    ],
+    [
+     39.65,
+     66.96
+    ],
+    [
+     37.66,
+     62.19
+    ]
+   ],
+   "how_th": "เส้นทางสายไหมทางบก (ซีอาน → ตุนหวง → คาชการ์ → ซามาร์คันด์)",
+   "how_en": "Overland Silk Road (Xi'an → Dunhuang → Kashgar → Samarkand)"
+  },
+  {
+   "from": "china-tang",
+   "to": "russia",
+   "th": "ชาส่งทางคาราวานจากจีนถึงรัสเซีย",
+   "en": "Tea carried by caravan from China to Russia",
+   "era": "ศตวรรษที่ 17",
+   "confidence": "disputed",
+   "era_en": "17th century",
+   "mode": "land",
+   "via": [
+    [
+     39.9,
+     116.4
+    ],
+    [
+     40.8,
+     114.9
+    ],
+    [
+     50.35,
+     106.45
+    ],
+    [
+     52.29,
+     104.3
+    ],
+    [
+     56.5,
+     84.97
+    ],
+    [
+     58.2,
+     68.25
+    ]
+   ],
+   "how_th": "คาราวานอูฐผ่านมองโกเลียและไซบีเรีย (ด่านเกียคตา)",
+   "how_en": "Camel caravans via Mongolia and Siberia (Kyakhta)"
+  },
+  {
+   "from": "china-tang",
+   "to": "portugal-netherlands",
+   "th": "ชาไปทางทะเลถึงโปรตุเกสและดัตช์",
+   "en": "Tea by sea to the Portuguese and Dutch",
+   "era": "ค.ศ. 1516–ต้นศตวรรษที่ 17",
+   "confidence": "documented",
+   "era_en": "1516 – early 17th century",
+   "mode": "sea",
+   "via": [
+    [
+     22.2,
+     113.55
+    ],
+    [
+     12,
+     112
+    ],
+    [
+     3,
+     106
+    ],
+    [
+     1.0,
+     104.8
+    ],
+    [
+     2.5,
+     101.2
+    ],
+    [
+     6.0,
+     94.5
+    ],
+    [
+     6,
+     80
+    ],
+    [
+     -5,
+     70
+    ],
+    [
+     -30,
+     42
+    ],
+    [
+     -35.5,
+     20
+    ],
+    [
+     -34,
+     10
+    ],
+    [
+     -15,
+     0
+    ],
+    [
+     5,
+     -18
+    ],
+    [
+     20,
+     -22
+    ],
+    [
+     33,
+     -15
+    ]
+   ],
+   "how_th": "เรือจากมาเก๊า อ้อมแหลมกู๊ดโฮปถึงยุโรป",
+   "how_en": "Ships from Macau round the Cape of Good Hope to Europe"
+  },
+  {
+   "from": "portugal-netherlands",
+   "to": "britain",
+   "th": "ชาถึงอังกฤษ ผ่านเจ้าหญิงโปรตุเกสและคำจากดัตช์",
+   "en": "Tea reaches Britain via a Portuguese princess and the Dutch word",
+   "era": "ค.ศ. 1657–1664",
+   "confidence": "documented",
+   "era_en": "1657–1664 CE",
+   "mode": "sea",
+   "via": [
+    [
+     43.5,
+     -10.5
+    ],
+    [
+     48.3,
+     -6.0
+    ],
+    [
+     50.0,
+     -2.5
+    ],
+    [
+     50.9,
+     1.2
+    ]
+   ],
+   "how_th": "ทางเรือขึ้นเหนือถึงลอนดอน",
+   "how_en": "North by sea to London"
+  },
+  {
+   "from": "britain",
+   "to": "earl-grey",
+   "th": "ชาดำแต่งกลิ่นเบอร์กาม็อต ตั้งชื่อ Earl Grey (ที่มาของชื่อโต้แย้ง)",
+   "en": "Bergamot-flavoured black tea named Earl Grey (origin of name disputed)",
+   "era": "ทศวรรษ 1830–1880",
+   "confidence": "disputed",
+   "era_en": "1830s–1880s",
+   "mode": "local",
+   "via": [
+    [
+     53.5,
+     -1.2
+    ]
+   ],
+   "how_th": "คิดค้น/ตั้งชื่อขึ้นในอังกฤษ",
+   "how_en": "Created and named in England"
+  },
+  {
+   "from": "britain",
+   "to": "india",
+   "th": "อังกฤษนำวัฒนธรรมชาเข้าอินเดียและตั้งไร่ที่อัสสัม",
+   "en": "British introduce tea culture and plantations in Assam",
+   "era": "ค.ศ. 1836",
+   "confidence": "documented",
+   "era_en": "1836 CE",
+   "mode": "sea",
+   "via": [
+    [
+     50.9,
+     1.2
+    ],
+    [
+     50.0,
+     -2.5
+    ],
+    [
+     48.3,
+     -6.0
+    ],
+    [
+     35,
+     -16
+    ],
+    [
+     15,
+     -24
+    ],
+    [
+     0,
+     -12
+    ],
+    [
+     -20,
+     4
+    ],
+    [
+     -35.5,
+     20
+    ],
+    [
+     -28,
+     45
+    ],
+    [
+     -5,
+     72
+    ],
+    [
+     8,
+     82
+    ],
+    [
+     16,
+     86
+    ],
+    [
+     21.6,
+     88.2
+    ]
+   ],
+   "how_th": "เรืออ้อมแอฟริกาถึงกัลกัตตา แล้วขึ้นไปอัสสัม",
+   "how_en": "Ships round Africa to Calcutta, then up to Assam"
+  },
+  {
+   "from": "china-tang",
+   "to": "thailand-early",
+   "th": "ชาเข้าไทยจากจีนทางการค้า",
+   "en": "Tea reaches Thailand from China via trade",
+   "era": "ก่อน ค.ศ. 1685",
+   "confidence": "documented",
+   "era_en": "Before 1685 CE",
+   "mode": "sea",
+   "via": [
+    [
+     22.2,
+     113.55
+    ],
+    [
+     15,
+     111.5
+    ],
+    [
+     8.0,
+     105.8
+    ],
+    [
+     10.5,
+     101.5
+    ],
+    [
+     12.8,
+     100.6
+    ]
+   ],
+   "how_th": "เรือสำเภาค้าขายผ่านทะเลจีนใต้และอ่าวไทย",
+   "how_en": "Junk trade via the South China Sea and Gulf of Thailand"
+  },
+  {
+   "from": "thailand-early",
+   "to": "thai-tea-style",
+   "th": "พัฒนาเป็นชาเย็นใส่นม (ไม่มีเอกสารชัดเจน)",
+   "en": "Develops into iced milk tea (poorly documented)",
+   "era": "ไม่ระบุ",
+   "confidence": "disputed",
+   "era_en": "Not specified",
+   "mode": "local",
+   "via": [],
+   "how_th": "พัฒนาต่อในประเทศไทย",
+   "how_en": "Developed further within Thailand"
+  },
+  {
+   "from": "britain",
+   "to": "thai-tea-style",
+   "th": "ข้อสันนิษฐานว่านมมาจากอิทธิพลตะวันตก/อังกฤษ (ไม่ยืนยัน)",
+   "en": "Speculation that milk reflects Western/British influence (unconfirmed)",
+   "era": "ไม่ระบุ",
+   "confidence": "disputed",
+   "era_en": "Not specified",
+   "mode": "idea",
+   "via": [],
+   "how_th": "อิทธิพลทางความคิด (ยังไม่ยืนยัน) ไม่ใช่เส้นทางจริง",
+   "how_en": "Influence (unconfirmed), not a real route"
+  }
+ ],
+ "words": [
+  {
+   "form": "cha",
+   "route_th": "ชาไปทางทะเลผ่านมาเก๊า (สำเนียงกวางตุ้ง) หรือรูปคล้ายแมนดารินจากจีน ใช้ cha/chá",
+   "route_en": "Via Macau (Cantonese) or Mandarin-like chá; the Portuguese were first European importers in the 16th century. English first took 'cha' in the 1590s via Portuguese traders.",
+   "languages": [
+    "Mandarin",
+    "Cantonese",
+    "Portuguese",
+    "Thai (per Wikipedia: borrowed from Mandarin chá)"
+   ],
+   "sources": [
+    "https://wals.info/chapter/138",
+    "https://en.wikipedia.org/wiki/Tea",
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ]
+  },
+  {
+   "form": "te",
+   "route_th": "ดัตช์มีคู่ค้าหลักที่เซี่ยเหมิน (Amoy, ฮกเกี้ยน) จึงรับรูป te จากมินใต้ แล้วเผยแพร่ทั่วยุโรปและอาณานิคม; อังกฤษรับ tea ศตวรรษที่ 17",
+   "route_en": "Dutch traders dealt mainly through Amoy (Fujian) and adopted the Min Nan form te (thee), which spread across Europe and the Dutch colonies; English 'tea' arrived in the 17th century.",
+   "languages": [
+    "Dutch",
+    "English",
+    "Malay/Indonesian",
+    "Javanese",
+    "Min Nan Chinese"
+   ],
+   "sources": [
+    "https://wals.info/chapter/138",
+    "https://en.wikipedia.org/wiki/Tea"
+   ]
+  },
+  {
+   "form": "chai",
+   "route_th": "รูปเสียงจีนเหนือ cha เดินทางทางบกตามเส้นทางสายไหมเข้าเอเชียกลางและเปอร์เซีย ได้ท้ายคำแบบเปอร์เซีย WALS ว่าภาษาที่ได้ชาทางบกโดยไม่ผ่านดัตช์มักใช้รูป chai",
+   "route_en": "A northern Chinese form of cha travelled the overland Silk Road to Central Asia and Persia, taking a Persian ending; WALS says languages that got tea overland rather than from the Dutch tend to use chai-type forms.",
+   "languages": [
+    "Persian",
+    "Central Asian languages (general, per Wikipedia)",
+    "Turkish çay (our inference: overland cha-type, not stated by WALS)"
+   ],
+   "sources": [
+    "https://wals.info/chapter/138",
+    "https://en.wikipedia.org/wiki/Tea"
+   ]
+  }
+ ],
+ "handwritten_diff_th": [
+  "ผังเขียนว่า จีน → ญี่ปุ่น (มัทฉะ): ถูกบางส่วน ญี่ปุ่นได้เมล็ดชาจากจีนปี 805/806 และ Eisai นำชาผงแบบซ่งกลับมาปี 1191 แต่มัทฉะสมัยใหม่ (tencha พรางแสง โม่หิน) ได้รับการพัฒนาในญี่ปุ่นเอง ขณะที่ชาผงในจีนเลิกนิยมสมัยหมิง (Wikipedia: Matcha) การว่า 'Eisai นำมัทฉะมา' เป็นการยกเครดิต (credited) ไม่ใช่ข้อเท็จจริงที่ยืนยันเต็มที่",
+  "ผังเขียนว่า จีน → อังกฤษ (ชาแดง/ชาดำ, Earl Grey): ชาแดงในภาษาจีน (hóngchá) คือชาที่อังกฤษเรียก black tea เป็นคำเดียวกัน ส่วนชาไปอังกฤษผ่านการค้าโปรตุเกสและดัตช์ ศัพท์ tea มาทางดัตช์ และธรรมเนียมดื่มชาเข้าราชสำนักผ่าน Catherine of Braganza เจ้าหญิงโปรตุเกส ปี 1662 เราไม่พบแหล่งที่ระบุเส้นทางซื้อชาของอังกฤษในช่วงแรกว่าตรงจากจีนหรือไม่",
+  "Earl Grey ไม่ได้มาจากจีน: ที่มาของชื่อยังโต้แย้ง เรื่องเล่าว่าขุนนางจีนทำให้ Earl Grey เป็นเรื่อง 'apocryphal' (Wikipedia) เพราะในเวลานั้นจีนยังไม่ใช้น้ำมันเบอร์กาม็อตแต่งกลิ่นชา และเบอร์กาม็อตปลูกที่คาลาเบรีย อิตาลี ส่วน Jacksons of Piccadilly อ้างปี 1830 และโฆษณาเก่าสุดที่ตรวจสอบได้มาจากทศวรรษ 1880",
+  "ผังเขียนว่า จีน → ไทย (ชาไทย): ถูกที่ว่าชาเข้าไทยจากจีนผ่านการค้า (บันทึกอยุธยาปี 1685/1687 ว่าดื่มชาร้อนไม่หวานแบบจีน) แต่ชาไทยแบบเย็นใส่นมไม่ได้มาจากอังกฤษโดยตรงตามหลักฐาน ที่มาของมันไม่มีเอกสารชัดเจน มีเพียงข้อสันนิษฐานว่านมอาจมาจากอิทธิพลตะวันตก/อังกฤษ ในยุคจอมพล ป. หรือธรรมเนียมชาอังกฤษต้นศตวรรษที่ 19 ซึ่งยังไม่ยืนยัน ส่วนที่ว่าผ่านผู้อพยพชาวจีน เราไม่พบแหล่งที่อ้างได้ จึงไม่ระบุ",
+  "ผังเขียนว่า จีน → อาหรับ: ชาไปทางบกในชื่อ 'chai' ผ่านเอเชียกลางและเปอร์เซีย (WALS/Wikipedia) ไม่ใช่ทางทะเลแบบยุโรป และตุรกีเพิ่งส่งเสริมการดื่มชาแทนกาแฟหลังออตโตมันล่มสลาย (เริ่มทดลองปลูกที่ไรซ์ปี 1912) ส่วนที่ว่าโลกอาหรับ 'ได้ชาช้า' นั้น เราไม่พบแหล่งที่ระบุปีของโลกอาหรับโดยรวม จึงไม่ยืนยัน มีแต่บันทึกนักเดินทางอาหรับหลังปี 879 ที่กล่าวถึงภาษีชาในกว่างโจว",
+  "ผังเป็นเส้นตรงจากจีนออกไป 4 ทาง แต่ความจริงมีเส้นทางอื่นด้วย เช่น ทิเบต (ชา-ม้า) รัสเซีย (คาราวาน) โปรตุเกสและดัตช์ (ทะเล) และอินเดีย ซึ่งมีชาป่าพื้นเมืองในอัสสัมอยู่ก่อนที่อังกฤษนำวัฒนธรรมชาเข้ามาปี 1836 และอังกฤษ → อินเดีย → masala chai (ซึ่งการดื่มชาดำในอินเดียเพิ่มขึ้นหลังแคมเปญของ Indian Tea Association)",
+  "ผังไม่มีเส้น 'อังกฤษ → ไทย' ที่ยืนยันได้ จึงวาดเป็นเส้นข้อสันนิษฐาน (disputed) ในไฟล์นี้"
+ ],
+ "regions": [
+  {
+   "id": "china",
+   "th": "จีน",
+   "en": "China",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "shennong-legend",
+    "china-origin",
+    "china-tang"
+   ]
+  },
+  {
+   "id": "tibet",
+   "th": "ทิเบต",
+   "en": "Tibet",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "tea-horse-road"
+   ]
+  },
+  {
+   "id": "japan",
+   "th": "ญี่ปุ่น",
+   "en": "Japan",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "japan-intro",
+    "japan-matcha"
+   ]
+  },
+  {
+   "id": "west-asia",
+   "th": "เปอร์เซีย & อาหรับ",
+   "en": "Persia & Arabia",
+   "cont_th": "เอเชียตะวันตก",
+   "cont_en": "West Asia",
+   "nodes": [
+    "persia-turkey-arab"
+   ]
+  },
+  {
+   "id": "thailand",
+   "th": "ไทย",
+   "en": "Thailand",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "thailand-early",
+    "thai-tea-style"
+   ]
+  },
+  {
+   "id": "europe",
+   "th": "ยุโรปตะวันตก",
+   "en": "Western Europe",
+   "cont_th": "ยุโรป",
+   "cont_en": "Europe",
+   "nodes": [
+    "portugal-netherlands",
+    "britain",
+    "earl-grey"
+   ]
+  },
+  {
+   "id": "russia",
+   "th": "รัสเซีย",
+   "en": "Russia",
+   "cont_th": "ยุโรป–เอเชีย",
+   "cont_en": "Europe–Asia",
+   "nodes": [
+    "russia"
+   ]
+  },
+  {
+   "id": "india",
+   "th": "อินเดีย",
+   "en": "India",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "india"
+   ]
+  }
+ ]
+}

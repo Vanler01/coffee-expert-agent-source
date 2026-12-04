@@ -1,0 +1,29 @@
+ตัวกลาง Cloudflare Worker ของเว็บ Coffee Expert Agent (ตั้งไว้แล้ว 4 ต.ค. 2569)
+=====================================================================
+ลิงก์: https://<your-worker>.<your-subdomain>.workers.dev   (Worker ชื่อ vanler01)
+เก็บคีย์ Gemini เป็น secret ชื่อ GEMINI_API_KEY · ที่เก็บตัวนับ KV "cea-quota" (id อยู่ใน wrangler.toml)
+
+ห้ามฝังคีย์ในเว็บอีก: 3 ต.ค. 2569 คีย์ที่ฝังในเว็บ (แม้ล็อกโดเมน + กลับด้าน/base64) ถูก Google ลบใน ~7 นาทีหลังขึ้น GitHub
+web/build.py จะหยุดถ้าเจอข้อความหน้าตาเหมือนคีย์ Google ในไฟล์เว็บ
+
+ต้องใช้ wrangler (เครื่องมือ Cloudflare):  npx wrangler login  (ครั้งเดียว)
+แก้โค้ด worker.js แล้ว deploy:            cd web/worker && npx wrangler deploy
+เปลี่ยนคีย์ (เอาจาก .env ไม่แสดงบนจอ):
+  grep '^GEMINI_WEB_API_KEY=' ../../.env | cut -d= -f2- | tr -d '\n' | npx wrangler secret put GEMINI_API_KEY
+ดูตัวนับรวม:  curl -H "Origin: https://vanler01.github.io" https://<your-worker>.<your-subdomain>.workers.dev/v1/quota
+ทดสอบในเครื่อง: npx wrangler dev --var "ALLOWED_ORIGINS:http://127.0.0.1:*" --var "UPSTREAM:http://127.0.0.1:8971/"
+                (ใส่คีย์ทดสอบใน web/worker/.dev.vars — ห้ามขึ้น git)
+คีย์ Gemini ของตัวกลาง: สร้างใน Google Cloud (Credentials > Create API key) เลือก Gemini API + ผูก service account
+                       Application restrictions = None (คีย์อยู่ใน Cloudflare ไม่มีใครเห็น)
+
+ทาง /v1/embed (เพิ่ม 4 ต.ค. 2569 — ใช้ค้นแบบเวกเตอร์)
+---------------------------------------------------
+POST /v1/embed  body = แบบ batchEmbedContents ของ Gemini:
+  {"requests":[{"model":"models/gemini-embedding-001","content":{"parts":[{"text":"..."}]},"taskType":"RETRIEVAL_QUERY","outputDimensionality":256}]}
+ข้อจำกัด: Origin ต้องอยู่ใน ALLOWED_ORIGINS · body ≤ 20,000 byte · 1–4 requests · ทุกข้อต้องเป็นรุ่นเดียวกันและอยู่ใน EMBED_MODELS
+  ผิดเงื่อนไข → 400 CEA_EMBED_BAD
+เพดานต่อ IP ต่อวันแยกจาก generate: IP_DAILY_EMBED_LIMIT (ค่าเริ่ม 80) KV key ipe:<วัน>:<ip> → เกินได้ 429 CEA_IP_LIMIT
+ไม่นับรวมโควตา generate (q:<วัน>) เพราะ Google นับ embedding แยก — นับครั้งไว้ที่ qe:<วัน> แล้วโชว์ใน GET /v1/quota เป็น embed_used
+ตั้ง upstream ทดสอบแยกได้ด้วย UPSTREAM_EMBED (ไม่ตั้ง = ใช้ UPSTREAM หรือ Google)
+ทดสอบในเครื่อง: npx wrangler dev --port 8788 --var "ALLOWED_ORIGINS:http://127.0.0.1:*" --var "UPSTREAM:http://127.0.0.1:8972/" --var "IP_DAILY_EMBED_LIMIT:3"
+  curl -X POST -H "Origin: http://127.0.0.1:5500" http://127.0.0.1:8788/v1/embed -d '<body ข้างบน>'

@@ -1,0 +1,46 @@
+# Coffee Expert Agent
+
+AI agent that answers coffee and tea questions from a local knowledge base, shows the source of every answer,
+and only calls an AI model (Google Gemini, free tier) when the local data is not enough.
+It also has visual learning tools: flavor wheel, roast levels, barista queue, 3D globe and step-by-step 3D brewers.
+
+- Live web version: https://vanler01.github.io/coffee-expert-agent/
+- UI languages: Thai, English, Chinese, Japanese, German, French, Italian
+
+## Run from source
+
+Needs Python 3.13 and Node.js (for the web tests).
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+cp .env.example .env        # add your own GEMINI_API_KEY (free at https://aistudio.google.com/apikey)
+.venv/bin/python server.py  # opens the app in your browser
+.venv/bin/python check.py   # all tests, offline, no API calls (AI is mocked)
+```
+
+Without an API key the app still answers everything it can from the local knowledge base.
+
+## Project layout
+
+| Path | What |
+|---|---|
+| `agent.py`, `verdict.py`, `retrieval.py`, `quick_answers.py` | Answer pipeline: instant local answers → fact-checked verdict → RAG + Gemini |
+| `data/` | Knowledge base (`data/coffee/*.md`) and structured data (JSON) |
+| `ui/` | The whole interface (HTML/CSS/JS, no framework), shared by the desktop app and the web |
+| `web/` | Web build (`build.py`), JS port of the engine + tests against Python, Cloudflare Worker proxy (`web/worker/`) |
+| `android/` | Android app (WebView wrapper of the web version) |
+| `tests/` | Unit tests |
+
+## Images
+
+Bean and menu photos are from Wikimedia Commons (credits per photo in `data/images_*.json`).
+They are served from a Cloudflare Worker (`web/worker/public/img/`). Set `CEA_IMAGE_BASE` to your own Worker URL
+to show them; without it, the photos are simply hidden.
+
+## License
+
+- Code: MIT — see `LICENSE`
+- Knowledge base and data: CC BY-SA 4.0, with exceptions — see `LICENSE-DATA`
+- Third-party software and data: see `THIRD_PARTY_NOTICES`
+
+The coffee and tea information is for learning. Check important facts with a qualified source.

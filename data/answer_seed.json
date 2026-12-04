@@ -1,0 +1,98 @@
+{
+ "th|อยากได้กาแฟที่ไม่เปรี้ยว บอดี้หนัก แนะนำอะไรดี": {
+  "question": "อยากได้กาแฟที่ไม่เปรี้ยว บอดี้หนัก แนะนำอะไรดี",
+  "answer": "จากข้อมูลเกี่ยวกับกาแฟ ขอแนะนำตัวเลือกที่มีลักษณะไม่เปรี้ยวและบอดี้หนัก ดังนี้ครับ\n\n- **กาแฟจากอินโดนีเซีย (Indonesia)**: ปลูกที่ความสูง 900–1,500 เมตร ใช้กระบวนการเฉพาะตัวคือ Giling Basah หรือ Wet-hulled ทำให้มีความเปรี้ยวต่ำมาก บอดี้หนักมาก และมีเอกลักษณ์คือกลิ่นดิน ไม้ สมุนไพร และยาสูบ เหมาะสำหรับผู้ที่ไม่ชอบกาแฟเปรี้ยว\n- **กาแฟจากพื้นที่ต่ำ**: กาแฟที่ปลูกในพื้นที่ต่ำมักจะให้รสนุ่ม บอดี้หนัก และมีความเปรี้ยวน้อย\n- **กระบวนการแปรรูปแบบ Natural Process หรือ Dry Process**: ตากผลกาแฟทั้งลูกบนลานตากหรือเตียงยกสูง 2–4 สัปดาห์ กระบวนการนี้จะให้รสหวานจัด บอดี้หนัก และมีกลิ่นผลไม้สุกหรือเบอร์รี่หมัก",
+  "sources": [
+   "coffee/origins.md § อินโดนีเซีย (Indonesia)",
+   "coffee/climate.md § ทำไมความสูงจึงสำคัญต่อรสชาติ",
+   "coffee/processing.md § Natural Process หรือ Dry Process"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "f9a88989230714d4",
+  "at": 1790960222
+ },
+ "th|ทำไมกาแฟเคนยาถึงมีรสลูกเกดดำ": {
+  "question": "ทำไมกาแฟเคนยาถึงมีรสลูกเกดดำ",
+  "answer": "กาแฟเคนยามีรสลูกเกดดำอันเป็นเอกลักษณ์ เนื่องจากสายพันธุ์หลักที่ปลูกคือ SL28 ซึ่งพัฒนาโดย Scott Agricultural Laboratories ในเคนยาช่วงทศวรรษ 1930 และมีเชื้อสาย Bourbon ทำให้ทนแล้งได้ดีและให้รสลูกเกดดำอันเป็นเอกลักษณ์ของกาแฟเคนยา นอกจากนี้ เคนยายังปลูกบนดินภูเขาไฟสีแดงบริเวณรอบภูเขาเคนยาที่ความสูง 1,400–2,100 เมตร และใช้กระบวนการ Washed แบบหมักสองครั้ง ทำให้รสชาติเด่นชัดมากในเรื่องของลูกเกดดำ มะเขือเทศ และผลไม้รสเปรี้ยวจัด",
+  "sources": [
+   "coffee/varieties.md § SL28 และ SL34 (เอสแอล 28 / เอสแอล 34)",
+   "coffee/origins.md § เคนยา (Kenya)",
+   "coffee/flavors.md § กลิ่นรสหมวด FRUITY (Flavor Wheel)"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "b74ba6234fb0a116",
+  "at": 1790960249
+ },
+ "th|กาแฟสุมาตราทำไมมีกลิ่นดิน": {
+  "question": "กาแฟสุมาตราทำไมมีกลิ่นดิน",
+  "answer": "กาแฟสุมาตรามีกลิ่นดิน (Earthy) เนื่องจากใช้กระบวนการแปรรูปเฉพาะตัวที่เรียกว่า Giling Basah หรือ Wet-hulled ซึ่งเป็นการสีเอากะลาออกตั้งแต่เมล็ดกาแฟยังมีความชื้นสูงประมาณ 30–35% แล้วจึงนำไปตากต่อจนแห้ง กระบวนการนี้ทำให้เมล็ดมีสีเขียวอมน้ำเงินเข้มและส่งผลให้เกิดเอกลักษณ์เฉพาะตัวคือกลิ่นดิน ไม้ สมุนไพร ยาสูบ บอดี้หนักมาก และมีความเปรี้ยวต่ำมาก",
+  "sources": [
+   "coffee/origins.md § อินโดนีเซีย (Indonesia)",
+   "coffee/processing.md § Wet-hulled หรือ Giling Basah",
+   "coffee/flavors.md § กลิ่นรสหมวด SPICES (Flavor Wheel)"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "46d24b119239f8e3",
+  "at": 1790960253
+ },
+ "en|why does kenyan coffee taste like blackcurrant": {
+  "question": "Why does Kenyan coffee taste like blackcurrant?",
+  "answer": "Kenyan coffee tastes like blackcurrant primarily due to its key coffee varieties—specifically **SL28**, which was developed by Scott Agricultural Laboratories in Kenya in the 1930s and has Bourbon lineage that gives it the distinctive blackcurrant flavor characteristic of Kenyan coffee. \n\nAdditionally, the regional growing conditions—such as being cultivated at altitudes of 1,400–2,100 meters on red volcanic soils around Mount Kenya—along with processing methods like double fermentation (Washed), contribute to its prominent acidity and fruit flavor notes.",
+  "sources": [
+   "coffee/origins.md § เคนยา (Kenya)",
+   "coffee/varieties.md § SL28 และ SL34 (เอสแอล 28 / เอสแอล 34)",
+   "coffee/flavors.md § กลิ่นรสหมวด FRUITY (Flavor Wheel)"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "b74ba6234fb0a116",
+  "at": 1790960402
+ },
+ "en|why does sumatran coffee taste earthy": {
+  "question": "Why does Sumatran coffee taste earthy?",
+  "answer": "Sumatran coffee tastes earthy because it uses a unique processing method called Wet-hulled or Giling Basah. In this process, the parchment is hulled while the beans still have a high moisture content of approximately 30 to 35 percent before they are dried further. This imparts its distinctive flavor characteristics of earthiness, wood, herbs, tobacco, very heavy body, and very low acidity.",
+  "sources": [
+   "coffee/origins.md § อินโดนีเซีย (Indonesia)",
+   "coffee/processing.md § Wet-hulled หรือ Giling Basah",
+   "coffee/roast.md § First Crack และ Second Crack"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "62f78a819cb4d01c",
+  "at": 1790960408
+ },
+ "en|i want a low-acid, full-bodied coffee — what do you suggest": {
+  "question": "I want a low-acid, full-bodied coffee — what do you suggest?",
+  "answer": "I suggest coffee from **Indonesia** (such as Sumatra Mandheling, Gayo, Java, Sulawesi, or Bali) or Southeast Asia in general.\n\nKey details based on the knowledge base:\n* **Origin & Altitude**: Grown at an altitude of 900–1,500 meters. Generally, coffees grown at lower altitudes offer a smooth taste, heavy body, and low acidity.\n* **Processing Method**: Processed using the unique **Giling Basah (Wet-hulled)** method.\n* **Flavor Profile**: Features notes of earth, wood, herbs, and tobacco, with a very heavy body and very low acidity—ideal for anyone who dislikes sour coffee.",
+  "sources": [
+   "coffee/origins.md § อินโดนีเซีย (Indonesia)",
+   "coffee/processing.md § สรุปผลของกระบวนการต่อรสชาติ",
+   "coffee/climate.md § ทำไมความสูงจึงสำคัญต่อรสชาติ"
+  ],
+  "model": "gemini-3.6-flash",
+  "digest": "96e2c9d44d9dc5a1",
+  "at": 1790960588
+ },
+ "th|กาแฟที่ให้กลิ่นรส floral มักมาจากแหล่งไหน สายพันธุ์อะไร และคั่วระดับไหน": {
+  "question": "กาแฟที่ให้กลิ่นรส FLORAL มักมาจากแหล่งไหน สายพันธุ์อะไร และคั่วระดับไหน",
+  "answer": "กาแฟที่ให้กลิ่นรสหมวด FLORAL มีรายละเอียดแหล่งที่มา สายพันธุ์ และระดับการคั่วดังนี้\n\n- **แหล่งที่มา:** มักมาจากกาแฟ Arabica ที่ปลูกบนพื้นที่สูง โดยเฉพาะ Ethiopia (รวมถึง Yirgacheffe) และ Panama รวมถึงกาแฟจากแอฟริกาตะวันออก\n- **สายพันธุ์:** พบบ่อยในสายพันธุ์ Arabica โดยเฉพาะ Geisha\n- **ระดับการคั่ว:** คั่วอ่อน\n\nนอกจากนี้ กลิ่นรสย่อยในหมวดนี้ เช่น JASMINE, BLACK TEA, ROSE และ CHAMOMILE มักพบได้ชัดเจนในกาแฟ Geisha จาก Panama และกาแฟคั่วอ่อนจาก Ethiopia",
+  "sources": [
+   "coffee/flavors.md § กลิ่นรสหมวด FLORAL (Flavor Wheel)",
+   "coffee/flavors.md § กลิ่นรสหมวด OTHER (Flavor Wheel)",
+   "coffee/flavors.md § กลิ่นรสหมวด FRUITY (Flavor Wheel)"
+  ],
+  "model": "gemini-3.6-flash",
+  "digest": "fbeb0a68a665a7d3",
+  "at": 1790960599
+ },
+ "th|กาแฟที่ให้กลิ่นรส black tea มักมาจากแหล่งไหน สายพันธุ์อะไร และคั่วระดับไหน": {
+  "question": "กาแฟที่ให้กลิ่นรส BLACK TEA มักมาจากแหล่งไหน สายพันธุ์อะไร และคั่วระดับไหน",
+  "answer": "กาแฟที่ให้กลิ่นรสแบล็กที (BLACK TEA) มักพบบ่อยในเอธิโอเปียและเกอิชา (Geisha) จากปานามา โดยมักคั่วในระดับอ่อน",
+  "sources": [
+   "coffee/flavors.md § กลิ่นรสหมวด FLORAL (Flavor Wheel)",
+   "coffee/flavors.md § กลิ่นรสหมวด OTHER (Flavor Wheel)",
+   "coffee/flavors.md § กลิ่นรสหมวด FRUITY (Flavor Wheel)"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "digest": "fbeb0a68a665a7d3",
+  "at": 1790960613
+ }
+}

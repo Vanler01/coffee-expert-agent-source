@@ -1,0 +1,10 @@
+id,company,contact,stage,deal_value_thb,win_probability,last_contact,next_followup,notes
+P001,Siam Smart Farm Co.,คุณอนันต์,proposal,850000,0.6,2026-09-10,2026-09-16,สนใจระบบ IoT วัดความชื้นดิน ขอใบเสนอราคารอบสอง
+P002,Bangkok Logistics Hub,คุณมะลิ,negotiation,1200000,0.7,2026-09-12,2026-09-18,กำลังต่อรองส่วนลด 5% สำหรับสัญญา 3 ปี
+P003,Chiang Mai Craft Coffee,คุณสมชาย,qualified,180000,0.4,2026-08-01,2026-09-15,ไม่ได้ติดต่อนาน ต้องการระบบ POS เชื่อมสต็อก
+P004,Eastern Seaboard Robotics,คุณนก,proposal,2500000,0.35,2026-09-14,2026-09-20,โครงการ AI ตรวจคุณภาพชิ้นงาน รอฝ่ายเทคนิคประเมิน
+P005,KU Campus Cafe,คุณแพร,closed_won,90000,1,2026-09-01,2026-10-01,ปิดการขายแล้ว ติดตั้งเสร็จ
+P006,Phuket Wellness Resort,คุณวิภา,negotiation,640000,0.8,2026-09-15,2026-09-16,พร้อมเซ็นสัญญาถ้าได้ติดตั้งก่อน high season
+P002,Bangkok Logistics Hub,คุณมะลิ,negotiation,1200000,0.7,2026-09-12,2026-09-18,แถวซ้ำจากการ export
+P007,  Korat Solar Energy ,คุณธีระ, Proposal ,"1,500,000",45%,2026-07-20,2026-09-17,อยากได้ dashboard ติดตามการผลิตไฟฟ้า
+P008,Hatyai Retail Group,คุณอารีย์,qualified,,0.5,2026-09-05,2026-09-19,ยังไม่ระบุงบประมาณ

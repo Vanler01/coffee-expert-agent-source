@@ -1,0 +1,459 @@
+{
+ "_note": "แหล่งปลูกชาวันนี้ (v10.1 W2) · ความสูงและฤดูเก็บมาจากแหล่งที่เปิดได้ · confidence=disputed คือแหล่งขัดกันหรือความสูงไม่ชัด",
+ "sites": [
+  {
+   "id": "yunnan-puerh",
+   "th": "ยูนนาน (ปู๋เอ๋อร์)",
+   "en": "Yunnan (Pu-erh)",
+   "short_th": "ยูนนาน ปู๋เอ๋อร์",
+   "short_en": "Yunnan Pu-erh",
+   "emoji": "🌳",
+   "geo": {
+    "lat": 22.2,
+    "lon": 100.0,
+    "countries": [
+     "China"
+    ],
+    "place_th": "ภูเขาจิ่งม่ายและสิบสองปันนา มณฑลยูนนาน",
+    "place_en": "Jingmai Mountain and Xishuangbanna, Yunnan"
+   },
+   "alt_m": [
+    1200,
+    1500
+   ],
+   "species": [
+    "assamica"
+   ],
+   "harvest_th": "ชาฤดูใบไม้ผลิ (เม.ย.) มีค่าที่สุด",
+   "harvest_en": "Spring (April) tea is most prized",
+   "summary_th": "ยูนนานเป็นถิ่นของชาใบใหญ่ var. assamica (ชา Assam จีน) ใช้ทำปู๋เอ๋อร์ ซึ่งเป็นชาหมักหลังการผลิต (ดิบ sheng อัดแล้วบ่มช้า ๆ / สุก shou ใช้กอง wòduī ราว 45–60 วัน) ป่าชาโบราณจิ่งม่ายอยู่สูงราว 4,000–5,000 ฟุต (ประมาณ 1,220–1,520 ม. ตามที่แปลงเอง) ชาวบลางและไตดูแลมานานกว่าพันปี และได้เป็นมรดกโลก UNESCO ปี 2023 ชาที่เก็บในฤดูใบไม้ผลิมีค่าที่สุด",
+   "summary_en": "Yunnan is home to large-leaf Camellia sinensis var. assamica, used for pu-erh, a post-fermented tea (raw sheng is pressed and aged slowly; ripe shou uses wet piling, wòduī, about 45-60 days). The Jingmai old tea forests sit at 4,000-5,000 ft (about 1,220-1,520 m, our conversion) and have been tended by Blang and Dai peoples for over a thousand years; UNESCO inscribed them in 2023. Spring tea is the most valued.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pu-erh_tea",
+    "https://www.nationalgeographic.com/culture/article/tea-ancient-forest-china"
+   ]
+  },
+  {
+   "id": "fujian-wuyi",
+   "th": "ฟูเจี้ยน อู่อี๋ (ชาหิน)",
+   "en": "Fujian Wuyi (rock tea)",
+   "short_th": "อู่อี๋ ชาหิน",
+   "short_en": "Wuyi rock tea",
+   "emoji": "⛰️",
+   "geo": {
+    "lat": 27.72,
+    "lon": 117.68,
+    "countries": [
+     "China"
+    ],
+    "place_th": "ภูเขาอู่อี๋ มณฑลฝูเจี้ยน",
+    "place_en": "Wuyi Mountains, Fujian"
+   },
+   "alt_m": [
+    600,
+    700
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ฤดูใบไม้ผลิดีที่สุด (พ.ค. บางแหล่งว่า)",
+   "harvest_en": "Spring best (May per some sources)",
+   "summary_th": "เขาอู่อี๋ในฝูเจี้ยนเป็นมรดกโลก UNESCO ตั้งแต่ปี 1999 ผลิตอูหลงและชาดำหลายชนิด เช่น Da Hong Pao และ Lapsang Souchong (อาจเป็นชาดำแรกของโลก) ชาหิน (yancha) ผ่านการอบไฟแรง รสควันและแร่ และมักอบซ้ำเป็นระยะ ความสูงที่แหล่งหนึ่งให้คือพีคที่ราว 600–700 ม. อีกแหล่งว่าเฉลี่ย 650 ม. แต่ความเห็นหนึ่งว่าต่ำกว่า 400 ม. จึงถือว่าแหล่งขัดกัน ต้นแม่ Da Hong Pao ดั้งเดิมเหลือ 6 ต้น",
+   "summary_en": "The Wuyi Mountains of Fujian (UNESCO World Heritage since 1999) produce oolong and black teas such as Da Hong Pao and Lapsang Souchong (possibly the first black tea). Rock tea (yancha) is fired heavily and often re-roasted over the years. Altitude sources disagree: one gives a 600-700 m peak, another a 650 m average, while a reader comment says below 400 m. Only 6 original Da Hong Pao mother trees remain.",
+   "confidence": "disputed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Wuyi",
+    "https://en.wikipedia.org/wiki/Wuyi_tea",
+    "https://teadb.org/?p=1033",
+    "https://sevencups.com/learn-about-tea/famous-chinese-tea/about-wu-yi-yan-cha/",
+    "https://en.wikipedia.org/wiki/Da_Hong_Pao"
+   ]
+  },
+  {
+   "id": "hangzhou-longjing",
+   "th": "หังโจว หลงจิ่ง",
+   "en": "Hangzhou Longjing",
+   "short_th": "หังโจว หลงจิ่ง",
+   "short_en": "Hangzhou Longjing",
+   "emoji": "🐉",
+   "geo": {
+    "lat": 30.2,
+    "lon": 120.1,
+    "countries": [
+     "China"
+    ],
+    "place_th": "หมู่บ้านหลงจิ่ง ทะเลสาบซีหู หังโจว เจ้อเจียง",
+    "place_en": "Longjing Village, West Lake, Hangzhou, Zhejiang"
+   },
+   "alt_m": [
+    200,
+    500
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ก่อน Qingming (ต้นเม.ย.) ดีที่สุด",
+   "harvest_en": "Pre-Qingming (early Apr) is best",
+   "summary_th": "หลงจิ่ง (Dragon Well) เป็นชาเขียวคั่วกระทะรอบทะเลสาบซีหู หังโจว ยอดเก็บก่อน Qingming (ราว 5 เม.ย.) ราคาสูงสุด การคั่วในกระทะเริ่มที่ 80–100 °C ใช้เวลา 12–15 นาที ได้ใบแบน ราชวงศ์ชิงยกเป็นชาบรรณาการ (ตำนานไม่ตรงกันว่ากษัตริย์องค์ใด) ในจีน ชื่อ West Lake Longjing ใช้ได้เฉพาะพื้นที่ 168 ตร.กม. ความสูง 200–500 ม. เป็นความสูงของภูเขารอบหมู่บ้าน Meijiawu ตามบทความที่ไม่มีอ้างอิง จึงไม่แน่นอน",
+   "summary_en": "Longjing (Dragon Well) is a pan-fired green tea from around West Lake, Hangzhou. The best, pre-Qingming shoots are picked before about 5 April. Pan-firing starts at 80-100 C and lasts 12-15 minutes, giving flat leaves. It became imperial tribute under the Qing (legends disagree on which emperor). Only a 168 km2 area may use the name West Lake Longjing. The 200-500 m figure is the height of mountains around Meijiawu in an uncited article line, so altitude is uncertain.",
+   "confidence": "disputed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Longjing_tea",
+    "https://www.ehangzhou.gov.cn/2018-08/15/c_262281.htm"
+   ]
+  },
+  {
+   "id": "uji",
+   "th": "อุจิ เกียวโต",
+   "en": "Uji, Kyoto",
+   "short_th": "อุจิ เกียวโต",
+   "short_en": "Uji, Kyoto",
+   "emoji": "🍵",
+   "geo": {
+    "lat": 34.89,
+    "lon": 135.8,
+    "countries": [
+     "Japan"
+    ],
+    "place_th": "เมืองอุจิ ทางใต้ของจังหวัดเกียวโต",
+    "place_en": "Uji, southern Kyoto Prefecture"
+   },
+   "alt_m": [
+    250,
+    250
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ยอดแรก ปลายเม.ย.–ปลายพ.ค.",
+   "harvest_en": "First flush late Apr to late May",
+   "summary_th": "อุจิเป็นต้นกำเนิดชาเขียวชั้นดีของญี่ปุ่น ปี 1191 พระ Eisai นำเมล็ดชามาจากจีน ให้พระ Myōe แห่งวัด Kōzan-ji ซึ่งปลูกที่ Toganoo และ Uji ภายหลังอุจิแซงหน้า ราวศตวรรษที่ 16 เกิดวิธีปลูกพรางแสง (oishita) ใช้ทำ tencha (ผงมัทฉะ) และ gyokuro (พรางแสงเกิน 20 วัน) ยอดแรกเก็บมือปลายเม.ย.–ปลายพ.ค. ความสูงที่พบเป็นตัวเลขจากฟาร์มเดียว (Ujitawara ราว 250 ม.) ไม่ใช่ค่าเฉลี่ยของพื้นที่",
+   "summary_en": "Uji is the home of Japan's finest green teas. In 1191 the priest Eisai brought tea seeds from China and gave some to Myoe of Kozan-ji, who planted them at Toganoo and Uji; Uji later overtook Toganoo. Shade-growing (oishita) emerged in the 16th century and gives tencha (matcha powder) and gyokuro (shaded over 20 days). First-flush buds are hand-picked from late April to late May. The 250 m altitude comes from one farm (Ujitawara), not a regional average.",
+   "confidence": "documented",
+   "sources": [
+    "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html",
+    "https://en.wikipedia.org/wiki/Japanese_tea",
+    "https://matsukazetea.com/pages/nagatani-tea-farm-ujitawara-region"
+   ]
+  },
+  {
+   "id": "shizuoka",
+   "th": "ชิซูโอกะ",
+   "en": "Shizuoka",
+   "short_th": "ชิซูโอกะ",
+   "short_en": "Shizuoka",
+   "emoji": "🗻",
+   "geo": {
+    "lat": 34.98,
+    "lon": 138.1,
+    "countries": [
+     "Japan"
+    ],
+    "place_th": "คาวาเนะ/มากิโนะฮาระ จังหวัดชิซูโอกะ",
+    "place_en": "Kawane / Makinohara area, Shizuoka Prefecture"
+   },
+   "alt_m": [
+    300,
+    600
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ชาแรกปลายฤดูใบไม้ผลิ ราวต้นพ.ค.",
+   "harvest_en": "First flush late spring, around early May",
+   "summary_th": "ชิซูโอกะอยู่ระหว่างภูเขาไฟฟูจิกับมหาสมุทรแปซิฟิก เป็นแหล่งชาใหญ่สุดของญี่ปุ่นมานาน ราว 36% ของ aracha ปี 2023 ตามจังหวัด (Ito En ว่าราว 40%) แต่ Kagoshima ตามมาติด (ปี 2019 แซงด้านมูลค่า) ชิซูโอกะหันมาทำ tencha สำหรับมัทฉะมากขึ้น ไร่แถบคาวาเนะอยู่สูง ฟาร์มหนึ่งระบุ 600 ม. อีกแห่ง 300 ม. จึงเป็นช่วงโดยประมาณ ชาแรกของไร่สูงเก็บราวต้นพ.ค.",
+   "summary_en": "Shizuoka lies between Mt. Fuji and the Pacific and has long been Japan's top tea region: about 36% of 2023 aracha per the prefecture (Ito En says about 40%), but Kagoshima is close and overtook it in value in 2019, so Shizuoka is shifting toward tencha for matcha. Kawane gardens are cited at 600 m by one farm and 300 m by another, so 300-600 m is approximate. High-garden first flush comes around early May.",
+   "confidence": "documented",
+   "sources": [
+    "https://www.itoen-global.com/allabout_greentea/production/regions.php",
+    "https://soranews24.com/2021/02/24/shizuoka-prefecture-may-lose-title-of-japans-biggest-tea-producer-to-rising-star-kagoshima/",
+    "https://matsukazetea.com/pages/tsuchiya-tea-farm-kawane-region"
+   ]
+  },
+  {
+   "id": "darjeeling",
+   "th": "ดาร์จีลิง",
+   "en": "Darjeeling",
+   "short_th": "ดาร์จีลิง",
+   "short_en": "Darjeeling",
+   "emoji": "🏔️",
+   "geo": {
+    "lat": 27.04,
+    "lon": 88.26,
+    "countries": [
+     "India"
+    ],
+    "place_th": "เนินเขาหิมาลัยตะวันออก เบงกอลตะวันตก",
+    "place_en": "Eastern Himalayan hills, West Bengal"
+   },
+   "alt_m": [
+    600,
+    2000
+   ],
+   "species": [
+    "sinensis",
+    "assamica"
+   ],
+   "harvest_th": "เก็บ 4 รอบ มี.ค.–พ.ย. (first flush มี.ค.–พ.ค.)",
+   "harvest_en": "4 flushes Mar-Nov (first flush Mar-May)",
+   "summary_th": "ดาร์จีลิงปลูกบนเนินหิมาลัยสูง 600–2,000 ม. เป็นหลักพันธุ์ var. sinensis ที่อังกฤษนำมา (Campbell ปลูกปี 1841 สวนเชิงพาณิชย์ปี 1856) ภายหลังเติม assamica ตามความต้องการตลาด ทำชาดำเป็นหลัก และบางสวนทำเขียว ขาว อูหลง first flush (มี.ค.–พ.ค.) อ่อนบาง second flush (พ.ค.–มิ.ย.) มีกลิ่น muscatel ปี 2004 เป็นสินค้าอินเดียแรกที่ได้คุ้มครอง GI และปี 2011 ได้ PGI ในสหภาพยุโรป",
+   "summary_en": "Darjeeling grows on Eastern Himalayan slopes at 600-2,000 m, mainly var. sinensis brought by the British (planted 1841, first commercial gardens 1856), with assamica added later. Mostly black tea, some green, white and oolong. First flush (Mar-May) is light; second flush (May-June) is muscatel. In 2004 it became India's first product with GI protection, and it gained EU PGI status in 2011.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darjeeling_tea",
+    "https://en.wikipedia.org/wiki/Camellia_sinensis"
+   ]
+  },
+  {
+   "id": "assam",
+   "th": "อัสสัม",
+   "en": "Assam",
+   "short_th": "อัสสัม",
+   "short_en": "Assam",
+   "emoji": "🌾",
+   "geo": {
+    "lat": 26.6,
+    "lon": 93.8,
+    "countries": [
+     "India"
+    ],
+    "place_th": "หุบเขาแม่น้ำพรหมบุตร รัฐอัสสัม",
+    "place_en": "Brahmaputra Valley, Assam"
+   },
+   "alt_m": [
+    0,
+    225
+   ],
+   "species": [
+    "assamica"
+   ],
+   "harvest_th": "first flush ปลายมี.ค. second flush ตามมา",
+   "harvest_en": "First flush late Mar; second flush later",
+   "summary_th": "อัสสัมคือแหล่งปลูกชาใหญ่สุดของโลกตามปริมาณผลิต ผลิตราว 680 ล้านกก./ปี บนที่ราบลุ่มพรหมบุตร ซึ่งต่างจากดาร์จีลิงและนีลคีรีที่อยู่ที่สูง ใช้ var. assamica ทำชาดำเข้ม รสมอลต์ มักขายเป็น breakfast tea ปี 1823 Robert Bruce พบต้นชาที่ชาว Singpho ชงดื่ม ความสูงโดยทั่วไป 'ใกล้ระดับน้ำทะเล' ตามบทความ ตัวเลข 225 ม. มาจากเว็บท่องเที่ยวของสวนเดียว ไม่ยืนยัน จึงเป็นค่าประมาณ",
+   "summary_en": "Assam is the world's largest tea-growing region by production (about 680 million kg a year), on the Brahmaputra lowlands, unlike highland Darjeeling and Nilgiri. It uses var. assamica to make strong, malty black tea, often sold as breakfast tea. In 1823 Robert Bruce saw Singpho people brewing the plant. Altitude is 'at or near sea level'; the 225 m figure is one estate on tourism pages, unverified, so 0-225 m is approximate.",
+   "confidence": "disputed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assam_tea"
+   ]
+  },
+  {
+   "id": "nilgiri",
+   "th": "นีลคีรี",
+   "en": "Nilgiri",
+   "short_th": "นีลคีรี",
+   "short_en": "Nilgiri",
+   "emoji": "🌫️",
+   "geo": {
+    "lat": 11.4,
+    "lon": 76.7,
+    "countries": [
+     "India"
+    ],
+    "place_th": "เทือกเขา Western Ghats รัฐทมิฬนาฑู",
+    "place_en": "Western Ghats, Tamil Nadu"
+   },
+   "alt_m": [
+    1000,
+    2500
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "เก็บเกือบทั้งปี พักช่วงหนาว ธ.ค.–ม.ค.",
+   "harvest_en": "Nearly year-round; dormant Dec-Jan",
+   "summary_th": "ชาของเนินเขา Nilgiri ใน Western Ghats สูงราว 1,000–2,500 ม. อังกฤษนำเมล็ดจีนมาปลูกปี 1835 และผลิตเชิงพาณิชย์ปี 1862 ปลูก var. sinensis เก็บยอดทุก ~10 วัน ราว 32 รอบต่อต้นต่อปี พักช่วงหนาวธ.ค.–ม.ค. ชารอบแรกหลังพักเรียก frost tea ทำชาดำเป็นหลัก ส่วนมากแบบ CTC สำหรับผสมและชาถุง ช่วงหลังเริ่มมี orthodox ด้วย และได้ GI ปี 2008",
+   "summary_en": "Nilgiri tea grows in the Western Ghats at about 1,000-2,500 m. The British planted Chinese seed in 1835; commercial production began in 1862. It is var. sinensis, plucked about every 10 days (about 32 pluckings a year), dormant in cold December-January; the first post-dormancy 'frost tea' (Jan-Mar) is prized. Mostly CTC black tea for blending and tea bags, with orthodox tea since the 2000s. GI status in 2008.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nilgiri_tea"
+   ]
+  },
+  {
+   "id": "sri-lanka-hill-country",
+   "th": "ศรีลังกา เขตที่สูง",
+   "en": "Sri Lanka high country",
+   "short_th": "ศรีลังกา ที่สูง",
+   "short_en": "Sri Lanka hills",
+   "emoji": "🦁",
+   "geo": {
+    "lat": 6.97,
+    "lon": 80.77,
+    "countries": [
+     "Sri Lanka"
+    ],
+    "place_th": "นุวะระเอลิยะและเขตที่สูงตอนกลาง",
+    "place_en": "Nuwara Eliya and the central highlands"
+   },
+   "alt_m": [
+    1200,
+    2000
+   ],
+   "species": [
+    "sinensis",
+    "assamica"
+   ],
+   "harvest_th": "ฤดูคุณภาพตามมรสุม (ไม่มีเดือนตายตัว)",
+   "harvest_en": "Quality seasons follow monsoons",
+   "summary_th": "ชาซีลอนเริ่มปลูกเชิงพาณิชย์ปี 1867 โดย James Taylor ศรีลังกาแบ่งตามความสูง: low grown ระดับน้ำทะเล–600 ม., mid grown 600–1,200 ม., high grown สูงกว่า 1,200 ม. (นุวะระเอลิยะเฉลี่ยราว 2,000 ม., Dimbula เกิน 1,250 ม.) ใช้ทั้ง assamica (ผลิตส่วนใหญ่) และ sinensis ทำชาดำ orthodox เป็นหลัก ฤดูคุณภาพขึ้นกับมรสุมสองรอบ (ธ.ค.–มี.ค. และ มิ.ย.–ก.ย.) แหล่งต่างกันเล็กน้อยที่ขอบเขตระดับ",
+   "summary_en": "Ceylon tea was introduced commercially in 1867 by James Taylor. Sri Lanka grades by elevation: low grown sea level-600 m, mid grown 600-1,200 m, high grown above 1,200 m (Nuwara Eliya averages about 2,000 m; Dimbula exceeds 1,250 m). Both assamica (the majority) and sinensis are grown, mainly orthodox black tea. Quality seasons follow the two monsoons (Dec-Mar and Jun-Sep). Sources differ slightly at grade boundaries.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tea_production_in_Sri_Lanka",
+    "https://teasrilanka.org/growing-regions"
+   ]
+  },
+  {
+   "id": "kenya-kericho",
+   "th": "เคนยา เคริโช",
+   "en": "Kenya Kericho",
+   "short_th": "เคนยา เคริโช",
+   "short_en": "Kenya Kericho",
+   "emoji": "🦒",
+   "geo": {
+    "lat": -0.37,
+    "lon": 35.28,
+    "countries": [
+     "Kenya"
+    ],
+    "place_th": "ที่ราบสูงเคริโช ทางตะวันตกของ Rift Valley",
+    "place_en": "Kericho highlands, west of the Rift Valley"
+   },
+   "alt_m": [
+    1800,
+    2500
+   ],
+   "species": [
+    "sinensis",
+    "assamica"
+   ],
+   "harvest_th": "เก็บได้ทั้งปี (ใกล้เส้นศูนย์สูตร)",
+   "harvest_en": "Picked all year (near the equator)",
+   "summary_th": "ชาเข้าเคนยาปี 1903 (G.W.L. Caine ปลูกที่ Limuru) ผลิตเชิงพาณิชย์ปี 1924 ที่ราบสูงเคริโชลาดจาก 2,500 ม. ลงมาราว 1,800 ม. ฝนราว 2,125 มม./ปี ในเขตปลูกชา เก็บได้ตลอดปีเพราะอยู่ใกล้เส้นศูนย์สูตร ส่วนใหญ่เป็นชาดำ CTC สำหรับผสม มีเขียว ขาว เหลือง ม่วงน้อยกว่า สถาบันวิจัยพัฒนาพันธุ์ (clone) กว่า 49 พันธุ์ แหล่งที่พบไม่ระบุสัดส่วน sinensis/assamica จึงใส่ทั้งคู่",
+   "summary_en": "Tea reached Kenya in 1903 (G.W.L. Caine, Limuru); commercial production began in 1924. The Kericho plateau slopes from 2,500 m to about 1,800 m, with about 2,125 mm of rain a year in the tea zone. Picking runs all year near the equator. Mostly CTC black tea for blending, with smaller volumes of green, white, yellow and purple. Over 49 clones have been released; the sources found do not split sinensis/assamica, so both are listed.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kenyan_tea",
+    "https://kericho.go.ke/templates/physiographic",
+    "https://www.kakuzi.co.ke/tea"
+   ]
+  },
+  {
+   "id": "taiwan-alishan",
+   "th": "ไต้หวัน อาลีซาน",
+   "en": "Taiwan Alishan",
+   "short_th": "ไต้หวัน อาลีซาน",
+   "short_en": "Taiwan Alishan",
+   "emoji": "🌄",
+   "geo": {
+    "lat": 23.51,
+    "lon": 120.8,
+    "countries": [
+     "Taiwan"
+    ],
+    "place_th": "อาลีซาน เจียอี้ ภาคกลางของไต้หวัน",
+    "place_en": "Alishan, Chiayi, central Taiwan"
+   },
+   "alt_m": [
+    1000,
+    1400
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ฤดูใบไม้ผลิ (กลาง พ.ค.–มิ.ย.) + ฤดูหนาว ปลาย ต.ค.",
+   "harvest_en": "Spring (mid-May/June) + winter (late Oct)",
+   "summary_th": "อาลีซานเป็นชา gaoshan (ชาภูเขาสูง สูงกว่า 1,000 ม.) ในภาคกลางของไต้หวัน เป็นอูหลงม้วนเป็นเม็ด ออกซิเดชันต่ำ (ตัวอย่าง 20%) กลิ่นหอมหวาน เก็บสองฤดู คือใบไม้ผลิกับฤดูหนาว (ปลาย ต.ค.) ชาหนาวนุ่มกว่า แหล่งต่างกันที่ฤดูใบไม้ผลิ: กลางพ.ค. หรือกลางมิ.ย. และต่างกันที่ความสูง: 1,000–1,400 ม. (วิกิพีเดีย) 800–1,600 ม. หรือฟาร์มหนึ่งราว 1,280 ม.",
+   "summary_en": "Alishan is a gaoshan (high-mountain, above 1,000 m) tea area in central Taiwan, making ball-rolled, lightly oxidised oolong (one example 20%). Two harvests: spring and winter (late October); winter tea is gentler. Sources disagree on spring timing (mid-May vs mid-June) and altitude (1,000-1,400 m on Wikipedia; 800-1,600 m elsewhere; one farm about 1,280 m).",
+   "confidence": "disputed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/High-mountain_tea",
+    "https://en.wikipedia.org/wiki/Oolong",
+    "https://aboxtik.com/alishan-tea/",
+    "https://www.teatrekker.com/alishan"
+   ]
+  },
+  {
+   "id": "thailand-mae-salong",
+   "th": "ไทย ดอยแม่สลอง",
+   "en": "Thailand Doi Mae Salong",
+   "short_th": "ดอยแม่สลอง",
+   "short_en": "Doi Mae Salong",
+   "emoji": "🇹🇭",
+   "geo": {
+    "lat": 20.17,
+    "lon": 99.62,
+    "countries": [
+     "Thailand"
+    ],
+    "place_th": "ดอยแม่สลอง (สันติคีรี) เชียงราย",
+    "place_en": "Doi Mae Salong (Santikhiri), Chiang Rai"
+   },
+   "alt_m": [
+    1200,
+    1367
+   ],
+   "species": [
+    "sinensis"
+   ],
+   "harvest_th": "ไม่พบแหล่งระบุฤดูเก็บที่ชัดเจน",
+   "harvest_en": "No source found for harvest season",
+   "summary_th": "ดอยแม่สลองในเชียงรายตั้งรกรากโดยอดีตทหารจีนคณะชาติ (KMT) ราว 15,000 คนในปี 1961 ปี 1982 รัฐบาลให้สิทธิอยู่อาศัยและสัญชาติไทย ชาถูกนำเข้าจากไต้หวันตั้งแต่ปี 1973 ปัจจุบันอูหลงเป็นพืชหลักและการชิมอูหลงเป็นกิจกรรมเด่น ยอดดอยสูง 1,367 ม. (บางแหล่ง 1,500 ม. ที่เจดีย์) หมู่บ้านเฉลี่ยราว 1,200 ม. ใส่ช่วง 1,200–1,367 ม. ส่วนฤดูเก็บและสัดส่วนสายพันธุ์ไม่พบแหล่งที่อ้างได้",
+   "summary_en": "Doi Mae Salong in Chiang Rai was settled by about 15,000 Kuomintang soldiers in 1961; in 1982 the government granted them residence and Thai citizenship. Tea was introduced from Taiwan in 1973 and oolong is now the main crop, with oolong tasting a headline activity. The summit is 1,367 m (some sources say 1,500 m at the chedi); a travel guide gives about 1,200 m for the village. No citable source for harvest season or variety split was found.",
+   "confidence": "documented",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doi_Mae_Salong"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "id": "east-asia",
+   "th": "เอเชียตะวันออก",
+   "en": "East Asia",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "sites": [
+    "yunnan-puerh",
+    "fujian-wuyi",
+    "hangzhou-longjing",
+    "uji",
+    "shizuoka",
+    "taiwan-alishan"
+   ]
+  },
+  {
+   "id": "south-asia",
+   "th": "เอเชียใต้",
+   "en": "South Asia",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "sites": [
+    "darjeeling",
+    "assam",
+    "nilgiri",
+    "sri-lanka-hill-country"
+   ]
+  },
+  {
+   "id": "southeast-asia",
+   "th": "เอเชียตะวันออกเฉียงใต้",
+   "en": "Southeast Asia",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "sites": [
+    "thailand-mae-salong"
+   ]
+  },
+  {
+   "id": "africa",
+   "th": "แอฟริกาตะวันออก",
+   "en": "East Africa",
+   "cont_th": "แอฟริกา",
+   "cont_en": "Africa",
+   "sites": [
+    "kenya-kericho"
+   ]
+  }
+ ]
+}

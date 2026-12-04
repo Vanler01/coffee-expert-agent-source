@@ -1,0 +1,2080 @@
+{
+ "_note": "v11 Machine Capable — ต้นทางเดียวของข้อมูลเครื่องชง 5 แบบ (plan §4.10.1) · ตัวเลขทุกตัวใช้ค่าเดียวกับ data/coffee/brewing.md + roast.md · แหล่งที่เปิดได้อยู่ใน sources · แก้ไฟล์นี้แล้วรัน python3 make_machines_data.py · dose_g.min/max/default = ขอบเขตของฟอร์มคำนวณ (ไม่ใช่ข้อเท็จจริง) · notes = ที่แหล่งไม่ตรงกัน (disputed)",
+ "machines": [
+  {
+   "id": "moka",
+   "th": "หม้อต้มโมก้า (Moka pot)",
+   "en": "Moka pot",
+   "emoji": "🫖",
+   "pressure_bar": [
+    1,
+    2
+   ],
+   "grind_rank": 3,
+   "grind_th": "กลางค่อนละเอียด (หยาบกว่าเอสเปรสโซ)",
+   "grind_en": "Medium-fine (coarser than espresso)",
+   "ratio": [
+    10,
+    10
+   ],
+   "dose_g": {
+    "default": 15,
+    "min": 5,
+    "max": 90
+   },
+   "temp_c": null,
+   "time_s": null,
+   "cup_ml": 50,
+   "roasts": [
+    "medium-dark"
+   ],
+   "parts": {
+    "boiler": {
+     "th": "หม้อต้มล่าง",
+     "en": "Boiler"
+    },
+    "water": {
+     "th": "น้ำ",
+     "en": "Water"
+    },
+    "valve": {
+     "th": "วาล์วนิรภัย",
+     "en": "Safety valve"
+    },
+    "funnel": {
+     "th": "กรวยใส่ผง",
+     "en": "Funnel filter"
+    },
+    "grounds": {
+     "th": "ผงกาแฟ",
+     "en": "Grounds"
+    },
+    "filterPlate": {
+     "th": "แผ่นกรอง",
+     "en": "Filter plate"
+    },
+    "gasket": {
+     "th": "ยางซีล",
+     "en": "Gasket"
+    },
+    "top": {
+     "th": "ห้องบน",
+     "en": "Top chamber"
+    },
+    "spout": {
+     "th": "เสากลาง",
+     "en": "Centre column"
+    },
+    "coffee": {
+     "th": "กาแฟ",
+     "en": "Coffee"
+    },
+    "lid": {
+     "th": "ฝา",
+     "en": "Lid"
+    },
+    "burner": {
+     "th": "เตา",
+     "en": "Stove"
+    }
+   },
+   "notes": [],
+   "steps": [
+    {
+     "title_th": "Moka pot (หม้อต้มกาแฟ)",
+     "title_en": "Moka pot",
+     "body_th": "ไอน้ำในหม้อล่างดันน้ำร้อนผ่านผงกาแฟขึ้นไปเก็บที่หม้อบน ด้วยแรงดันราว 1–2 บาร์ (เอสเปรสโซใช้ 9 บาร์) ได้กาแฟเข้มคล้ายเอสเปรสโซแต่ไม่มีครีมา",
+     "body_en": "Steam in the lower chamber pushes hot water up through the grounds into the top chamber at about 1–2 bar (espresso uses 9 bar). The coffee is strong like espresso but has no crema.",
+     "chips_th": [
+      "แรงดัน 1–2 บาร์",
+      "1 ถ้วย ≈ 50 ml",
+      "ขนาด 1–18 ถ้วย"
+     ],
+     "chips_en": [
+      "1–2 bar",
+      "1 cup ≈ 50 ml",
+      "sizes 1–18 cups"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "boiler",
+       "th": "หม้อต้มล่าง: ใส่น้ำ",
+       "en": "Boiler: holds the water",
+       "value": null
+      },
+      {
+       "part": "funnel",
+       "th": "กรวย: ใส่ผงกาแฟ",
+       "en": "Funnel: holds the grounds",
+       "value": null
+      },
+      {
+       "part": "top",
+       "th": "ห้องบน: กาแฟไหลขึ้นมาที่นี่",
+       "en": "Top chamber: coffee rises here",
+       "value": null
+      },
+      {
+       "part": "valve",
+       "th": "แรงดันไอน้ำ {v}",
+       "en": "Steam pressure {v}",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "1 · บดกาแฟ",
+     "title_en": "1 · Grind",
+     "body_th": "ใช้เมล็ดคั่วกลางค่อนเข้ม บดกลางค่อนละเอียด ละเอียดกว่าดริปแต่หยาบกว่าเอสเปรสโซ บดก่อนชงทันที เพราะกาแฟบดแล้วเสียกลิ่นใน 15–30 นาที",
+     "body_en": "Use a medium-dark roast, ground medium-fine: finer than drip but coarser than espresso. Grind right before brewing — ground coffee loses aroma within 15–30 minutes.",
+     "chips_th": [
+      "คั่ว Full City / Medium-Dark",
+      "บด กลางค่อนละเอียด",
+      "เมล็ดแนะนำ: บราซิล · โคลอมเบีย"
+     ],
+     "chips_en": [
+      "Full City / medium-dark roast",
+      "medium-fine grind",
+      "suggested: Brazil · Colombia"
+     ],
+     "lesson": "grind",
+     "callouts": [
+      {
+       "part": "funnel",
+       "th": "บดกลาง-ละเอียด หยาบกว่าเอสเปรสโซ",
+       "en": "Medium-fine, coarser than espresso",
+       "value": null
+      },
+      {
+       "part": "funnel",
+       "th": "ผงต่อรอบ {v}",
+       "en": "Dose {v}",
+       "value": {
+        "ref": "dose_g",
+        "unit": "g"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "2 · ถอดชิ้นส่วน",
+     "title_en": "2 · Take it apart",
+     "body_th": "หมุนหม้อบนออกจากหม้อล่าง แล้วยกกรวยกรองขึ้น จะได้ 3 ชิ้น: หม้อล่าง (มีวาล์วนิรภัย) · กรวยกรอง · หม้อบน (มียางซีลกับแผ่นกรองอยู่ด้านล่าง)",
+     "body_en": "Unscrew the top chamber and lift out the funnel. You get 3 parts: the boiler (with the safety valve), the funnel filter, and the top chamber (with a rubber gasket and filter plate underneath).",
+     "chips_th": [
+      "หม้อล่าง",
+      "กรวยกรอง",
+      "หม้อบน + ยางซีล"
+     ],
+     "chips_en": [
+      "boiler",
+      "funnel",
+      "top + gasket"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "boiler",
+       "th": "หม้อต้ม (มีวาล์วนิรภัย)",
+       "en": "Boiler with safety valve",
+       "value": null
+      },
+      {
+       "part": "funnel",
+       "th": "กรวยกรอง ยกออกได้",
+       "en": "Funnel lifts out",
+       "value": null
+      },
+      {
+       "part": "top",
+       "th": "ห้องบน มีแผ่นกรองกับยางซีล",
+       "en": "Top: filter plate and gasket",
+       "value": null
+      },
+      {
+       "part": "valve",
+       "th": "วาล์วนิรภัย",
+       "en": "Safety valve",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "3 · เติมน้ำ",
+     "title_en": "3 · Add water",
+     "body_th": "เติมน้ำในหม้อล่างไม่เกินระดับวาล์วนิรภัย เคล็ดลับ: ใช้น้ำร้อนเติมตั้งแต่แรก ช่วยลดเวลาที่กาแฟโดนความร้อน",
+     "body_en": "Fill the boiler no higher than the safety valve. Tip: start with hot water to shorten the time the coffee is exposed to heat.",
+     "chips_th": [
+      "หม้อ 3 ถ้วย ≈ 150 ml",
+      "ไม่เกินวาล์ว",
+      "ใช้น้ำร้อนได้"
+     ],
+     "chips_en": [
+      "3-cup pot ≈ 150 ml",
+      "below the valve",
+      "hot water is fine"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "water",
+       "th": "น้ำ : กาแฟ {v}",
+       "en": "Water to coffee {v}",
+       "value": {
+        "ref": "ratio",
+        "unit": ""
+       }
+      },
+      {
+       "part": "valve",
+       "th": "เติมน้ำไม่เกินวาล์วนี้",
+       "en": "Never fill above this valve",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "4 · ใส่กาแฟ",
+     "title_en": "4 · Add coffee",
+     "body_th": "ใส่กาแฟบดลงกรวยกรอง ปาดหน้าให้เรียบ ไม่ต้องกดอัด (ไม่แทมป์ ต่างจากเอสเปรสโซ)",
+     "body_en": "Fill the funnel with grounds and level the top. Do not press it down (no tamping, unlike espresso).",
+     "chips_th": [
+      "กาแฟ:น้ำ ≈ 1:10",
+      "น้ำ 150 ml → กาแฟ ≈ 15 g",
+      "ไม่ต้องกดอัด"
+     ],
+     "chips_en": [
+      "coffee:water ≈ 1:10",
+      "150 ml water → ≈ 15 g coffee",
+      "no tamping"
+     ],
+     "lesson": "tamp",
+     "callouts": [
+      {
+       "part": "grounds",
+       "th": "เกลี่ยให้เรียบ ห้ามกด",
+       "en": "Level it, do not press",
+       "value": null
+      },
+      {
+       "part": "funnel",
+       "th": "เติมผงจนเต็มกรวย",
+       "en": "Fill the funnel",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "5 · ประกอบกลับ",
+     "title_en": "5 · Reassemble",
+     "body_th": "วางกรวยกลับลงหม้อล่าง แล้วขันหม้อบนเข้ากับหม้อล่างให้แน่น",
+     "body_en": "Put the funnel back into the boiler, then screw the top chamber on tightly.",
+     "chips_th": [
+      "กรวยลงหม้อล่าง",
+      "ขันหม้อบนให้แน่น"
+     ],
+     "chips_en": [
+      "funnel into boiler",
+      "screw the top on tight"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "gasket",
+       "th": "ยางซีลต้องสะอาด ไม่งั้นรั่ว",
+       "en": "Keep the gasket clean or it leaks",
+       "value": null
+      },
+      {
+       "part": "top",
+       "th": "ขันห้องบนให้แน่น",
+       "en": "Screw the top on tight",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "6 · ตั้งบนเตา",
+     "title_en": "6 · On the stove",
+     "body_th": "ตั้งไฟอ่อนถึงกลาง เปิดฝาไว้เพื่อดูกาแฟไหล · เวลาขึ้นกับเตาและขนาดหม้อ ให้ดูกาแฟกับฟังเสียงแทนการจับเวลา",
+     "body_en": "Use low to medium heat and keep the lid open to watch. Timing depends on the stove and pot size, so watch and listen instead of using a timer.",
+     "chips_th": [
+      "ไฟอ่อน–กลาง",
+      "เปิดฝาดู"
+     ],
+     "chips_en": [
+      "low–medium heat",
+      "lid open"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "burner",
+       "th": "ไฟอ่อนถึงกลาง",
+       "en": "Low to medium heat",
+       "value": null
+      },
+      {
+       "part": "lid",
+       "th": "เปิดฝาไว้ดู",
+       "en": "Keep the lid open to watch",
+       "value": null
+      },
+      {
+       "part": "valve",
+       "th": "แรงดันขึ้นถึง {v}",
+       "en": "Pressure builds to {v}",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "7 · กาแฟไหลขึ้น",
+     "title_en": "7 · Coffee rises",
+     "body_th": "น้ำในหม้อล่างร้อนจนไอน้ำดันน้ำขึ้นผ่านผงกาแฟ กาแฟไหลออกจากท่อกลางมาเก็บที่หม้อบน",
+     "body_en": "The water heats until steam pushes it up through the grounds. Coffee flows out of the centre column into the top chamber.",
+     "chips_th": [
+      "ไอน้ำดันน้ำขึ้น",
+      "กาแฟออกจากท่อกลาง"
+     ],
+     "chips_en": [
+      "steam pushes water up",
+      "coffee from the column"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "spout",
+       "th": "กาแฟไหลออกจากเสากลาง",
+       "en": "Coffee flows from the column",
+       "value": null
+      },
+      {
+       "part": "coffee",
+       "th": "กาแฟรวมในห้องบน",
+       "en": "Coffee collects in the top",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "8 · ยกลงและเสิร์ฟ",
+     "title_en": "8 · Off the heat and serve",
+     "body_th": "เมื่อได้ยินเสียงเดือดฟู่ให้ยกลงทันที แล้วแช่ฐานในน้ำเย็นเพื่อหยุดการสกัด จากนั้นรินเสิร์ฟ",
+     "body_en": "When you hear the gurgling hiss, take it off the heat at once and cool the base in cold water to stop extraction, then pour.",
+     "chips_th": [
+      "ได้ยินเสียงฟู่ = ยกลง",
+      "แช่ฐานในน้ำเย็น"
+     ],
+     "chips_en": [
+      "hiss = off the heat",
+      "cool the base"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "burner",
+       "th": "ได้ยินเสียงฟู่ ยกลงทันที",
+       "en": "Hear the hiss: off the heat",
+       "value": null
+      },
+      {
+       "part": "boiler",
+       "th": "แช่ก้นในน้ำเย็น หยุดสกัด",
+       "en": "Cool the base in cold water",
+       "value": null
+      },
+      {
+       "part": "top",
+       "th": "รินเสิร์ฟ",
+       "en": "Pour and serve",
+       "value": null
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Moka pot",
+     "url": "https://en.wikipedia.org/wiki/Moka_pot"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    }
+   ]
+  },
+  {
+   "id": "espresso",
+   "th": "เครื่องชงเอสเปรสโซ",
+   "en": "Espresso machine",
+   "emoji": "☕",
+   "pressure_bar": [
+    8,
+    10
+   ],
+   "grind_rank": 2,
+   "grind_th": "ละเอียดมากคล้ายแป้ง",
+   "grind_en": "Very fine, like flour",
+   "ratio": [
+    1,
+    3
+   ],
+   "dose_g": {
+    "default": 18,
+    "min": 7,
+    "max": 21
+   },
+   "temp_c": [
+    90,
+    94
+   ],
+   "time_s": [
+    25,
+    30
+   ],
+   "roasts": [
+    "medium",
+    "medium-dark",
+    "dark"
+   ],
+   "parts": {
+    "power": {
+     "th": "ปุ่มเปิดเครื่อง",
+     "en": "Power switch"
+    },
+    "ready": {
+     "th": "ไฟพร้อมชง",
+     "en": "Ready light"
+    },
+    "brewBtn": {
+     "th": "ปุ่มชง",
+     "en": "Brew button"
+    },
+    "steamKnob": {
+     "th": "ลูกบิดสตีม",
+     "en": "Steam knob"
+    },
+    "wand": {
+     "th": "ก้านสตีม",
+     "en": "Steam wand"
+    },
+    "hotWater": {
+     "th": "ก๊อกน้ำร้อน",
+     "en": "Hot water tap"
+    },
+    "tank": {
+     "th": "แท็งก์น้ำ",
+     "en": "Water tank"
+    },
+    "gauge": {
+     "th": "เกจแรงดัน",
+     "en": "Pressure gauge"
+    },
+    "group": {
+     "th": "หัวชง",
+     "en": "Group head"
+    },
+    "portafilter": {
+     "th": "ด้ามชง",
+     "en": "Portafilter"
+    },
+    "basket": {
+     "th": "ตะกร้า",
+     "en": "Basket"
+    },
+    "grounds": {
+     "th": "ผงกาแฟ",
+     "en": "Grounds"
+    },
+    "tamper": {
+     "th": "แทมเปอร์",
+     "en": "Tamper"
+    },
+    "cup": {
+     "th": "แก้ว",
+     "en": "Cup"
+    },
+    "scale": {
+     "th": "ตาชั่ง",
+     "en": "Scale"
+    },
+    "crema": {
+     "th": "ครีมา",
+     "en": "Crema"
+    }
+   },
+   "notes": [
+    {
+     "th": "ratio ของเอสเปรสโซ = น้ำกาแฟที่ได้ (กรัม) ต่อกาแฟบด 1 กรัม: ปกติ 1:2 · Ristretto 1:1–1:1.5 (เข้ม หวานกว่า) · Lungo 1:3 ขึ้นไป (บาง ขมกว่า)",
+     "en": "Espresso ratio = grams of liquid out per gram of grounds: normal 1:2 · ristretto 1:1–1:1.5 (stronger, sweeter) · lungo 1:3 or more (thinner, more bitter)"
+    },
+    {
+     "th": "เวลาสกัดใช้ 25–30 วินาที (มาตรฐาน INEI ของอิตาลีกว้างกว่า: 25 ± 5 วินาที แรงดัน 9 ± 1 บาร์)",
+     "en": "Extraction time 25–30 s (the Italian INEI standard is wider: 25 ± 5 s at 9 ± 1 bar)"
+    }
+   ],
+   "steps": [
+    {
+     "title_th": "เครื่องชงเอสเปรสโซ",
+     "title_en": "Espresso machine",
+     "body_th": "ปั๊มดันน้ำร้อนผ่านผงกาแฟที่อัดแน่นในตะกร้าด้วยแรงดันราว 9 บาร์ ได้กาแฟเข้มข้นที่มีครีมา และเป็นฐานของลาเต้ คาปูชิโน่ มอคค่า",
+     "body_en": "A pump forces hot water through tightly packed grounds in the basket at about 9 bar, giving a concentrated shot with crema — the base of lattes, cappuccinos and mochas.",
+     "chips_th": [
+      "แรงดัน 9 ± 1 บาร์",
+      "น้ำ 90–94 °C",
+      "25–30 วินาที"
+     ],
+     "chips_en": [
+      "9 ± 1 bar",
+      "90–94 °C water",
+      "25–30 s"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "power",
+       "th": "เปิดเครื่อง รอไฟพร้อม",
+       "en": "Switch on, wait for ready",
+       "value": null
+      },
+      {
+       "part": "gauge",
+       "th": "เกจ: ระหว่างชงต้องอยู่ {v}",
+       "en": "Gauge: {v} while brewing",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      },
+      {
+       "part": "group",
+       "th": "หัวชง: น้ำ {v}",
+       "en": "Group head: water {v}",
+       "value": {
+        "ref": "temp_c",
+        "unit": "°C"
+       }
+      },
+      {
+       "part": "wand",
+       "th": "ก้านสตีม: ตีฟองนม",
+       "en": "Steam wand: froths milk",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "1 · ชั่งและบด",
+     "title_en": "1 · Weigh and grind",
+     "body_th": "ชั่งกาแฟ: ช็อตเดี่ยว ~7 g · ช็อตคู่ ~14–18 g (สูตรมาตรฐานในแอปใช้ 18 g) บดละเอียดมากคล้ายแป้ง และบดก่อนชงทันที",
+     "body_en": "Weigh the coffee: single ~7 g · double ~14–18 g (the app's standard recipe uses 18 g). Grind very fine, like flour, right before brewing.",
+     "chips_th": [
+      "Single ~7 g",
+      "Double ~14–18 g",
+      "บดละเอียดมาก"
+     ],
+     "chips_en": [
+      "single ~7 g",
+      "double ~14–18 g",
+      "very fine"
+     ],
+     "lesson": "grind",
+     "callouts": [
+      {
+       "part": "basket",
+       "th": "บดละเอียดแบบแป้ง",
+       "en": "Grind fine like flour",
+       "value": null
+      },
+      {
+       "part": "scale",
+       "th": "ชั่งผง {v}",
+       "en": "Weigh {v} coffee",
+       "value": {
+        "ref": "dose_g",
+        "unit": "g"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "2 · ใส่ผงลงตะกร้า",
+     "title_en": "2 · Dose the basket",
+     "body_th": "ถอดด้ามชง (portafilter) ออกจากหัวชง เช็ดตะกร้าให้แห้ง แล้วใส่ผงกาแฟให้กระจายเต็มตะกร้า",
+     "body_en": "Take the portafilter off the group head, wipe the basket dry, then fill it evenly with grounds.",
+     "chips_th": [
+      "ด้ามชง portafilter",
+      "ตะกร้าแห้ง",
+      "ผงกระจายเท่ากัน"
+     ],
+     "chips_en": [
+      "portafilter",
+      "dry basket",
+      "even bed"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "basket",
+       "th": "เช็ดตะกร้าให้แห้งก่อน",
+       "en": "Wipe the basket dry",
+       "value": null
+      },
+      {
+       "part": "portafilter",
+       "th": "ถอดออกจากหัวชง",
+       "en": "Take it off the group head",
+       "value": null
+      },
+      {
+       "part": "grounds",
+       "th": "เกลี่ยผงให้ทั่ว",
+       "en": "Spread the grounds evenly",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "3 · แทมป์ (กดอัด)",
+     "title_en": "3 · Tamp",
+     "body_th": "กดอัดผงกาแฟด้วยแทมเปอร์ให้แน่นและหน้าเรียบเสมอ ทักษะการแทมป์มีผลต่อคุณภาพช็อตโดยตรง ถ้าอัดแน่นเกินไปน้ำจะไหลช้าหรือหยด",
+     "body_en": "Press the grounds with the tamper so the bed is packed and level. Tamping skill directly affects the shot; packing too hard makes it run slow or drip.",
+     "chips_th": [
+      "กดให้เรียบ",
+      "ไม่เอียง",
+      "แน่นเกิน = ไหลช้า"
+     ],
+     "chips_en": [
+      "press level",
+      "not tilted",
+      "too tight = slow"
+     ],
+     "lesson": "tamp",
+     "callouts": [
+      {
+       "part": "tamper",
+       "th": "กดให้แน่นและเรียบ",
+       "en": "Press firm and level",
+       "value": null
+      },
+      {
+       "part": "basket",
+       "th": "ผิวผงต้องเรียบ ไม่เอียง",
+       "en": "Keep the bed level",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "4 · ใส่ด้ามชงเข้าเครื่อง",
+     "title_en": "4 · Lock in",
+     "body_th": "ใส่ด้ามชงเข้าหัวชงแล้วบิดล็อกให้แน่น ด้ามชงจะประกบกับยางซีลของเครื่อง ทำให้น้ำแรงดันสูงผ่านผงกาแฟได้",
+     "body_en": "Lock the portafilter into the group head. It seals against the machine's gasket so high-pressure water goes through the puck.",
+     "chips_th": [
+      "บิดล็อก",
+      "ซีลกับหัวชง"
+     ],
+     "chips_en": [
+      "twist to lock",
+      "seals to the group"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "group",
+       "th": "ล็อกด้ามชงเข้าหัวชง",
+       "en": "Lock into the group head",
+       "value": null
+      },
+      {
+       "part": "portafilter",
+       "th": "บิดจนแน่น ไม่รั่ว",
+       "en": "Turn until it seals",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "5 · กดชงและดูเกจ",
+     "title_en": "5 · Brew and watch the gauge",
+     "body_th": "วางแก้วบนตาชั่ง กดชง แล้วดูเข็มเกจแรงดันขึ้นไปราว 9 บาร์ น้ำกาแฟเริ่มไหลออกเป็นสายเล็ก ๆ",
+     "body_en": "Put the cup on a scale and start the shot. Watch the pressure gauge rise to about 9 bar as a thin stream starts to flow.",
+     "chips_th": [
+      "เข็ม ~9 บาร์",
+      "สายเล็กต่อเนื่อง"
+     ],
+     "chips_en": [
+      "needle ~9 bar",
+      "thin steady stream"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "brewBtn",
+       "th": "กดชง แล้วเริ่มจับเวลา",
+       "en": "Press to brew, start the timer",
+       "value": null
+      },
+      {
+       "part": "gauge",
+       "th": "เข็มต้องอยู่ {v}",
+       "en": "Needle should read {v}",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      },
+      {
+       "part": "scale",
+       "th": "วางแก้วบนตาชั่ง ตั้งศูนย์",
+       "en": "Cup on the scale, tare",
+       "value": null
+      },
+      {
+       "part": "ready",
+       "th": "ไฟพร้อมต้องติดก่อนชง",
+       "en": "Ready light on before brewing",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "6 · จับเวลาและหยุด",
+     "title_en": "6 · Time and stop",
+     "body_th": "หยุดเมื่อได้น้ำกาแฟราวสองเท่าของผง (18 g → 36 g) ในเวลา 25–30 วินาที ไหลเร็วเกิน = บดหยาบไป ไหลช้า/หยด = บดละเอียดไปหรืออัดแน่นเกิน",
+     "body_en": "Stop at about twice the dose in liquid (18 g → 36 g) within 25–30 s. Too fast = grind too coarse; slow or dripping = grind too fine or tamped too hard.",
+     "chips_th": [
+      "1:2 → 18 g ได้ 36 g",
+      "25–30 วินาที"
+     ],
+     "chips_en": [
+      "1:2 → 18 g in, 36 g out",
+      "25–30 s"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "scale",
+       "th": "หยุดที่ {v}",
+       "en": "Stop at {v}",
+       "value": {
+        "ref": "yield_g",
+        "unit": "g"
+       }
+      },
+      {
+       "part": "brewBtn",
+       "th": "ใช้เวลา {v} แล้วกดหยุด",
+       "en": "Stop within {v}",
+       "value": {
+        "ref": "time_s",
+        "unit": "s"
+       }
+      },
+      {
+       "part": "cup",
+       "th": "ไหลเร็วไป = บดละเอียดขึ้น",
+       "en": "Too fast: grind finer",
+       "value": null
+      },
+      {
+       "part": "crema",
+       "th": "ครีมาคลุมหน้ากาแฟ",
+       "en": "Crema covers the shot",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "7 · สตีมนม (เมนูนม) และเคาะกาก",
+     "title_en": "7 · Steam milk (milk drinks) and knock out",
+     "body_th": "เมนูนม: จุ่มเฉพาะปลายก้านสตีมใต้ผิวนมให้อากาศเข้าไม่เกิน 10 วินาที แล้วจุ่มลึกขึ้นให้นมหมุนวน ตีจนนมอุ่นราว 55–65 °C (ห้ามเดือด) เช็ดก้านทันที · จากนั้นเคาะกากออกจากตะกร้าและล้างด้ามชง",
+     "body_en": "Milk drinks: keep just the steam-wand tip under the milk surface to let air in for up to 10 s, then go deeper so the milk spins, and stop at about 55–65 °C (never boil). Wipe the wand right away. Then knock out the puck and rinse the portafilter.",
+     "chips_th": [
+      "นม 55–65 °C",
+      "ปลายก้านก่อน แล้วลึกขึ้น",
+      "เคาะกาก"
+     ],
+     "chips_en": [
+      "milk 55–65 °C",
+      "tip first, then deeper",
+      "knock out the puck"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "hotWater",
+       "th": "ก๊อกน้ำร้อน: ทำอเมริกาโน",
+       "en": "Hot water: for an americano",
+       "value": null
+      },
+      {
+       "part": "steamKnob",
+       "th": "บิดเปิดไอน้ำเพื่อทำนม",
+       "en": "Open the steam for milk",
+       "value": null
+      },
+      {
+       "part": "wand",
+       "th": "ปลายก้านใต้ผิวนม",
+       "en": "Wand tip just under the milk",
+       "value": null
+      },
+      {
+       "part": "portafilter",
+       "th": "เคาะกากทิ้ง ล้างด้าม",
+       "en": "Knock out and rinse",
+       "value": null
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Espresso",
+     "url": "https://en.wikipedia.org/wiki/Espresso"
+    },
+    {
+     "title": "Wikipedia — Espresso machine (Portafilter)",
+     "url": "https://en.wikipedia.org/wiki/Espresso_machine"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/serving.md (สตีมนม)",
+     "file": "data/coffee/serving.md"
+    }
+   ]
+  },
+  {
+   "id": "drip",
+   "th": "ดริป / Pour-over (V60)",
+   "en": "Pour-over (V60)",
+   "emoji": "🫗",
+   "pressure_bar": [
+    0,
+    0
+   ],
+   "grind_rank": 5,
+   "grind_th": "กลางค่อนละเอียด คล้ายน้ำตาลทราย",
+   "grind_en": "Medium-fine, like granulated sugar",
+   "ratio": [
+    15,
+    17
+   ],
+   "dose_g": {
+    "default": 20,
+    "min": 10,
+    "max": 40
+   },
+   "temp_c": [
+    92,
+    96
+   ],
+   "time_s": [
+    150,
+    210
+   ],
+   "roasts": [
+    "light",
+    "medium"
+   ],
+   "parts": {
+    "kettle": {
+     "th": "กาคอห่าน",
+     "en": "Gooseneck kettle"
+    },
+    "spout": {
+     "th": "ปลายพวย",
+     "en": "Spout"
+    },
+    "thermo": {
+     "th": "ที่วัดอุณหภูมิ",
+     "en": "Thermometer"
+    },
+    "dripper": {
+     "th": "ดริปเปอร์",
+     "en": "Dripper"
+    },
+    "paper": {
+     "th": "กระดาษกรอง",
+     "en": "Paper filter"
+    },
+    "grounds": {
+     "th": "ผงกาแฟ",
+     "en": "Grounds"
+    },
+    "server": {
+     "th": "เหยือก",
+     "en": "Server"
+    },
+    "coffee": {
+     "th": "กาแฟ",
+     "en": "Coffee"
+    },
+    "scale": {
+     "th": "ตาชั่ง",
+     "en": "Scale"
+    }
+   },
+   "notes": [],
+   "steps": [
+    {
+     "title_th": "ดริป / Pour-over",
+     "title_en": "Pour-over",
+     "body_th": "รินน้ำร้อนผ่านผงกาแฟในกรวยที่รองด้วยกระดาษกรอง น้ำไหลลงด้วยแรงโน้มถ่วง ไม่ใช้แรงดัน ได้รสสะอาดและกลิ่นชัด",
+     "body_en": "Hot water is poured over grounds in a paper-lined cone and drains by gravity — no pressure. The cup is clean with clear aroma.",
+     "chips_th": [
+      "ไม่ใช้แรงดัน",
+      "1:15–1:17",
+      "92–96 °C"
+     ],
+     "chips_en": [
+      "no pressure",
+      "1:15–1:17",
+      "92–96 °C"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "dripper",
+       "th": "ดริปเปอร์: ไหลด้วยแรงโน้มถ่วง",
+       "en": "Dripper: gravity, no pressure",
+       "value": null
+      },
+      {
+       "part": "kettle",
+       "th": "กาคอห่าน คุมสายน้ำ",
+       "en": "Gooseneck controls the pour",
+       "value": null
+      },
+      {
+       "part": "server",
+       "th": "เหยือกรับกาแฟ",
+       "en": "Server catches the coffee",
+       "value": null
+      },
+      {
+       "part": "scale",
+       "th": "ตาชั่ง: ชั่งน้ำและจับเวลา",
+       "en": "Scale: weight and timer",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "1 · ชั่งและบด",
+     "title_en": "1 · Weigh and grind",
+     "body_th": "ชั่งกาแฟ เช่น 20 g ต่อน้ำ 300–340 g บดกลางค่อนละเอียดคล้ายน้ำตาลทราย เหมาะกับเมล็ดคั่วอ่อนถึงคั่วกลาง",
+     "body_en": "Weigh the coffee, e.g. 20 g for 300–340 g of water. Grind medium-fine like granulated sugar. Light to medium roasts suit it best.",
+     "chips_th": [
+      "20 g → น้ำ 300–340 g",
+      "บดคล้ายน้ำตาลทราย"
+     ],
+     "chips_en": [
+      "20 g → 300–340 g water",
+      "sugar-like grind"
+     ],
+     "lesson": "grind",
+     "callouts": [
+      {
+       "part": "dripper",
+       "th": "บดกลาง-ละเอียดแบบน้ำตาลทราย",
+       "en": "Medium-fine like sugar",
+       "value": null
+      },
+      {
+       "part": "scale",
+       "th": "ชั่งผง {v}",
+       "en": "Weigh {v} coffee",
+       "value": {
+        "ref": "dose_g",
+        "unit": "g"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "2 · พับกระดาษและล้าง",
+     "title_en": "2 · Rinse the filter",
+     "body_th": "วางกระดาษกรองในดริปเปอร์บนเหยือก รินน้ำร้อนล้างกระดาษให้เปียกทั่ว แล้วเทน้ำล้างทิ้ง",
+     "body_en": "Place the paper filter in the dripper over the server, wet it with hot water, then discard the rinse water.",
+     "chips_th": [
+      "กระดาษกรอง",
+      "ล้างน้ำร้อน",
+      "เทน้ำทิ้ง"
+     ],
+     "chips_en": [
+      "paper filter",
+      "rinse hot",
+      "discard"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "paper",
+       "th": "ราดน้ำร้อนล้างกระดาษ",
+       "en": "Rinse the paper",
+       "value": null
+      },
+      {
+       "part": "server",
+       "th": "เททิ้งน้ำล้าง",
+       "en": "Discard the rinse water",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "3 · ใส่ผงและตั้งตาชั่ง",
+     "title_en": "3 · Add coffee, tare",
+     "body_th": "ใส่ผงกาแฟ เขย่าให้หน้าเรียบ วางทั้งชุดบนตาชั่งแล้วกดศูนย์ น้ำร้อน 92–96 °C",
+     "body_en": "Add the grounds, shake level, set everything on the scale and tare. Water at 92–96 °C.",
+     "chips_th": [
+      "หน้าเรียบ",
+      "ตาชั่ง = 0",
+      "92–96 °C"
+     ],
+     "chips_en": [
+      "level bed",
+      "scale = 0",
+      "92–96 °C"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "scale",
+       "th": "วางบนตาชั่ง กดตั้งศูนย์",
+       "en": "On the scale, tare",
+       "value": null
+      },
+      {
+       "part": "thermo",
+       "th": "น้ำ {v}",
+       "en": "Water {v}",
+       "value": {
+        "ref": "temp_c",
+        "unit": "°C"
+       }
+      },
+      {
+       "part": "grounds",
+       "th": "เขย่าผงให้เรียบ",
+       "en": "Shake the bed level",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "4 · Bloom",
+     "title_en": "4 · Bloom",
+     "body_th": "รินน้ำประมาณสองเท่าของน้ำหนักกาแฟ (20 g → ~40 g) แล้วรอ 30–45 วินาทีให้ก๊าซออก ผงจะฟูขึ้น",
+     "body_en": "Pour about twice the coffee weight in water (20 g → ~40 g) and wait 30–45 s for the gas to escape; the bed puffs up.",
+     "chips_th": [
+      "น้ำ 2 เท่าของกาแฟ",
+      "รอ 30–45 วินาที"
+     ],
+     "chips_en": [
+      "2× coffee weight",
+      "wait 30–45 s"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "spout",
+       "th": "เทน้ำราวสองเท่าของผง",
+       "en": "Pour about twice the dose",
+       "value": null
+      },
+      {
+       "part": "grounds",
+       "th": "ผงฟูขึ้น (bloom) รอสักครู่",
+       "en": "Bed puffs up, wait",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "5 · รินเป็นวง",
+     "title_en": "5 · Pour in circles",
+     "body_th": "รินน้ำเป็นวงกลมต่อเนื่องจนครบน้ำหนักน้ำที่ตั้งไว้ ด้วยกาน้ำคอห่านจะคุมสายน้ำได้ง่าย",
+     "body_en": "Pour in steady circles until you reach the target water weight; a gooseneck kettle makes the stream easy to control.",
+     "chips_th": [
+      "วงกลมต่อเนื่อง",
+      "กาคอห่าน"
+     ],
+     "chips_en": [
+      "steady circles",
+      "gooseneck kettle"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "spout",
+       "th": "เทวนเป็นวง สายน้ำนิ่ง",
+       "en": "Pour in steady circles",
+       "value": null
+      },
+      {
+       "part": "scale",
+       "th": "น้ำ : กาแฟ {v}",
+       "en": "Water to coffee {v}",
+       "value": {
+        "ref": "ratio",
+        "unit": ""
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "6 · รอน้ำไหลหมด",
+     "title_en": "6 · Draw down",
+     "body_th": "ปล่อยให้น้ำไหลผ่านจนหมด เวลารวมทั้งหมด 2:30–3:30 นาที ถ้าเร็วกว่านี้มากลองบดละเอียดขึ้น ถ้าช้ากว่ามากลองบดหยาบขึ้น",
+     "body_en": "Let it drain completely; total time 2:30–3:30. Much faster → grind finer; much slower → grind coarser.",
+     "chips_th": [
+      "รวม 2:30–3:30"
+     ],
+     "chips_en": [
+      "total 2:30–3:30"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "scale",
+       "th": "เวลารวม {v}",
+       "en": "Total time {v}",
+       "value": {
+        "ref": "time_s",
+        "unit": "s"
+       }
+      },
+      {
+       "part": "dripper",
+       "th": "ไหลเร็วไป = บดละเอียดขึ้น",
+       "en": "Too fast: grind finer",
+       "value": null
+      },
+      {
+       "part": "server",
+       "th": "กาแฟรวมในเหยือก",
+       "en": "Coffee collects here",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "7 · เสิร์ฟ",
+     "title_en": "7 · Serve",
+     "body_th": "ยกดริปเปอร์ออก ทิ้งกระดาษพร้อมกาก แล้วรินเสิร์ฟ",
+     "body_en": "Lift off the dripper, throw away the filter with the grounds, and serve.",
+     "chips_th": [
+      "ทิ้งกระดาษ + กาก"
+     ],
+     "chips_en": [
+      "bin filter + grounds"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "dripper",
+       "th": "ยกดริปเปอร์ออก",
+       "en": "Lift off the dripper",
+       "value": null
+      },
+      {
+       "part": "paper",
+       "th": "ทิ้งกระดาษพร้อมกาก",
+       "en": "Bin the filter and grounds",
+       "value": null
+      },
+      {
+       "part": "server",
+       "th": "รินเสิร์ฟ",
+       "en": "Pour and serve",
+       "value": null
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Drip coffee",
+     "url": "https://en.wikipedia.org/wiki/Drip_coffee"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    }
+   ]
+  },
+  {
+   "id": "frenchpress",
+   "th": "เฟรนช์เพรส (French press)",
+   "en": "French press",
+   "emoji": "🫙",
+   "pressure_bar": [
+    0,
+    0
+   ],
+   "grind_rank": 7,
+   "grind_th": "หยาบ คล้ายเกล็ดขนมปัง",
+   "grind_en": "Coarse, like breadcrumbs",
+   "ratio": [
+    15,
+    15
+   ],
+   "dose_g": {
+    "default": 20,
+    "min": 10,
+    "max": 60
+   },
+   "temp_c": [
+    93,
+    96
+   ],
+   "time_s": [
+    240,
+    240
+   ],
+   "roasts": [
+    "medium",
+    "medium-dark"
+   ],
+   "parts": {
+    "carafe": {
+     "th": "โถแก้ว",
+     "en": "Carafe"
+    },
+    "grounds": {
+     "th": "ผงกาแฟ",
+     "en": "Grounds"
+    },
+    "brew": {
+     "th": "กาแฟ",
+     "en": "Coffee"
+    },
+    "plunger": {
+     "th": "ฝาและก้านกด",
+     "en": "Lid and plunger"
+    },
+    "rod": {
+     "th": "ก้านกด",
+     "en": "Plunger rod"
+    },
+    "mesh": {
+     "th": "ตะแกรงโลหะ",
+     "en": "Metal mesh"
+    },
+    "fillLine": {
+     "th": "ขีดระดับน้ำ",
+     "en": "Fill line"
+    },
+    "timer": {
+     "th": "นาฬิกา",
+     "en": "Timer"
+    },
+    "cup": {
+     "th": "แก้ว",
+     "en": "Cup"
+    }
+   },
+   "notes": [],
+   "steps": [
+    {
+     "title_th": "เฟรนช์เพรส",
+     "title_en": "French press",
+     "body_th": "แช่ผงกาแฟในน้ำร้อนแล้วกดตะแกรงโลหะลง ไม่ใช้แรงดัน ได้บอดี้หนักและมีน้ำมันกาแฟติดมาด้วย",
+     "body_en": "Grounds steep in hot water, then a metal mesh is pressed down — no pressure. Heavy body with coffee oils in the cup.",
+     "chips_th": [
+      "แช่ 4 นาที",
+      "1:15",
+      "93–96 °C"
+     ],
+     "chips_en": [
+      "4 min steep",
+      "1:15",
+      "93–96 °C"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "carafe",
+       "th": "แช่ผงในน้ำร้อน ไม่มีแรงดัน",
+       "en": "Steeps, no pressure",
+       "value": null
+      },
+      {
+       "part": "mesh",
+       "th": "ตะแกรงกดกากลงก้น",
+       "en": "Mesh pushes grounds down",
+       "value": null
+      },
+      {
+       "part": "plunger",
+       "th": "ฝาพร้อมก้านกด",
+       "en": "Lid with plunger",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "1 · บดหยาบ",
+     "title_en": "1 · Grind coarse",
+     "body_th": "บดหยาบคล้ายเกล็ดขนมปัง ถ้าบดละเอียดเกินไปจะกดก้านยากและผงเล็ดลอดตะแกรงลงไปในแก้ว",
+     "body_en": "Grind coarse like breadcrumbs. Too fine makes the plunger hard to push and lets grounds slip past the mesh into the cup.",
+     "chips_th": [
+      "หยาบคล้ายเกล็ดขนมปัง",
+      "ละเอียดเกิน = กดยาก"
+     ],
+     "chips_en": [
+      "breadcrumb-coarse",
+      "too fine = hard to press"
+     ],
+     "lesson": "grind",
+     "callouts": [
+      {
+       "part": "carafe",
+       "th": "บดหยาบแบบเกล็ดขนมปัง",
+       "en": "Coarse like breadcrumbs",
+       "value": null
+      },
+      {
+       "part": "mesh",
+       "th": "บดละเอียดไป ผงลอดตะแกรง",
+       "en": "Too fine slips past the mesh",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "2 · ใส่ผงและน้ำ",
+     "title_en": "2 · Coffee and water",
+     "body_th": "ใส่ผงกาแฟลงโถ แล้วเทน้ำร้อน 93–96 °C ในอัตราส่วน 1:15 (เช่น 20 g ต่อน้ำ 300 g)",
+     "body_en": "Put the grounds in the carafe and pour 93–96 °C water at 1:15 (e.g. 20 g to 300 g water).",
+     "chips_th": [
+      "1:15",
+      "20 g → 300 g"
+     ],
+     "chips_en": [
+      "1:15",
+      "20 g → 300 g"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "grounds",
+       "th": "ผง {v}",
+       "en": "Coffee {v}",
+       "value": {
+        "ref": "dose_g",
+        "unit": "g"
+       }
+      },
+      {
+       "part": "fillLine",
+       "th": "น้ำ : กาแฟ {v}",
+       "en": "Water to coffee {v}",
+       "value": {
+        "ref": "ratio",
+        "unit": ""
+       }
+      },
+      {
+       "part": "brew",
+       "th": "น้ำ {v}",
+       "en": "Water {v}",
+       "value": {
+        "ref": "temp_c",
+        "unit": "°C"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "3 · ปิดฝาแช่ 4 นาที",
+     "title_en": "3 · Lid on, steep 4 min",
+     "body_th": "วางฝาพร้อมก้านกดไว้ด้านบน (ยังไม่กด) แล้วจับเวลา 4 นาที",
+     "body_en": "Set the lid with the plunger on top (don't press yet) and time 4 minutes.",
+     "chips_th": [
+      "4 นาที",
+      "ยังไม่กด"
+     ],
+     "chips_en": [
+      "4 minutes",
+      "don't press yet"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "timer",
+       "th": "แช่ {v}",
+       "en": "Steep {v}",
+       "value": {
+        "ref": "time_s",
+        "unit": "s"
+       }
+      },
+      {
+       "part": "plunger",
+       "th": "วางฝา ยังไม่กด",
+       "en": "Lid on, don't press yet",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "4 · กดลงช้า ๆ",
+     "title_en": "4 · Press slowly",
+     "body_th": "กดก้านกรองลงช้า ๆ จนสุด ตะแกรงจะดันกากลงไปก้นโถ",
+     "body_en": "Press the plunger down slowly all the way; the mesh pushes the grounds to the bottom.",
+     "chips_th": [
+      "กดช้า ๆ",
+      "จนสุด"
+     ],
+     "chips_en": [
+      "press slowly",
+      "all the way"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "rod",
+       "th": "กดลงช้า ๆ จนสุด",
+       "en": "Press slowly all the way",
+       "value": null
+      },
+      {
+       "part": "mesh",
+       "th": "ตะแกรงดันกากลงก้น",
+       "en": "Mesh pushes grounds down",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "5 · รินออกทันที",
+     "title_en": "5 · Pour at once",
+     "body_th": "รินกาแฟออกจากโถทันทีหลังกด ถ้าทิ้งไว้ในโถกาแฟจะสกัดต่อจนขม",
+     "body_en": "Pour everything out right after pressing; left in the carafe it keeps extracting and turns bitter.",
+     "chips_th": [
+      "รินทันที",
+      "ทิ้งไว้ = ขม"
+     ],
+     "chips_en": [
+      "pour now",
+      "left in = bitter"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "carafe",
+       "th": "รินออกให้หมดทันที",
+       "en": "Pour it all out now",
+       "value": null
+      },
+      {
+       "part": "cup",
+       "th": "ค้างในโถนาน = ขม",
+       "en": "Left in the carafe = bitter",
+       "value": null
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — French press",
+     "url": "https://en.wikipedia.org/wiki/French_press"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    }
+   ]
+  },
+  {
+   "id": "aeropress",
+   "th": "แอโรเพรส (AeroPress)",
+   "en": "AeroPress",
+   "emoji": "🧪",
+   "pressure_bar": [
+    0.25,
+    0.75
+   ],
+   "grind_rank": 4,
+   "grind_th": "กลางถึงกลางค่อนละเอียด",
+   "grind_en": "Medium to medium-fine",
+   "ratio": [
+    12,
+    15
+   ],
+   "dose_g": {
+    "default": 15,
+    "min": 14,
+    "max": 20
+   },
+   "temp_c": [
+    80,
+    90
+   ],
+   "time_s": [
+    60,
+    120
+   ],
+   "roasts": [
+    "light",
+    "medium"
+   ],
+   "parts": {
+    "chamber": {
+     "th": "กระบอก",
+     "en": "Chamber"
+    },
+    "marks": {
+     "th": "ขีดระดับ",
+     "en": "Level marks"
+    },
+    "brew": {
+     "th": "กาแฟ",
+     "en": "Coffee"
+    },
+    "puck": {
+     "th": "ก้อนกาก",
+     "en": "Puck"
+    },
+    "cap": {
+     "th": "ฝากรอง",
+     "en": "Filter cap"
+    },
+    "paper": {
+     "th": "กระดาษกรอง",
+     "en": "Paper filter"
+    },
+    "plunger": {
+     "th": "ลูกสูบ",
+     "en": "Plunger"
+    },
+    "seal": {
+     "th": "ยางลูกสูบ",
+     "en": "Rubber seal"
+    },
+    "stirrer": {
+     "th": "ไม้คน",
+     "en": "Stirrer"
+    },
+    "timer": {
+     "th": "นาฬิกา",
+     "en": "Timer"
+    },
+    "mug": {
+     "th": "แก้ว",
+     "en": "Mug"
+    }
+   },
+   "notes": [
+    {
+     "th": "แรงดันจากมือกด: แต่ละแหล่งระบุต่างกันราว 0.25–0.75 บาร์ (ต่ำกว่า 1 บาร์ จึงไม่ใช่เอสเปรสโซจริง)",
+     "en": "Hand-press pressure: sources differ, roughly 0.25–0.75 bar (under 1 bar, so it is not true espresso)"
+    },
+    {
+     "th": "ระดับคั่ว: brewing.md บอกว่าใช้ได้ทุกระดับ แต่ roast.md บอกคั่วอ่อนถึงคั่วกลาง — แอปยึดคั่วอ่อน–กลางและเตือนเมื่อเลือกนอกช่วงนี้",
+     "en": "Roast: brewing.md says any roast works, roast.md says light to medium — the app follows light–medium and warns outside it"
+    }
+   ],
+   "steps": [
+    {
+     "title_th": "แอโรเพรส",
+     "title_en": "AeroPress",
+     "body_th": "แช่ผงกาแฟในกระบอกแล้วใช้มือกดลูกสูบดันน้ำผ่านกระดาษกรอง แรงดันต่ำกว่า 1 บาร์ ยืดหยุ่นสูงและพกพาง่าย",
+     "body_en": "Grounds steep in the chamber, then you push the plunger by hand through a paper filter at under 1 bar. Flexible and easy to carry.",
+     "chips_th": [
+      "< 1 บาร์",
+      "1:12–1:15",
+      "80–90 °C"
+     ],
+     "chips_en": [
+      "< 1 bar",
+      "1:12–1:15",
+      "80–90 °C"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "chamber",
+       "th": "แช่ผงในกระบอก",
+       "en": "Grounds steep in here",
+       "value": null
+      },
+      {
+       "part": "plunger",
+       "th": "กดด้วยมือ แรงดัน {v}",
+       "en": "Hand press, {v}",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      },
+      {
+       "part": "cap",
+       "th": "ฝาใส่กระดาษกรอง",
+       "en": "Cap holds the paper filter",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "1 · ชั่งและบด",
+     "title_en": "1 · Weigh and grind",
+     "body_th": "ชั่งกาแฟ 14–20 g (สูตรมาตรฐานการแข่งขัน) บดกลางถึงกลางค่อนละเอียด",
+     "body_en": "Weigh 14–20 g (competition-standard recipes) and grind medium to medium-fine.",
+     "chips_th": [
+      "14–20 g",
+      "บดกลาง"
+     ],
+     "chips_en": [
+      "14–20 g",
+      "medium grind"
+     ],
+     "lesson": "grind",
+     "callouts": [
+      {
+       "part": "chamber",
+       "th": "ผง {v} บดกลางถึงกลางละเอียด",
+       "en": "Dose {v}, medium-fine",
+       "value": {
+        "ref": "dose_g",
+        "unit": "g"
+       }
+      }
+     ]
+    },
+    {
+     "title_th": "2 · ใส่กระดาษกรอง",
+     "title_en": "2 · Filter in the cap",
+     "body_th": "ใส่กระดาษกรองในฝากรอง รินน้ำร้อนล้าง แล้วขันฝาเข้ากับกระบอก วางบนแก้ว",
+     "body_en": "Put a paper filter in the cap, rinse it, screw the cap onto the chamber and set it on the mug.",
+     "chips_th": [
+      "ฝากรอง + กระดาษ",
+      "วางบนแก้ว"
+     ],
+     "chips_en": [
+      "cap + paper",
+      "on the mug"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "paper",
+       "th": "ล้างกระดาษด้วยน้ำร้อน",
+       "en": "Rinse the paper",
+       "value": null
+      },
+      {
+       "part": "cap",
+       "th": "ขันฝาเข้ากระบอก",
+       "en": "Screw the cap on",
+       "value": null
+      },
+      {
+       "part": "mug",
+       "th": "วางบนแก้ว",
+       "en": "Set on the mug",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "3 · ใส่ผงและน้ำ",
+     "title_en": "3 · Coffee and water",
+     "body_th": "ใส่ผงกาแฟ แล้วเทน้ำ 80–90 °C ในอัตราส่วน 1:12–1:15 (น้ำ 200–230 ml) คนเบา ๆ",
+     "body_en": "Add the grounds, pour 80–90 °C water at 1:12–1:15 (200–230 ml) and stir gently.",
+     "chips_th": [
+      "80–90 °C",
+      "น้ำ 200–230 ml"
+     ],
+     "chips_en": [
+      "80–90 °C",
+      "200–230 ml water"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "marks",
+       "th": "น้ำ : กาแฟ {v}",
+       "en": "Water to coffee {v}",
+       "value": {
+        "ref": "ratio",
+        "unit": ""
+       }
+      },
+      {
+       "part": "brew",
+       "th": "น้ำ {v}",
+       "en": "Water {v}",
+       "value": {
+        "ref": "temp_c",
+        "unit": "°C"
+       }
+      },
+      {
+       "part": "stirrer",
+       "th": "คนเบา ๆ",
+       "en": "Stir gently",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "4 · แช่ 1–2 นาที",
+     "title_en": "4 · Steep 1–2 min",
+     "body_th": "ใส่ลูกสูบพอให้ปิดกระบอกกันน้ำหยด แล้วแช่ 1–2 นาที (วิธีกลับหัว Inverted ช่วยคุมเวลาแช่ได้ดีกว่า)",
+     "body_en": "Seat the plunger just enough to stop dripping and steep 1–2 minutes (the inverted method gives better control of steep time).",
+     "chips_th": [
+      "แช่ 1–2 นาที",
+      "Inverted ได้"
+     ],
+     "chips_en": [
+      "steep 1–2 min",
+      "inverted works"
+     ],
+     "lesson": "timing",
+     "callouts": [
+      {
+       "part": "timer",
+       "th": "แช่ {v}",
+       "en": "Steep {v}",
+       "value": {
+        "ref": "time_s",
+        "unit": "s"
+       }
+      },
+      {
+       "part": "seal",
+       "th": "เสียบลูกสูบกันหยด",
+       "en": "Seat the plunger to stop drips",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "5 · กดลงช้า ๆ",
+     "title_en": "5 · Press slowly",
+     "body_th": "กดลูกสูบลงช้า ๆ ประมาณ 20–30 วินาที แรงกดของมือสร้างแรงดันต่ำกว่า 1 บาร์",
+     "body_en": "Press the plunger down slowly over about 20–30 s; your hand makes under 1 bar of pressure.",
+     "chips_th": [
+      "กด 20–30 วินาที",
+      "< 1 บาร์"
+     ],
+     "chips_en": [
+      "press 20–30 s",
+      "< 1 bar"
+     ],
+     "lesson": "gauge",
+     "callouts": [
+      {
+       "part": "plunger",
+       "th": "กดช้า ๆ แรงดัน {v}",
+       "en": "Press slowly, {v}",
+       "value": {
+        "ref": "pressure_bar",
+        "unit": "bar"
+       }
+      },
+      {
+       "part": "mug",
+       "th": "กาแฟไหลลงแก้ว",
+       "en": "Coffee into the mug",
+       "value": null
+      }
+     ]
+    },
+    {
+     "title_th": "6 · เสิร์ฟและดันกากทิ้ง",
+     "title_en": "6 · Serve and pop the puck",
+     "body_th": "ยกกระบอกออกจากแก้ว ถอดฝากรองแล้วดันกากกับกระดาษทิ้งลงถังได้เลย",
+     "body_en": "Lift the chamber off the mug, remove the cap and push the puck and filter straight into the bin.",
+     "chips_th": [
+      "ดันกากทิ้ง"
+     ],
+     "chips_en": [
+      "pop the puck"
+     ],
+     "lesson": null,
+     "callouts": [
+      {
+       "part": "cap",
+       "th": "ถอดฝากรอง",
+       "en": "Remove the cap",
+       "value": null
+      },
+      {
+       "part": "puck",
+       "th": "ดันกากทิ้งถังขยะ",
+       "en": "Pop the puck in the bin",
+       "value": null
+      },
+      {
+       "part": "chamber",
+       "th": "ยกกระบอกออกจากแก้ว",
+       "en": "Lift off the mug",
+       "value": null
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — AeroPress",
+     "url": "https://en.wikipedia.org/wiki/AeroPress"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "gauge",
+   "title_th": "แรงดันและเกจ",
+   "title_en": "Pressure and the gauge",
+   "body_th": "แรงดันคือสิ่งที่ดันน้ำผ่านผงกาแฟ เอสเปรสโซใช้ 9 บาร์ (มาตรฐานอิตาลี 9 ± 1 บาร์) ถ้าเครื่องมีเกจ ให้ดูเข็มตอนชงว่าขึ้นมาอยู่แถว 9 บาร์ · Moka Pot ใช้แรงดันไอน้ำ 1–2 บาร์ · AeroPress ใช้แรงกดมือต่ำกว่า 1 บาร์ · ดริปและเฟรนช์เพรสไม่ใช้แรงดัน อาศัยแรงโน้มถ่วงหรือการแช่",
+   "body_en": "Pressure is what pushes water through the grounds. Espresso uses 9 bar (Italian standard 9 ± 1 bar); if the machine has a gauge, check the needle sits around 9 bar while brewing. A moka pot uses 1–2 bar of steam pressure, an AeroPress under 1 bar from your hand, and drip and French press use no pressure — just gravity or steeping.",
+   "machines": [
+    "espresso",
+    "moka",
+    "aeropress",
+    "drip",
+    "frenchpress"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Espresso",
+     "url": "https://en.wikipedia.org/wiki/Espresso"
+    },
+    {
+     "title": "Wikipedia — Moka pot",
+     "url": "https://en.wikipedia.org/wiki/Moka_pot"
+    },
+    {
+     "title": "Wikipedia — AeroPress",
+     "url": "https://en.wikipedia.org/wiki/AeroPress"
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "title_th": "การจับเวลา",
+   "title_en": "Timing",
+   "body_th": "เวลาสัมผัสระหว่างน้ำกับกาแฟเป็นตัวแปรหลักของการสกัด: เอสเปรสโซ 25–30 วินาที · ดริปรวม 2:30–3:30 นาที (Bloom 30–45 วินาที) · เฟรนช์เพรสแช่ 4 นาที · AeroPress แช่ 1–2 นาทีแล้วกด 20–30 วินาที · Moka Pot ไม่จับเวลา ให้ฟังเสียงเดือดฟู่แล้วยกลงทันที · สั้นไป = สกัดน้อย (เปรี้ยว) ยาวไป = สกัดเกิน (ขม)",
+   "body_en": "Contact time is a main extraction variable: espresso 25–30 s · drip 2:30–3:30 total (bloom 30–45 s) · French press 4 min steep · AeroPress 1–2 min steep then 20–30 s press · moka pot is not timed — take it off when you hear the gurgle. Too short = under-extracted (sour), too long = over-extracted (bitter).",
+   "machines": [
+    "espresso",
+    "drip",
+    "frenchpress",
+    "aeropress",
+    "moka"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Espresso",
+     "url": "https://en.wikipedia.org/wiki/Espresso"
+    },
+    {
+     "title": "Wikipedia — Drip coffee",
+     "url": "https://en.wikipedia.org/wiki/Drip_coffee"
+    }
+   ]
+  },
+  {
+   "id": "tamp",
+   "title_th": "การแทมป์ (กดอัด)",
+   "title_en": "Tamping",
+   "body_th": "การแทมป์คือการกดอัดและปาดผงกาแฟในตะกร้าให้แน่นและหน้าเรียบก่อนชงเอสเปรสโซ ทักษะการแทมป์มีผลต่อคุณภาพช็อต อัดแน่นเกินไปน้ำจะไหลช้าหรือหยด · ส่วน Moka Pot ห้ามกดอัด แค่ปาดหน้าให้เรียบ",
+   "body_en": "Tamping means packing and levelling the grounds in the basket before pulling espresso. Tamping skill affects the shot; packing too hard makes it run slow or drip. A moka pot must not be tamped — just level the top.",
+   "machines": [
+    "espresso",
+    "moka"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Espresso",
+     "url": "https://en.wikipedia.org/wiki/Espresso"
+    },
+    {
+     "title": "Wikipedia — Moka pot",
+     "url": "https://en.wikipedia.org/wiki/Moka_pot"
+    }
+   ]
+  },
+  {
+   "id": "grind",
+   "title_th": "ความละเอียดของการบด",
+   "title_en": "Grind size",
+   "body_th": "เรียงจากหยาบไปละเอียด: Cold Brew · French Press · Chemex · V60 · AeroPress · Moka Pot · Espresso · Turkish · เครื่องบดแบบเฟือง (Burr) ให้ขนาดสม่ำเสมอกว่าแบบใบมีดมาก ทำให้สกัดสม่ำเสมอ · บดก่อนชงทันทีเพราะกาแฟบดแล้วเสียกลิ่นใน 15–30 นาที",
+   "body_en": "Coarse to fine: cold brew · French press · Chemex · V60 · AeroPress · moka pot · espresso · Turkish. A burr grinder gives far more even particles than a blade grinder, so extraction is more even. Grind right before brewing — ground coffee loses aroma in 15–30 minutes.",
+   "machines": [
+    "moka",
+    "espresso",
+    "drip",
+    "frenchpress",
+    "aeropress"
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia — Burr mill",
+     "url": "https://en.wikipedia.org/wiki/Burr_mill"
+    },
+    {
+     "title": "Wikipedia — French press",
+     "url": "https://en.wikipedia.org/wiki/French_press"
+    }
+   ]
+  },
+  {
+   "id": "bean",
+   "title_th": "เลือกเมล็ดและระดับคั่ว",
+   "title_en": "Choosing beans and roast",
+   "body_th": "ดริป V60: คั่วอ่อนถึงกลาง · เฟรนช์เพรส: กลางถึงกลางค่อนเข้ม · Moka Pot: กลางค่อนเข้ม · เอสเปรสโซ: กลางถึงกลางค่อนเข้ม (เมนูนมใช้กลางค่อนเข้มถึงเข้ม) · AeroPress: อ่อนถึงกลาง · คั่วอ่อนใช้น้ำร้อนกว่า (93–96 °C) คั่วเข้มใช้ 88–92 °C · พักเมล็ดหลังคั่ว 3–7 วันสำหรับดริป และ 7–21 วันสำหรับเอสเปรสโซ",
+   "body_en": "Pour-over V60: light to medium · French press: medium to medium-dark · moka pot: medium-dark · espresso: medium to medium-dark (milk drinks medium-dark to dark) · AeroPress: light to medium. Light roasts want hotter water (93–96 °C), dark roasts 88–92 °C. Rest beans 3–7 days after roasting for drip and 7–21 days for espresso.",
+   "machines": [
+    "drip",
+    "frenchpress",
+    "moka",
+    "espresso",
+    "aeropress"
+   ],
+   "sources": [
+    {
+     "title": "Coffee Expert Agent — data/coffee/roast.md",
+     "file": "data/coffee/roast.md"
+    },
+    {
+     "title": "Coffee Expert Agent — data/coffee/brewing.md",
+     "file": "data/coffee/brewing.md"
+    }
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "symptom": "sour",
+   "th": "เปรี้ยวแหลม บาง",
+   "en": "Sour and thin",
+   "actions": [
+    {
+     "param": "grind",
+     "dir": -1,
+     "th": "บดละเอียดขึ้น",
+     "en": "Grind finer"
+    },
+    {
+     "param": "temp",
+     "dir": 1,
+     "th": "เพิ่มอุณหภูมิน้ำ",
+     "en": "Use hotter water"
+    },
+    {
+     "param": "time",
+     "dir": 1,
+     "th": "เพิ่มเวลาสกัด",
+     "en": "Extract longer"
+    }
+   ]
+  },
+  {
+   "symptom": "bitter",
+   "th": "ขม ฝาด",
+   "en": "Bitter and astringent",
+   "actions": [
+    {
+     "param": "grind",
+     "dir": 1,
+     "th": "บดหยาบขึ้น",
+     "en": "Grind coarser"
+    },
+    {
+     "param": "temp",
+     "dir": -1,
+     "th": "ลดอุณหภูมิน้ำ",
+     "en": "Use cooler water"
+    },
+    {
+     "param": "time",
+     "dir": -1,
+     "th": "ลดเวลาสกัด",
+     "en": "Extract shorter"
+    }
+   ]
+  },
+  {
+   "symptom": "weak",
+   "th": "จืด บาง",
+   "en": "Weak and watery",
+   "actions": [
+    {
+     "param": "dose",
+     "dir": 1,
+     "th": "เพิ่มปริมาณกาแฟ",
+     "en": "Use more coffee"
+    },
+    {
+     "param": "ratio",
+     "dir": -1,
+     "th": "ลดปริมาณน้ำ",
+     "en": "Use less water"
+    }
+   ]
+  },
+  {
+   "symptom": "strong",
+   "th": "เข้มเกิน หนักเกิน",
+   "en": "Too strong",
+   "actions": [
+    {
+     "param": "dose",
+     "dir": -1,
+     "th": "ลดปริมาณกาแฟ (กลับด้านของข้อ \"จืด\")",
+     "en": "Use less coffee (the reverse of \"weak\")"
+    },
+    {
+     "param": "ratio",
+     "dir": 1,
+     "th": "เพิ่มปริมาณน้ำ (กลับด้านของข้อ \"จืด\")",
+     "en": "Use more water (the reverse of \"weak\")"
+    }
+   ]
+  }
+ ],
+ "moka_tips": {
+  "sour": [
+   {
+    "th": "ไม่มีปุ่มคุมอุณหภูมิ/เวลา: ลองบดละเอียดขึ้นทีละน้อย (ยังต้องหยาบกว่าเอสเปรสโซ)",
+    "en": "No temperature/time control: grind a little finer (still coarser than espresso)"
+   }
+  ],
+  "bitter": [
+   {
+    "th": "ยกลงทันทีเมื่อได้ยินเสียงเดือดฟู่ แล้วแช่ฐานในน้ำเย็นเพื่อหยุดการสกัด",
+    "en": "Take it off the heat as soon as you hear the gurgle and cool the base in cold water"
+   },
+   {
+    "th": "ใช้น้ำร้อนเติมตั้งแต่แรก ลดเวลาที่กาแฟโดนความร้อน",
+    "en": "Start with hot water to cut the time the coffee sits on the heat"
+   }
+  ],
+  "weak": [],
+  "strong": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tasks": {
+  "main": {
+   "main": true,
+   "msg": "goldfish \u0e15\u0e23\u0e27\u0e08\u0e41\u0e1c\u0e19 \u00a74.10",
+   "pct": 15.0,
+   "started": 1795646161.911374,
+   "state": "running",
+   "title": "Coffee v11",
+   "updated": 1796070697.514873
+  },
+  "research": {
+   "main": false,
+   "msg": "reading plan",
+   "pct": 3.0,
+   "started": 1795646277.472569,
+   "state": "running",
+   "updated": 1795646277.472576
+  },
+  "w1-coffee": {
+   "main": false,
+   "msg": "done",
+   "pct": 100.0,
+   "started": 1795701011.009185,
+   "state": "done",
+   "updated": 1795702305.661317
+  },
+  "w2-tea": {
+   "main": false,
+   "msg": "done",
+   "pct": 100.0,
+   "started": 1795701011.670444,
+   "state": "done",
+   "updated": 1795701452.471481
+  },
+  "w3a-tr-coffee": {
+   "main": false,
+   "msg": "done",
+   "pct": 100.0,
+   "started": 1795702383.102986,
+   "state": "done",
+   "updated": 1795702755.528225
+  },
+  "w3b-tr-tea": {
+   "main": false,
+   "msg": "done",
+   "pct": 100.0,
+   "started": 1795702502.388695,
+   "state": "done",
+   "updated": 1795702502.388701
+  },
+  "w4-datamap": {
+   "main": false,
+   "msg": "DATA-MAP 3 tabs done",
+   "pct": 100.0,
+   "started": 1795702383.616145,
+   "state": "done",
+   "updated": 1795704345.012966
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "_note": "v9 Barista: estimated hands-on prep time per cup in seconds (prep_s), one cup, a trained barista, equipment ready. ESTIMATES built from the recipe steps in pairings_menus.json (espresso shot ~25-30 s + grind/dose/tamp ~30 s; milk steaming ~30-45 s; iced assembly ~15-20 s; brew methods = their brew time; cold brew / nitro / cold drip / oliang assume a pre-made batch so only serving time counts). Not a published standard — users can override per device. batch=true means served from a batch prepared earlier.",
+ "default_sla_s": 300,
+ "prep_s": {
+  "espresso": 60,
+  "ristretto": 60,
+  "lungo": 75,
+  "doppio": 60,
+  "americano": 75,
+  "long-black": 75,
+  "latte": 120,
+  "iced-latte": 90,
+  "cappuccino": 120,
+  "iced-cappuccino": 120,
+  "flat-white": 120,
+  "cortado": 105,
+  "gibraltar": 105,
+  "piccolo": 105,
+  "macchiato": 75,
+  "latte-macchiato": 120,
+  "mocha": 135,
+  "breve": 120,
+  "red-eye": 90,
+  "pour-over": 240,
+  "siphon": 300,
+  "clever-dripper": 300,
+  "french-press": 300,
+  "moka-pot": 360,
+  "aeropress": 180,
+  "turkish": 240,
+  "cold-brew": 30,
+  "nitro-cold-brew": 30,
+  "cold-drip": 30,
+  "japanese-iced": 240,
+  "phin": 300,
+  "espresso-con-panna": 75,
+  "espresso-romano": 70,
+  "affogato": 75,
+  "shakerato": 90,
+  "freddo-espresso": 90,
+  "freddo-cappuccino": 120,
+  "vienna": 105,
+  "irish-coffee": 150,
+  "bicerin": 150,
+  "cafe-de-olla": 420,
+  "dirty-coffee": 75,
+  "espresso-tonic": 75,
+  "yuzu-espresso": 90,
+  "coco-espresso": 75,
+  "orange-espresso": 90,
+  "dalgona": 180,
+  "egg-coffee": 420,
+  "sea-salt-coffee": 120,
+  "ca-phe-sua-da": 300,
+  "yuanyang": 90,
+  "oliang": 60,
+  "matcha-espresso": 120,
+  "green-coffee-drink": 60
+ },
+ "batch": [
+  "cold-brew",
+  "nitro-cold-brew",
+  "cold-drip",
+  "oliang"
+ ],
+ "extra_aliases": {
+  "americano": [
+   "อเมกาโน่",
+   "อเมริกาโน้",
+   "อเมฯ",
+   "อเมร",
+   "กาแฟดำ",
+   "black coffee"
+  ],
+  "doppio": [
+   "ดับเบิ้ลเอสเปรสโซ่",
+   "ดับเบิ้ลเอสเปรสโซ",
+   "ดับเบิ้ล เอสเปรสโซ่",
+   "ดับเบิ้ลช็อต"
+  ],
+  "latte": [
+   "ละเต้",
+   "ลาเต้ร้อน"
+  ],
+  "iced-latte": [
+   "ละเต้เย็น",
+   "ลาเต้เยน"
+  ],
+  "cappuccino": [
+   "คาปูชิโน่ร้อน"
+  ],
+  "iced-cappuccino": [
+   "คาปูเยน"
+  ]
+ },
+ "variants": {
+  "latte": {
+   "iced": "iced-latte"
+  },
+  "iced-latte": {
+   "hot": "latte"
+  },
+  "cappuccino": {
+   "iced": "iced-cappuccino"
+  },
+  "iced-cappuccino": {
+   "hot": "cappuccino"
+  },
+  "matcha-latte": {
+   "iced": "iced-matcha-latte"
+  },
+  "iced-matcha-latte": {
+   "hot": "matcha-latte"
+  },
+  "thai-tea-hot": {
+   "iced": "thai-tea"
+  },
+  "thai-tea": {
+   "hot": "thai-tea-hot"
+  }
+ }
+}

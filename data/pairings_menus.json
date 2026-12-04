@@ -1,0 +1,2617 @@
+{
+ "_note": "Coffee menus/drinks -> recommended roast levels (ids from the app's roast bar: green, cinnamon, city, cityplus, fullcity, french, italian) and the cup profile each drink wants (want = 1-5 ranges for acidity/body/sweetness of the roasted coffee). roast_best = most recommended, roast_ok = acceptable. aliases are lowercase for latin; when aliases overlap (e.g. latte vs latte macchiato) the app prefers the longest match. 'green' is used only by green-coffee-drink. Every source URL was checked to return HTTP 200 on 2026-10-04.",
+ "menus": [
+  {
+   "id": "espresso",
+   "group": "classic",
+   "th": "เอสเปรสโซ",
+   "en": "Espresso",
+   "aliases": [
+    "espresso",
+    "expresso",
+    "เอสเปรสโซ",
+    "เอสเปรสโซ่",
+    "เอสเพรสโซ",
+    "เอ็กซ์เพรสโซ่",
+    "ช็อตกาแฟ"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "สกัดด้วยแรงดัน ~9 บาร์ อัตรากาแฟต่อน้ำกาแฟ ~1:2 ใน 25–30 วินาที ช็อตเดี่ยว ~30 ml ช็อตคู่ ~60 ml",
+   "recipe_en": "Extracted at ~9 bar, ~1:2 coffee-to-beverage ratio in 25–30 s; single ~30 ml, double ~60 ml.",
+   "why_th": "ช็อตเข้มข้นขยายทุกรสชาติ ถ้าคั่วอ่อนไปจะเปรี้ยวแหลม ถ้าเข้มไปจะขม คั่วกลางถึงกลางค่อนเข้มให้ความหวานและบอดี้สมดุลที่สุด",
+   "why_en": "The concentrated shot magnifies everything: too light turns sharply sour, too dark turns bitter, so medium to medium-dark gives the best balance of sweetness and body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Espresso"
+   ]
+  },
+  {
+   "id": "ristretto",
+   "group": "classic",
+   "th": "ริสเตรตโต",
+   "en": "Ristretto",
+   "aliases": [
+    "ristretto",
+    "ristreto",
+    "ริสเตรตโต",
+    "ริสเทรตโต้",
+    "ริสเตรทโต้"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     4,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซที่ใช้น้ำน้อยลง อัตรา ~1:1–1:1.5 ได้ช็อตสั้น ~15–20 ml",
+   "recipe_en": "A short espresso pulled at ~1:1–1:1.5, about 15–20 ml.",
+   "why_th": "การสกัดสั้นดึงความหวานและบอดี้ออกมาก่อนความขม จึงเหมาะกับกาแฟหวานมีบอดี้ ความเปรี้ยวไม่จัดเพราะจะเด่นเกินไปในช็อตสั้น",
+   "why_en": "A short extraction pulls sweetness and body before bitterness, so it suits sweet, heavy coffees; high acidity becomes too pronounced in such a short shot.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ristretto"
+   ]
+  },
+  {
+   "id": "lungo",
+   "group": "classic",
+   "th": "ลุงโก้",
+   "en": "Lungo",
+   "aliases": [
+    "lungo",
+    "ลุงโก้",
+    "ลุงโก",
+    "ลังโก้"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     4
+    ]
+   },
+   "recipe_th": "เอสเปรสโซที่ปล่อยน้ำผ่านนานขึ้น อัตรา ~1:3–1:4 ได้ปริมาณราว 2 เท่าของช็อตปกติ",
+   "recipe_en": "An espresso pulled long, ~1:3–1:4, roughly twice the volume of a normal shot.",
+   "why_th": "น้ำที่ผ่านนานดึงสารขมออกมามากขึ้น กาแฟคั่วกลางที่ยังไม่เข้มจึงเหมาะกว่า คั่วเข้มจะขมไหม้ได้ง่าย",
+   "why_en": "The longer pull extracts more bitter compounds, so a medium roast works better; dark roasts quickly turn harsh and burnt.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lungo"
+   ]
+  },
+  {
+   "id": "doppio",
+   "group": "classic",
+   "th": "ดอปปิโอ (ช็อตคู่)",
+   "en": "Doppio (double shot)",
+   "aliases": [
+    "doppio",
+    "double shot",
+    "double espresso",
+    "ดอปปิโอ",
+    "ดอปปิโอ้",
+    "ช็อตคู่",
+    "เอสเปรสโซช็อตคู่",
+    "ดับเบิ้ลช็อต"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซช็อตคู่ ใช้กาแฟ ~14–20 กรัม ได้ ~60 ml",
+   "recipe_en": "A double espresso, ~14–20 g coffee for ~60 ml.",
+   "why_th": "หลักเดียวกับเอสเปรสโซ แต่ปริมาณมากขึ้นทำให้รสเข้มชัด จึงต้องการกาแฟหวาน บอดี้ดี ไม่เปรี้ยวแหลม",
+   "why_en": "Same logic as espresso but stronger in the cup, so it wants sweet, full-bodied coffee without sharp acidity.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doppio"
+   ]
+  },
+  {
+   "id": "americano",
+   "group": "classic",
+   "th": "อเมริกาโน่",
+   "en": "Americano",
+   "aliases": [
+    "americano",
+    "caffe americano",
+    "caffè americano",
+    "อเมริกาโน่",
+    "อเมริกาโน",
+    "อเมริกันโน่",
+    "อเมริกาโน่เย็น",
+    "อเมริกาโน่ร้อน",
+    "iced americano"
+   ],
+   "temp": "both",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต แล้วเติมน้ำร้อน (หรือใส่น้ำแข็ง) ประมาณ 1:3–1:5",
+   "recipe_en": "1–2 espresso shots topped up with hot water (or over ice), roughly 1:3–1:5.",
+   "why_th": "น้ำเจือจางความเข้ม ทำให้เห็นรายละเอียดกลิ่นรสมากขึ้น คั่วกลางให้ความหวานและกลิ่นถั่ว/คาราเมลที่ยังอ่านออก",
+   "why_en": "Dilution opens up the shot so flavor detail shows; a medium roast keeps readable sweetness with nutty and caramel notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_Americano"
+   ]
+  },
+  {
+   "id": "long-black",
+   "group": "classic",
+   "th": "ลองแบล็ก",
+   "en": "Long black",
+   "aliases": [
+    "long black",
+    "longblack",
+    "ลองแบล็ก",
+    "ลองแบล็ค"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     3,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ใส่น้ำร้อนในถ้วยก่อน แล้วสกัดเอสเปรสโซช็อตคู่ลงด้านบน เพื่อรักษาครีมา",
+   "recipe_en": "Hot water in the cup first, then a double espresso pulled on top to keep the crema.",
+   "why_th": "คล้ายอเมริกาโน่แต่เข้มกว่าและเก็บครีมาไว้ จึงต้องการกาแฟที่ให้ครีมาดี หวาน บอดี้ปานกลางถึงหนัก",
+   "why_en": "Like an americano but stronger with the crema intact, so it wants coffee with good crema, sweetness and medium-to-full body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Long_black"
+   ]
+  },
+  {
+   "id": "latte",
+   "group": "classic",
+   "th": "ลาเต้ (ร้อน)",
+   "en": "Caffè latte (hot)",
+   "aliases": [
+    "latte",
+    "cafe latte",
+    "caffe latte",
+    "caffè latte",
+    "hot latte",
+    "ลาเต้",
+    "ลาเต้ร้อน",
+    "คาเฟ่ลาเต้"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต + นมสตีม ~150–250 ml + ฟองนมบาง ~1 ซม.",
+   "recipe_en": "1–2 espresso shots + ~150–250 ml steamed milk + a thin (~1 cm) layer of foam.",
+   "why_th": "นมปริมาณมากกลบความเปรี้ยวและกลิ่นละเอียด จึงต้องการกาแฟบอดี้หนัก หวาน โทนช็อกโกแลต/คาราเมลที่ทะลุนมได้",
+   "why_en": "A lot of milk masks acidity and delicate aromatics, so it needs heavy-bodied, sweet coffee with chocolate/caramel notes that cut through milk.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_latte"
+   ]
+  },
+  {
+   "id": "iced-latte",
+   "group": "classic",
+   "th": "ลาเต้เย็น",
+   "en": "Iced latte",
+   "aliases": [
+    "iced latte",
+    "ice latte",
+    "ลาเต้เย็น",
+    "ลาเต้ปั่น",
+    "เย็นลาเต้"
+   ],
+   "temp": "iced",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "น้ำแข็ง + นมเย็น ~150–200 ml + เอสเปรสโซ 2 ช็อต ราดด้านบน",
+   "recipe_en": "Ice + ~150–200 ml cold milk + a double espresso poured on top.",
+   "why_th": "ทั้งนมและน้ำแข็งที่ละลายเจือจางรสกาแฟ จึงต้องการกาแฟเข้ม บอดี้หนัก หวาน มากกว่าลาเต้ร้อนเล็กน้อย",
+   "why_en": "Both milk and melting ice dilute the coffee, so it needs an even bolder, heavier, sweeter coffee than a hot latte.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_latte",
+    "https://en.wikipedia.org/wiki/Iced_coffee"
+   ]
+  },
+  {
+   "id": "cappuccino",
+   "group": "classic",
+   "th": "คาปูชิโน่ (ร้อน)",
+   "en": "Cappuccino (hot)",
+   "aliases": [
+    "cappuccino",
+    "capuccino",
+    "cappucino",
+    "kapuchino",
+    "คาปูชิโน่",
+    "คาปูชิโน",
+    "คาปู",
+    "คาปูชิโน่ร้อน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     2,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต + นมสตีม + ฟองนมหนา สัดส่วน ~1:1:1 ถ้วย ~150–180 ml",
+   "recipe_en": "1–2 espresso shots + steamed milk + thick foam, about 1:1:1 in a ~150–180 ml cup.",
+   "why_th": "นมและฟองนมกลบความเปรี้ยวและกลิ่นละเอียด จึงต้องการกาแฟบอดี้หนัก หวาน โทนช็อกโกแลต/คาราเมล",
+   "why_en": "Milk and foam mute acidity and delicate aromatics, so it wants full-bodied, sweet coffee with chocolate/caramel tones.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cappuccino"
+   ]
+  },
+  {
+   "id": "iced-cappuccino",
+   "group": "classic",
+   "th": "คาปูชิโน่เย็น",
+   "en": "Iced cappuccino",
+   "aliases": [
+    "iced cappuccino",
+    "ice cappuccino",
+    "คาปูชิโน่เย็น",
+    "คาปูชิโนเย็น",
+    "คาปูเย็น"
+   ],
+   "temp": "iced",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "น้ำแข็ง + นมเย็น + เอสเปรสโซ 2 ช็อต แล้วปิดหน้าด้วยฟองนมเย็นหนา",
+   "recipe_en": "Ice + cold milk + a double espresso, topped with a thick layer of cold milk foam.",
+   "why_th": "นม ฟองนม และน้ำแข็งเจือจางรสมาก จึงต้องการกาแฟคั่วกลางค่อนเข้มถึงเข้ม บอดี้หนัก รสช็อกโกแลตชัด",
+   "why_en": "Milk, foam and ice dilute heavily, so it needs medium-dark to dark coffee with heavy body and clear chocolate notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cappuccino",
+    "https://en.wikipedia.org/wiki/Iced_coffee"
+   ]
+  },
+  {
+   "id": "flat-white",
+   "group": "classic",
+   "th": "แฟลตไวท์",
+   "en": "Flat white",
+   "aliases": [
+    "flat white",
+    "flatwhite",
+    "แฟลตไวท์",
+    "แฟลทไวท์",
+    "แฟล็ตไวท์"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french",
+    "city"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซหรือริสเตรตโตช็อตคู่ + นมสตีมเนื้อไมโครโฟมบาง ๆ ถ้วย ~150–180 ml",
+   "recipe_en": "A double espresso or ristretto + steamed milk with a thin microfoam, in a ~150–180 ml cup.",
+   "why_th": "นมน้อยกว่าลาเต้ รสกาแฟจึงยังเด่น คั่วกลางถึงกลางค่อนเข้มให้ความหวานและบอดี้พอสู้นมโดยยังเหลือคาแรกเตอร์ของเมล็ด",
+   "why_en": "Less milk than a latte lets the espresso show, so medium to medium-dark gives enough sweetness and body for milk while keeping some origin character.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flat_white"
+   ]
+  },
+  {
+   "id": "cortado",
+   "group": "classic",
+   "th": "คอร์ตาโด",
+   "en": "Cortado",
+   "aliases": [
+    "cortado",
+    "คอร์ตาโด",
+    "คอร์ทาโด้",
+    "คอทาโด้",
+    "คอร์ตาโด้"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ + นมสตีมที่ฟองน้อย สัดส่วน ~1:1",
+   "recipe_en": "Espresso cut with an equal amount of lightly textured steamed milk (~1:1).",
+   "why_th": "นมแค่พอลดความแรง รสกาแฟยังนำ จึงใช้คั่วกลางถึงกลางค่อนเข้มที่หวานและบอดี้ดี",
+   "why_en": "Milk only softens the shot and the coffee still leads, so a sweet, well-bodied medium to medium-dark roast fits.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cortado",
+    "https://www.baristamagazine.com/misunderstood-coffee-drinks-the-cortado/"
+   ]
+  },
+  {
+   "id": "gibraltar",
+   "group": "classic",
+   "th": "จิบรอลตาร์",
+   "en": "Gibraltar",
+   "aliases": [
+    "gibraltar",
+    "จิบรอลตาร์",
+    "ยิบรอลตาร์",
+    "จิบรอลต้า"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "คอร์ตาโดที่เสิร์ฟในแก้ว Gibraltar ขนาด ~4.5 ออนซ์ (~135 ml): เอสเปรสโซช็อตคู่ + นมสตีมปริมาณเท่ากัน",
+   "recipe_en": "A cortado served in a ~4.5 oz (~135 ml) Gibraltar glass: double espresso + an equal amount of steamed milk.",
+   "why_th": "เป็นเครื่องดื่มเดียวกับคอร์ตาโด นมน้อย รสกาแฟเด่น จึงต้องการกาแฟหวาน บอดี้ดี คั่วกลางถึงกลางค่อนเข้ม",
+   "why_en": "It is essentially a cortado, coffee-forward with little milk, so it wants sweet, well-bodied medium to medium-dark coffee.",
+   "sources": [
+    "https://www.acouplecooks.com/gibraltar-coffee/",
+    "https://en.wikipedia.org/wiki/Cortado"
+   ]
+  },
+  {
+   "id": "piccolo",
+   "group": "classic",
+   "th": "พิคโคโล่ลาเต้",
+   "en": "Piccolo latte",
+   "aliases": [
+    "piccolo",
+    "piccolo latte",
+    "พิคโคโล่",
+    "พิคโคโล",
+    "พิคโคโล่ลาเต้",
+    "ปิคโคโล่"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     4,
+     5
+    ]
+   },
+   "recipe_th": "ริสเตรตโต 1 ช็อต + นมสตีมเนื้อลาเต้ ในแก้วเล็ก ~90–120 ml",
+   "recipe_en": "One ristretto shot topped with latte-style steamed milk in a small ~90–120 ml glass.",
+   "why_th": "ลาเต้ย่อส่วนที่กาแฟยังนำ ริสเตรตโตเน้นความหวาน จึงเหมาะกับกาแฟหวาน บอดี้ดี เปรี้ยวน้อยถึงปานกลาง",
+   "why_en": "A mini latte where the ristretto still leads; it rewards sweet, well-bodied coffee with low-to-moderate acidity.",
+   "sources": [
+    "https://www.latteartguide.com/what-is-a-piccolo-coffee/",
+    "https://distefano.com.au/blogs/drinks/what-is-a-piccolo-coffee"
+   ]
+  },
+  {
+   "id": "macchiato",
+   "group": "classic",
+   "th": "มัคคิอาโต้ (เอสเปรสโซมัคคิอาโต้)",
+   "en": "Caffè macchiato",
+   "aliases": [
+    "macchiato",
+    "espresso macchiato",
+    "caffe macchiato",
+    "caffè macchiato",
+    "machiato",
+    "มัคคิอาโต้",
+    "มัคคิอาโต",
+    "มัคคิอาโต้ร้อน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1 ช็อต แต้มด้วยฟองนมเล็กน้อย",
+   "recipe_en": "A single espresso 'marked' with a small dollop of milk foam.",
+   "why_th": "นมแค่แต้ม รสส่วนใหญ่คือเอสเปรสโซ จึงใช้คั่วเดียวกับเอสเปรสโซ หวานและบอดี้ดี",
+   "why_en": "Only a touch of foam, so it is mostly espresso and follows espresso roast choices: sweet with good body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_macchiato"
+   ]
+  },
+  {
+   "id": "latte-macchiato",
+   "group": "classic",
+   "th": "ลาเต้มัคคิอาโต้",
+   "en": "Latte macchiato",
+   "aliases": [
+    "latte macchiato",
+    "latte machiato",
+    "ลาเต้มัคคิอาโต้",
+    "ลาเต้มัคคิอาโต",
+    "คาราเมลมัคคิอาโต้",
+    "caramel macchiato"
+   ],
+   "temp": "both",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "นมสตีม (หรือนมเย็นกับน้ำแข็ง) ในแก้วสูงก่อน แล้วรินเอสเปรสโซลงไปให้เป็นชั้น",
+   "recipe_en": "Steamed milk (or cold milk over ice) in a tall glass first, with espresso poured in to form layers.",
+   "why_th": "เป็นเมนูนมมาก กาแฟเป็นแค่ 'จุด' ในนม จึงต้องการกาแฟคั่วกลางค่อนเข้มถึงเข้มที่รสชัดทะลุนม",
+   "why_en": "A milk-heavy drink where espresso is only a 'stain' in the milk, so it needs medium-dark to dark coffee that punches through.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Latte_macchiato"
+   ]
+  },
+  {
+   "id": "mocha",
+   "group": "classic",
+   "th": "มอคค่า",
+   "en": "Caffè mocha",
+   "aliases": [
+    "mocha",
+    "caffe mocha",
+    "caffè mocha",
+    "mochaccino",
+    "มอคค่า",
+    "ม็อคค่า",
+    "มอคคา",
+    "มอคค่าเย็น",
+    "มอคค่าร้อน"
+   ],
+   "temp": "both",
+   "mix": [
+    "milk",
+    "chocolate"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต + ซอส/ผงช็อกโกแลต + นมสตีม มักโปะวิปครีม",
+   "recipe_en": "1–2 espresso shots + chocolate sauce or powder + steamed milk, often topped with whipped cream.",
+   "why_th": "ช็อกโกแลตและนมรสหนัก กาแฟคั่วกลางค่อนเข้มถึงเข้มที่มีโทนโกโก้เข้ากันและไม่เปรี้ยวชนกับช็อกโกแลต",
+   "why_en": "Chocolate and milk are rich, so medium-dark to dark coffee with cocoa tones blends in without acidity clashing with the chocolate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_mocha"
+   ]
+  },
+  {
+   "id": "breve",
+   "group": "classic",
+   "th": "เบรเว (ลาเต้ครีม)",
+   "en": "Caffè breve",
+   "aliases": [
+    "breve",
+    "caffe breve",
+    "caffè breve",
+    "breve latte",
+    "เบรเว",
+    "เบรฟ",
+    "เบรเว่"
+   ],
+   "temp": "hot",
+   "mix": [
+    "milk",
+    "cream"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ + ฮาล์ฟแอนด์ฮาล์ฟ (นมผสมครีม) สตีมจนเป็นฟอง",
+   "recipe_en": "Espresso with steamed half-and-half (milk and cream).",
+   "why_th": "ครีมไขมันสูงเคลือบลิ้นและกลบรสมากกว่านมปกติ จึงต้องการกาแฟเข้ม บอดี้หนัก รสช็อกโกแลต/คาราเมล",
+   "why_en": "High-fat cream coats the palate and masks more than milk, so it needs bold, heavy coffee with chocolate/caramel notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_breve"
+   ]
+  },
+  {
+   "id": "red-eye",
+   "group": "classic",
+   "th": "เรดอาย",
+   "en": "Red eye",
+   "aliases": [
+    "red eye",
+    "red-eye",
+    "redeye",
+    "black eye",
+    "dead eye",
+    "เรดอาย",
+    "เร้ดอาย"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "กาแฟดริป 1 แก้ว + เอสเปรสโซ 1 ช็อต (black eye = 2 ช็อต, dead eye = 3 ช็อต)",
+   "recipe_en": "A cup of drip coffee + one espresso shot (black eye = two, dead eye = three).",
+   "why_th": "เป็นกาแฟดำเข้มคาเฟอีนสูง คั่วกลางถึงกลางค่อนเข้มทำให้ทั้งส่วนดริปและเอสเปรสโซกลมกล่อม ไม่เปรี้ยวหรือขมเกิน",
+   "why_en": "A strong, high-caffeine black coffee; medium to medium-dark keeps both the drip and espresso parts rounded, neither sour nor harsh.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_eye_%28drink%29"
+   ]
+  },
+  {
+   "id": "pour-over",
+   "group": "brew",
+   "th": "ดริป / พัวร์โอเวอร์ (V60, Kalita, Chemex)",
+   "en": "Pour-over (V60 / Kalita / Chemex)",
+   "aliases": [
+    "pour over",
+    "pour-over",
+    "pourover",
+    "hand drip",
+    "drip coffee",
+    "v60",
+    "kalita",
+    "kalita wave",
+    "chemex",
+    "ดริป",
+    "กาแฟดริป",
+    "ดริปร้อน",
+    "พัวร์โอเวอร์",
+    "ดริปมือ",
+    "เคมเมกซ์",
+    "คาลิตะ"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cinnamon",
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     5
+    ],
+    "body": [
+     1,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "อัตรากาแฟ:น้ำ ~1:15–1:17 น้ำ 90–96°C บดกลางละเอียด เวลารวม ~2:30–4 นาที",
+   "recipe_en": "~1:15–1:17 coffee to water, 90–96°C water, medium-fine grind, ~2:30–4 min total.",
+   "why_th": "กระดาษกรองให้รสใสสะอาด เห็นกลิ่นผลไม้ ดอกไม้ และความเปรี้ยวของแหล่งปลูกชัด จึงเหมาะกับคั่วอ่อนถึงกลาง",
+   "why_en": "Paper filtration gives a clean, clear cup that showcases fruit, floral notes and origin acidity, so light to medium roasts shine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pour-over_coffee",
+    "https://en.wikipedia.org/wiki/Chemex_Coffeemaker"
+   ]
+  },
+  {
+   "id": "siphon",
+   "group": "brew",
+   "th": "ไซฟอน",
+   "en": "Siphon (vacuum pot)",
+   "aliases": [
+    "siphon",
+    "syphon",
+    "vacuum pot",
+    "vac pot",
+    "ไซฟอน",
+    "ไซฝอน",
+    "ไซฟ่อน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "cinnamon",
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     4
+    ],
+    "body": [
+     2,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ใช้แรงดันไอน้ำดันน้ำร้อนขึ้นกระเปาะบนแช่กับกาแฟ ~1–1.5 นาที แล้วดูดกลับผ่านฟิลเตอร์ อัตรา ~1:15",
+   "recipe_en": "Vapor pressure pushes hot water up to steep with the coffee ~1–1.5 min, then vacuum draws it back through a filter; ~1:15.",
+   "why_th": "อุณหภูมิคงที่และการแช่สั้นให้รสใสหอม บอดี้นุ่มกว่าดริปเล็กน้อย เหมาะกับคั่วอ่อนค่อนกลางที่กลิ่นหอมชัด",
+   "why_en": "Stable temperature and a short immersion give an aromatic, clean cup with slightly more body than pour-over, ideal for aromatic light-medium roasts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Siphon_coffee"
+   ]
+  },
+  {
+   "id": "clever-dripper",
+   "group": "brew",
+   "th": "เคลฟเวอร์ดริปเปอร์",
+   "en": "Clever Dripper",
+   "aliases": [
+    "clever dripper",
+    "เคลฟเวอร์",
+    "เคลเวอร์",
+    "เคลฟเวอร์ดริปเปอร์",
+    "เคลเวอร์ดริปเปอร์"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "cinnamon",
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "แช่กาแฟ 15 กรัมกับน้ำ 250 ml (~1:16–1:17) ราว 4 นาที แล้ววางบนแก้วให้วาล์วเปิดกรองผ่านกระดาษ",
+   "recipe_en": "Steep 15 g coffee in 250 ml water (~1:16–1:17) for ~4 min, then set on a cup to open the valve and drain through paper.",
+   "why_th": "ได้บอดี้แบบการแช่ (คล้ายเฟรนช์เพรส) แต่รสใสแบบกระดาษกรอง ให้อภัยกว่าดริป จึงใช้ได้กว้างตั้งแต่คั่วอ่อนถึงกลาง",
+   "why_en": "Immersion body like a French press with paper-filter clarity, and more forgiving than pour-over, so light through medium roasts all work.",
+   "sources": [
+    "https://www.pactcoffee.com/brew-guides/cleverdripper"
+   ]
+  },
+  {
+   "id": "french-press",
+   "group": "brew",
+   "th": "เฟรนช์เพรส",
+   "en": "French press",
+   "aliases": [
+    "french press",
+    "frenchpress",
+    "cafetiere",
+    "cafetière",
+    "press pot",
+    "เฟรนช์เพรส",
+    "เฟรนช์เพรซ",
+    "เฟรนเพรส"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "บดหยาบ อัตรา ~1:12–1:15 แช่ ~4 นาที แล้วกดฟิลเตอร์โลหะ",
+   "recipe_en": "Coarse grind, ~1:12–1:15, steep ~4 min, then press the metal filter.",
+   "why_th": "ฟิลเตอร์โลหะปล่อยน้ำมันและตะกอนผ่าน ได้บอดี้หนา คั่วกลางถึงกลางค่อนเข้มให้ความหวานช็อกโกแลต/ถั่วที่เข้ากับบอดี้แบบนี้",
+   "why_en": "The metal filter lets oils and fines through for a heavy body; medium to medium-dark roasts give chocolate and nut sweetness that suits it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/French_press"
+   ]
+  },
+  {
+   "id": "moka-pot",
+   "group": "brew",
+   "th": "โมก้าพอท",
+   "en": "Moka pot",
+   "aliases": [
+    "moka pot",
+    "moka",
+    "mokapot",
+    "bialetti",
+    "stovetop espresso",
+    "โมก้าพอท",
+    "มอคค่าพอท",
+    "โมก้า",
+    "หม้อต้มกาแฟ"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "fullcity"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     4
+    ]
+   },
+   "recipe_th": "บดละเอียดกว่าดริปแต่หยาบกว่าเอสเปรสโซ ใส่น้ำถึงวาล์ว ตั้งไฟกลาง ยกลงเมื่อกาแฟเริ่มพุ่งเป็นฟอง",
+   "recipe_en": "Grind finer than drip but coarser than espresso, fill water to the valve, medium heat, remove when it starts to sputter.",
+   "why_th": "น้ำร้อนจัดและแรงดันต่ำให้กาแฟเข้มบอดี้หนัก คั่วกลางค่อนเข้มให้รสหวานขมสมดุล คั่วอ่อนจะเปรี้ยวแหลม",
+   "why_en": "Very hot water at low pressure gives a strong, heavy brew; medium-dark balances bittersweetness, while light roasts turn sharp.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moka_pot"
+   ]
+  },
+  {
+   "id": "aeropress",
+   "group": "brew",
+   "th": "แอโรเพรส",
+   "en": "AeroPress",
+   "aliases": [
+    "aeropress",
+    "aero press",
+    "แอโรเพรส",
+    "แอโร่เพรส",
+    "แอร์โรเพรส",
+    "แอโรเพรสส์"
+   ],
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cinnamon",
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "กาแฟ ~15–18 กรัม น้ำ ~200–250 ml แช่ 1–2 นาที แล้วกดผ่านกระดาษกรอง",
+   "recipe_en": "~15–18 g coffee, ~200–250 ml water, steep 1–2 min, then press through a paper filter.",
+   "why_th": "ปรับสูตรได้กว้าง รสใสจากกระดาษกรองแต่บอดี้ดีจากแรงกด จึงดึงกลิ่นผลไม้ของคั่วอ่อนถึงกลางได้ดี",
+   "why_en": "Very flexible, with paper-filter clarity plus body from pressure, so it brings out the fruit of light to medium roasts well.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/AeroPress"
+   ]
+  },
+  {
+   "id": "turkish",
+   "group": "brew",
+   "th": "กาแฟตุรกี",
+   "en": "Turkish coffee",
+   "aliases": [
+    "turkish coffee",
+    "cezve",
+    "ibrik",
+    "กาแฟตุรกี",
+    "กาแฟตุรกีย์",
+    "เตอร์กิช"
+   ],
+   "temp": "hot",
+   "mix": [
+    "sugar",
+    "spice"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "กาแฟบดละเอียดมาก ~1:10 ต้มในเซซเว (cezve) กับน้ำ (และน้ำตาล) จนขึ้นฟองแต่ไม่เดือด เสิร์ฟพร้อมกากไม่กรอง",
+   "recipe_en": "Extra-fine coffee ~1:10 heated in a cezve with water (and sugar) until it foams, not boiled; served unfiltered.",
+   "why_th": "บดละเอียดมากและไม่กรอง ได้บอดี้หนักมาก มักใส่น้ำตาลหรือกระวาน คั่วกลางค่อนเข้มถึงเข้มให้รสเข้มหวานเข้ากับเครื่องเทศ",
+   "why_en": "Superfine, unfiltered grounds give a very heavy body, often with sugar or cardamom; medium-dark to dark gives a bold sweetness that suits the spice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turkish_coffee"
+   ]
+  },
+  {
+   "id": "cold-brew",
+   "group": "brew",
+   "th": "โคลด์บรูว์ (สกัดเย็น)",
+   "en": "Cold brew",
+   "aliases": [
+    "cold brew",
+    "coldbrew",
+    "cold-brew",
+    "โคลด์บรูว์",
+    "โคลบรู",
+    "โคลด์บรู",
+    "สกัดเย็น",
+    "กาแฟสกัดเย็น"
+   ],
+   "temp": "iced",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "บดหยาบ แช่น้ำเย็นหรืออุณหภูมิห้อง 12–24 ชั่วโมง ทำหัวเชื้อ ~1:4–1:8 แล้วกรองและเจือจาง",
+   "recipe_en": "Coarse grounds steeped in cold or room-temperature water 12–24 h as a ~1:4–1:8 concentrate, then filtered and diluted.",
+   "why_th": "น้ำเย็นสกัดกรดได้น้อย ได้รสนุ่ม หวาน เปรี้ยวต่ำ คั่วกลางถึงเข้มให้โทนช็อกโกแลต/คาราเมลชัด คั่วอ่อนมักแบนและจืด",
+   "why_en": "Cold water extracts little acid, giving a smooth, sweet, low-acid cup; medium to dark roasts bring clear chocolate/caramel, while light roasts often taste flat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cold_brew_coffee"
+   ]
+  },
+  {
+   "id": "nitro-cold-brew",
+   "group": "brew",
+   "th": "ไนโตรโคลด์บรูว์",
+   "en": "Nitro cold brew",
+   "aliases": [
+    "nitro cold brew",
+    "nitro coffee",
+    "nitro",
+    "ไนโตร",
+    "ไนโตรโคลด์บรูว์",
+    "กาแฟไนโตร"
+   ],
+   "temp": "iced",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french",
+    "city"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "โคลด์บรูว์อัดก๊าซไนโตรเจน จ่ายจากหัวก๊อก ได้ฟองละเอียดเนื้อครีม มักไม่ใส่น้ำแข็ง",
+   "recipe_en": "Cold brew infused with nitrogen and served from a tap for a creamy, fine-bubbled head, usually without ice.",
+   "why_th": "ไนโตรเจนเพิ่มความนุ่มเนียนและรับรู้ความหวานมากขึ้น จึงต้องการกาแฟแบบโคลด์บรูว์ คือหวาน บอดี้ดี เปรี้ยวต่ำ",
+   "why_en": "Nitrogen adds a creamy texture and perceived sweetness, so it wants the same profile as cold brew: sweet, good body, low acidity.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nitro_cold_brew_coffee"
+   ]
+  },
+  {
+   "id": "cold-drip",
+   "group": "brew",
+   "th": "โคลด์ดริป (เกียวโต/ดัตช์)",
+   "en": "Cold drip (Kyoto / Dutch)",
+   "aliases": [
+    "cold drip",
+    "kyoto drip",
+    "kyoto style",
+    "dutch coffee",
+    "slow drip",
+    "โคลด์ดริป",
+    "โคลดริป",
+    "เกียวโตดริป",
+    "ดัตช์คอฟฟี่",
+    "สกัดเย็นแบบหยด"
+   ],
+   "temp": "iced",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "หยดน้ำเย็นจัด/น้ำแข็งทีละหยด (~1 หยด/วินาที) ผ่านกาแฟบดในหอหยด ใช้เวลา 3–12 ชั่วโมง",
+   "recipe_en": "Ice water dripped slowly (~1 drop/s) through ground coffee in a drip tower over 3–12 hours.",
+   "why_th": "สกัดเย็นแบบไหลผ่านจึงใสกว่าโคลด์บรูว์แบบแช่ เปรี้ยวต่ำ หวานนุ่ม คั่วกลางถึงกลางค่อนเข้มให้ความหวานและกลิ่นที่ยังเหลือคาแรกเตอร์",
+   "why_en": "A slow cold percolation that is cleaner than steeped cold brew, low in acid and smooth; medium to medium-dark keeps sweetness with some character.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dutch_coffee"
+   ]
+  },
+  {
+   "id": "japanese-iced",
+   "group": "brew",
+   "th": "ดริปเย็นแบบญี่ปุ่น (แฟลชบรูว์)",
+   "en": "Japanese iced coffee (flash brew)",
+   "aliases": [
+    "japanese iced coffee",
+    "japanese iced",
+    "flash brew",
+    "flash chilled",
+    "iced pour over",
+    "iced drip",
+    "ดริปเย็น",
+    "ดริปน้ำแข็ง",
+    "แฟลชบรูว์",
+    "กาแฟเย็นแบบญี่ปุ่น"
+   ],
+   "temp": "iced",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cinnamon",
+    "city"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     5
+    ],
+    "body": [
+     1,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ดริปด้วยน้ำร้อนลงบนน้ำแข็งทันที โดยแทนน้ำ ~30–40% ด้วยน้ำแข็ง อัตรารวม ~1:15–1:16",
+   "recipe_en": "Pour-over brewed hot directly onto ice, replacing ~30–40% of the water with ice; ~1:15–1:16 overall.",
+   "why_th": "ทำให้เย็นทันทีจึงล็อกกลิ่นและความเปรี้ยวสดไว้ เหมาะกับคั่วอ่อนรสผลไม้ที่สดชื่นเมื่อเย็น",
+   "why_en": "Instant chilling locks in aroma and bright acidity, ideal for fruity light roasts that taste refreshing cold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_iced_coffee"
+   ]
+  },
+  {
+   "id": "phin",
+   "group": "brew",
+   "th": "ฟินเวียดนาม (ดริปเวียดนาม)",
+   "en": "Vietnamese phin",
+   "aliases": [
+    "phin",
+    "phin filter",
+    "vietnamese drip",
+    "ดริปเวียดนาม",
+    "ที่ดริปเวียดนาม",
+    "ฟินเวียดนาม",
+    "กาแฟดริปเวียดนาม"
+   ],
+   "temp": "both",
+   "mix": [
+    "condensed-milk"
+   ],
+   "roast_best": [
+    "french",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "กาแฟบดละเอียดปานกลาง ~14 กรัม ใส่ฟิน กดแผ่นทับ บลูมด้วยน้ำร้อนเล็กน้อย แล้วเติมน้ำ ~120 ml ให้หยดหมดใน ~4–5 นาที มักหยดลงนมข้นหวาน",
+   "recipe_en": "~14 g fine-medium coffee in the phin under the press disk, bloom briefly, then add ~120 ml hot water to drip through in ~4–5 min, often onto condensed milk.",
+   "why_th": "ได้กาแฟเข้มข้นมาก บอดี้หนัก นิยมใช้โรบัสต้าคั่วเข้มที่ขมเข้มสู้นมข้นหวานได้ เปรี้ยวต่ำ",
+   "why_en": "It produces a very strong, heavy brew, traditionally dark-roasted robusta whose bitterness stands up to condensed milk, with low acidity.",
+   "sources": [
+    "https://nguyencoffeesupply.com/blogs/vietnamese-coffee-brew-guide/traditional-vietnamese-drip-phin",
+    "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+   ]
+  },
+  {
+   "id": "espresso-con-panna",
+   "group": "niche",
+   "th": "เอสเปรสโซคอนพันนา",
+   "en": "Espresso con panna",
+   "aliases": [
+    "espresso con panna",
+    "con panna",
+    "เอสเปรสโซคอนพันนา",
+    "คอนพันนา",
+    "คอนแพนนา"
+   ],
+   "temp": "hot",
+   "mix": [
+    "cream"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต โปะวิปครีม",
+   "recipe_en": "1–2 espresso shots topped with whipped cream.",
+   "why_th": "วิปครีมหวานมันตัดกับเอสเปรสโซ กาแฟคั่วกลางค่อนเข้มถึงเข้มรสขมหวานช็อกโกแลตเข้ากับครีมได้ดีกว่ากาแฟเปรี้ยว",
+   "why_en": "Sweet, rich cream contrasts the shot; medium-dark to dark bittersweet chocolate tones pair with cream better than acidic coffee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Espresso_con_panna"
+   ]
+  },
+  {
+   "id": "espresso-romano",
+   "group": "niche",
+   "th": "เอสเปรสโซโรมาโน (เลมอน)",
+   "en": "Espresso Romano",
+   "aliases": [
+    "espresso romano",
+    "เอสเปรสโซโรมาโน",
+    "โรมาโน",
+    "เอสเปรสโซเลมอน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "citrus"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1 ช็อต เสิร์ฟพร้อมเลมอนฝานหรือผิวเลมอนที่ขอบถ้วย",
+   "recipe_en": "A single espresso served with a slice or twist of lemon on the rim.",
+   "why_th": "กลิ่นเปลือกเลมอนเข้ากับกาแฟที่มีความเปรี้ยวสดและกลิ่นซิตรัสอยู่แล้ว คั่วกลางที่ยังสว่างจึงเข้ากันกว่าคั่วเข้มที่ขมไหม้",
+   "why_en": "Lemon zest echoes coffees that already carry bright, citrusy acidity, so a bright medium roast pairs better than a roasty dark one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Espresso_Romano"
+   ]
+  },
+  {
+   "id": "affogato",
+   "group": "niche",
+   "th": "อัฟโฟกาโต้",
+   "en": "Affogato",
+   "aliases": [
+    "affogato",
+    "afogato",
+    "อัฟโฟกาโต้",
+    "อัฟโฟกาโต",
+    "อาโฟกาโต้",
+    "แอฟโฟกาโต้"
+   ],
+   "temp": "hot",
+   "mix": [
+    "ice-cream"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ไอศกรีมวานิลลา/เจลาโต 1 สกู๊ป ราดด้วยเอสเปรสโซร้อน 1 ช็อต",
+   "recipe_en": "A scoop of vanilla gelato or ice cream drowned in a hot espresso shot.",
+   "why_th": "ไอศกรีมหวานมันและเย็นจัดกลบรส กาแฟคั่วกลางค่อนเข้มถึงเข้มที่ขมหวานคาราเมลตัดความหวานได้ดี",
+   "why_en": "Cold, sweet, creamy ice cream mutes flavor, so medium-dark to dark coffee with bittersweet caramel cuts the sweetness best.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Affogato"
+   ]
+  },
+  {
+   "id": "shakerato",
+   "group": "niche",
+   "th": "ชาเคอราโต้",
+   "en": "Caffè shakerato",
+   "aliases": [
+    "shakerato",
+    "caffe shakerato",
+    "caffè shakerato",
+    "ชาเคอราโต้",
+    "เชคเคอราโต้",
+    "เชคเกอราโต้",
+    "ชาเกราโต้"
+   ],
+   "temp": "iced",
+   "mix": [
+    "sugar"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     3,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซ 1–2 ช็อต + น้ำแข็ง (+ น้ำเชื่อม) เขย่าแรงจนเป็นฟอง กรองเสิร์ฟในแก้วทรงค็อกเทล",
+   "recipe_en": "1–2 espresso shots shaken hard with ice (and syrup) until frothy, strained into a cocktail glass.",
+   "why_th": "ความเย็นทำให้รับรู้ความขมลดลงและความเปรี้ยวชัดขึ้น จึงต้องการเอสเปรสโซหวาน สมดุล คั่วกลางถึงกลางค่อนเข้ม",
+   "why_en": "Chilling reduces perceived bitterness and lifts acidity, so a sweet, balanced medium to medium-dark espresso works best.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_shakerato"
+   ]
+  },
+  {
+   "id": "freddo-espresso",
+   "group": "niche",
+   "th": "เฟรดโด้เอสเปรสโซ",
+   "en": "Freddo espresso",
+   "aliases": [
+    "freddo espresso",
+    "freddo",
+    "เฟรดโด้เอสเปรสโซ",
+    "เฟรดโด้",
+    "เฟรดโด"
+   ],
+   "temp": "iced",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เอสเปรสโซช็อตคู่ ปั่น/เขย่ากับน้ำแข็งจนเย็นและมีฟอง แล้วเทลงแก้วน้ำแข็ง (ใส่น้ำตาลได้)",
+   "recipe_en": "A double espresso blended or shaken with ice until frothy, poured over fresh ice (sugar optional).",
+   "why_th": "เป็นเอสเปรสโซเย็นล้วน ความเย็นและน้ำแข็งเจือจางรส จึงต้องการกาแฟหวาน บอดี้ดี เปรี้ยวไม่จัด",
+   "why_en": "Pure chilled espresso diluted by ice, so it wants sweet, full-bodied coffee without sharp acidity.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Freddo_espresso"
+   ]
+  },
+  {
+   "id": "freddo-cappuccino",
+   "group": "niche",
+   "th": "เฟรดโด้คาปูชิโน่",
+   "en": "Freddo cappuccino",
+   "aliases": [
+    "freddo cappuccino",
+    "freddo capuccino",
+    "เฟรดโด้คาปูชิโน่",
+    "เฟรดโด้คาปูชิโน",
+    "เฟรดโด้คาปู"
+   ],
+   "temp": "iced",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เฟรดโด้เอสเปรสโซ แล้วปิดหน้าด้วยฟองนมเย็น (afrogala)",
+   "recipe_en": "A freddo espresso topped with cold frothed milk (afrogala).",
+   "why_th": "มีทั้งน้ำแข็งและฟองนมเย็น จึงต้องการกาแฟคั่วกลางค่อนเข้มถึงเข้ม บอดี้หนัก รสทะลุนม",
+   "why_en": "Ice plus cold milk foam calls for medium-dark to dark coffee with heavy body that cuts through.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Freddo_espresso",
+    "https://en.wikipedia.org/wiki/Freddo_cappuccino"
+   ]
+  },
+  {
+   "id": "vienna",
+   "group": "niche",
+   "th": "เวียนนาคอฟฟี่ / ไอน์ชเปนเนอร์",
+   "en": "Vienna coffee / Einspänner",
+   "aliases": [
+    "vienna coffee",
+    "einspanner",
+    "einspänner",
+    "เวียนนา",
+    "เวียนนาคอฟฟี่",
+    "ไอน์ชเปนเนอร์",
+    "ไอน์สแปนเนอร์",
+    "ไอน์สเปนเนอร์"
+   ],
+   "temp": "both",
+   "mix": [
+    "cream",
+    "sugar"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "กาแฟดำเข้มหรือเอสเปรสโซช็อตคู่ (หวานเล็กน้อย) โปะวิปครีมหนา ดื่มผ่านครีมโดยไม่คน",
+   "recipe_en": "Strong black coffee or a double espresso (lightly sweetened) under a thick cap of whipped cream, sipped through the cream unstirred.",
+   "why_th": "ครีมหนาเย็นหวานตัดกับกาแฟร้อนขม คั่วกลางค่อนเข้มถึงเข้มให้คอนทราสต์ขมหวานชัด",
+   "why_en": "Cool, sweet cream against hot bitter coffee; medium-dark to dark roasts give the clearest bittersweet contrast.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vienna_coffee",
+    "https://en.wikipedia.org/wiki/Einsp%C3%A4nner"
+   ]
+  },
+  {
+   "id": "irish-coffee",
+   "group": "niche",
+   "th": "ไอริชคอฟฟี่",
+   "en": "Irish coffee",
+   "aliases": [
+    "irish coffee",
+    "ไอริชคอฟฟี่",
+    "ไอริช คอฟฟี่",
+    "กาแฟไอริช",
+    "ไอริชค็อฟฟี่"
+   ],
+   "temp": "hot",
+   "mix": [
+    "alcohol",
+    "sugar",
+    "cream"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "กาแฟดำร้อน + ไอริชวิสกี้ + น้ำตาล แล้วลอยหน้าด้วยครีมตีพอข้น",
+   "recipe_en": "Hot black coffee + Irish whiskey + sugar, floated with lightly whipped cream.",
+   "why_th": "วิสกี้และครีมรสหนัก กาแฟคั่วกลางค่อนเข้มถึงเข้มที่มีโทนคาราเมล/ช็อกโกแลตเข้ากับกลิ่นถังไม้โอ๊กของวิสกี้",
+   "why_en": "Whiskey and cream are rich, and medium-dark to dark coffee with caramel/chocolate tones matches the whiskey's oak notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_coffee"
+   ]
+  },
+  {
+   "id": "bicerin",
+   "group": "niche",
+   "th": "บิเชอริน",
+   "en": "Bicerin",
+   "aliases": [
+    "bicerin",
+    "บิเชอริน",
+    "บิเซริน",
+    "บิเชริน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "chocolate",
+    "milk",
+    "cream"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "เครื่องดื่มเป็นชั้นจากตูริน: ช็อกโกแลตร้อนข้น + เอสเปรสโซ + ครีมนม ในแก้วเล็ก ไม่คน",
+   "recipe_en": "A layered Turin drink: thick drinking chocolate + espresso + milk cream in a small glass, not stirred.",
+   "why_th": "ช็อกโกแลตข้นมากกลบรสกาแฟและไม่เข้ากับความเปรี้ยว จึงต้องใช้กาแฟคั่วเข้มบอดี้หนักรสโกโก้",
+   "why_en": "Thick chocolate overwhelms and clashes with acidity, so it needs dark, heavy-bodied coffee with cocoa notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bicerin"
+   ]
+  },
+  {
+   "id": "cafe-de-olla",
+   "group": "niche",
+   "th": "กาเฟเดโอยา (กาแฟเม็กซิกัน)",
+   "en": "Café de olla",
+   "aliases": [
+    "cafe de olla",
+    "café de olla",
+    "mexican coffee",
+    "กาเฟเดโอยา",
+    "คาเฟ่เดโอย่า",
+    "กาแฟเม็กซิกัน"
+   ],
+   "temp": "hot",
+   "mix": [
+    "spice",
+    "sugar"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus",
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ต้มกาแฟบดหยาบในหม้อดินกับอบเชยและน้ำตาลปีลอนซีโย (piloncillo) แล้วกรองเสิร์ฟ",
+   "recipe_en": "Coarse coffee simmered in a clay pot with cinnamon and piloncillo sugar, then strained.",
+   "why_th": "อบเชยและน้ำตาลอ้อยรสหนักแบบคาราเมล กาแฟคั่วกลางค่อนเข้มถึงเข้มที่มีโทนคาราเมล/ช็อกโกแลตเข้ากับเครื่องเทศ",
+   "why_en": "Cinnamon and unrefined cane sugar are rich and caramel-like, matching medium-dark to dark coffee with caramel and chocolate notes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caf%C3%A9_de_olla"
+   ]
+  },
+  {
+   "id": "dirty-coffee",
+   "group": "niche",
+   "th": "เดอร์ตี้คอฟฟี่",
+   "en": "Dirty coffee",
+   "aliases": [
+    "dirty coffee",
+    "dirty latte",
+    "เดอร์ตี้",
+    "เดอร์ตี้คอฟฟี่",
+    "เดิร์ตตี้",
+    "เดอร์ตี้กาแฟ"
+   ],
+   "temp": "iced",
+   "mix": [
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     2,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     4,
+     5
+    ]
+   },
+   "recipe_th": "ริสเตรตโตช็อตคู่ร้อน ราดลงบนนมเย็นจัดโดยไม่ใส่น้ำแข็ง สัดส่วนกาแฟ:นม ~1:2",
+   "recipe_en": "A hot double ristretto poured over very cold milk with no ice, about 1:2 coffee to milk.",
+   "why_th": "ไม่มีน้ำแข็งเจือจางและกาแฟลอยเป็นชั้นให้จิบรสเข้มก่อน จึงต้องการริสเตรตโตที่หวานมาก บอดี้ดี คั่วกลางถึงกลางค่อนเข้ม",
+   "why_en": "No ice dilution and the first sips are almost straight coffee, so it wants a very sweet, well-bodied medium to medium-dark ristretto.",
+   "sources": [
+    "https://perfectdailygrind.com/2024/09/dirty-coffee-espresso-signature-beverages/",
+    "https://www.baristamagazine.com/understanding-the-dirty-a-chat-with-katsuyuki-tanaka/"
+   ]
+  },
+  {
+   "id": "espresso-tonic",
+   "group": "fancy",
+   "th": "เอสเปรสโซโทนิก",
+   "en": "Espresso tonic",
+   "aliases": [
+    "espresso tonic",
+    "espresso and tonic",
+    "coffee tonic",
+    "เอสเปรสโซโทนิก",
+    "เอสเปรสโซ่โทนิค",
+    "เอสเปรสโซโทนิค",
+    "กาแฟโทนิค",
+    "โทนิคกาแฟ"
+   ],
+   "temp": "iced",
+   "mix": [
+    "tonic"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "cinnamon",
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     5
+    ],
+    "body": [
+     2,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "น้ำแข็ง + โทนิก ~100–150 ml แล้วรินเอสเปรสโซช็อตคู่ลงด้านบน",
+   "recipe_en": "Ice + ~100–150 ml tonic water, with a double espresso poured on top.",
+   "why_th": "โทนิกมีรสขมควินินและซ่าเปรี้ยว เข้ากับกาแฟคั่วอ่อนค่อนกลางรสผลไม้สดใส ถ้าคั่วเข้มจะขมซ้อนขม",
+   "why_en": "Tonic is bitter (quinine) and fizzy-tart, so bright, fruity light-medium coffee pairs well; dark roasts stack bitterness on bitterness.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Espresso_tonic"
+   ]
+  },
+  {
+   "id": "yuzu-espresso",
+   "group": "fancy",
+   "th": "ยูซุเอสเปรสโซ (ยูซุโทนิก/โซดา)",
+   "en": "Yuzu espresso (yuzu tonic / soda)",
+   "aliases": [
+    "yuzu espresso",
+    "yuzu tonic",
+    "yuzu coffee",
+    "yuzu espresso tonic",
+    "yuzu soda",
+    "ยูซุ",
+    "ยูซุเอสเปรสโซ",
+    "ยูสุ",
+    "ยูซุโทนิค",
+    "ยูซุโซดา",
+    "กาแฟยูซุ"
+   ],
+   "temp": "iced",
+   "mix": [
+    "citrus",
+    "tonic"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "cinnamon"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     5
+    ],
+    "body": [
+     2,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "ไซรัป/แยมยูซุ 2–3 ช้อนชา + น้ำแข็ง + โทนิกหรือโซดา ~150–200 ml แล้วรินเอสเปรสโซ 1 ช็อตลงด้านบน",
+   "recipe_en": "2–3 tsp yuzu syrup or marmalade + ice + ~150–200 ml tonic or soda, topped with a shot of espresso.",
+   "why_th": "ยูซุเปรี้ยวหอมแบบซิตรัส เข้ากับกาแฟคั่วอ่อนค่อนกลางที่มีโน้ตส้ม/ผลไม้และความเปรี้ยวสดอยู่แล้ว คั่วเข้มจะชนกับรสส้ม",
+   "why_en": "Yuzu's tart citrus aroma echoes light-medium coffees with orange/fruit notes and bright acidity; dark roasts clash with the citrus.",
+   "sources": [
+    "https://danielfooddiary.com/2020/05/10/yuzuespressotonic/",
+    "https://en.wikipedia.org/wiki/Yuzu"
+   ]
+  },
+  {
+   "id": "coco-espresso",
+   "group": "fancy",
+   "th": "โคโค่เอสเปรสโซ (น้ำมะพร้าว + เอสเปรสโซ)",
+   "en": "Coco espresso (espresso + coconut water)",
+   "aliases": [
+    "coco espresso",
+    "coconut espresso",
+    "coconut water espresso",
+    "coconut americano",
+    "coco americano",
+    "โคโค่เอสเปรสโซ",
+    "เอสเปรสโซมะพร้าว",
+    "กาแฟน้ำมะพร้าว",
+    "อเมริกาโน่น้ำมะพร้าว",
+    "เอสเปรสโซน้ำมะพร้าว"
+   ],
+   "temp": "iced",
+   "mix": [
+    "coconut"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "cinnamon",
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     4
+    ],
+    "body": [
+     2,
+     3
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "น้ำแข็ง + น้ำมะพร้าว ~150–200 ml แล้วรินเอสเปรสโซช็อตคู่ลงด้านบนให้เป็นชั้น",
+   "recipe_en": "Ice + ~150–200 ml coconut water with a double espresso poured on top in layers.",
+   "why_th": "น้ำมะพร้าวหวานอ่อนและบางเบา เข้ากับกาแฟคั่วอ่อนค่อนกลางที่สดใส รสผลไม้ คั่วเข้มจะกลบกลิ่นมะพร้าวหมด",
+   "why_en": "Coconut water is lightly sweet and thin, so bright, fruity light-medium coffee pairs well; dark roasts bury the coconut flavor.",
+   "sources": [
+    "https://www.profitec-espresso.com/en/blog/espresso-drink-coconut",
+    "https://www.brewcoffeehome.com/coconut-water-coffee-recipe/"
+   ]
+  },
+  {
+   "id": "orange-espresso",
+   "group": "fancy",
+   "th": "ออเรนจ์เอสเปรสโซ (บัมเบิล)",
+   "en": "Orange espresso (bumble)",
+   "aliases": [
+    "orange espresso",
+    "bumble coffee",
+    "bumble",
+    "orange coffee",
+    "orange americano",
+    "ส้มเอสเปรสโซ",
+    "เอสเปรสโซส้ม",
+    "กาแฟส้ม",
+    "อเมริกาโน่ส้ม",
+    "บัมเบิล",
+    "บัมเบิ้ล"
+   ],
+   "temp": "iced",
+   "mix": [
+    "citrus"
+   ],
+   "roast_best": [
+    "city",
+    "cityplus"
+   ],
+   "roast_ok": [
+    "fullcity",
+    "cinnamon"
+   ],
+   "want": {
+    "acidity": [
+     3,
+     4
+    ],
+    "body": [
+     2,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "น้ำแข็ง + น้ำส้มคั้น ~100–150 ml (อาจเติมคาราเมลไซรัป) แล้วรินเอสเปรสโซช็อตคู่ลงด้านบน",
+   "recipe_en": "Ice + ~100–150 ml fresh orange juice (optionally caramel syrup), with a double espresso poured on top.",
+   "why_th": "น้ำส้มหวานเปรี้ยวเข้ากับกาแฟที่มีโน้ตส้ม/ผลไม้และความเปรี้ยวสดของคั่วอ่อนค่อนกลาง คั่วกลางเต็มที่ยังพอได้ถ้าต้องการโทนคาราเมล",
+   "why_en": "Sweet-tart orange juice suits light-medium coffees with citrus/fruit notes and bright acidity; a full medium still works if you want caramel tones.",
+   "sources": [
+    "https://musocoffee.com/news/orange-bumble-coffee"
+   ]
+  },
+  {
+   "id": "dalgona",
+   "group": "fancy",
+   "th": "ดัลโกน่า",
+   "en": "Dalgona coffee",
+   "aliases": [
+    "dalgona",
+    "dalgona coffee",
+    "whipped coffee",
+    "ดัลโกน่า",
+    "ดัลโกนา",
+    "กาแฟดัลโกน่า",
+    "กาแฟตีฟอง"
+   ],
+   "temp": "iced",
+   "mix": [
+    "milk",
+    "sugar"
+   ],
+   "roast_best": [
+    "french",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "กาแฟสำเร็จรูป : น้ำตาล : น้ำร้อน 1:1:1 ตีจนเป็นครีมฟู แล้วโปะบนนมเย็นกับน้ำแข็ง",
+   "recipe_en": "Instant coffee, sugar and hot water 1:1:1 whipped to a thick foam, spooned over cold milk and ice.",
+   "why_th": "ปกติใช้กาแฟสำเร็จรูปที่มักคั่วเข้ม รสขมเข้มตัดความหวานของน้ำตาลและนมได้ ถ้าใช้เอสเปรสโซแทนควรเลือกคั่วเข้ม",
+   "why_en": "It normally uses instant coffee, typically dark, whose bold bitterness offsets the sugar and milk; if made with espresso, choose a dark roast.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dalgona_coffee"
+   ]
+  },
+  {
+   "id": "egg-coffee",
+   "group": "fancy",
+   "th": "กาแฟไข่เวียดนาม (ก่าเฟ่จึ๋ง)",
+   "en": "Egg coffee (cà phê trứng)",
+   "aliases": [
+    "egg coffee",
+    "ca phe trung",
+    "cà phê trứng",
+    "vietnamese egg coffee",
+    "กาแฟไข่",
+    "กาแฟไข่เวียดนาม",
+    "ก่าเฟ่จึ๋ง",
+    "คาเฟ่จุง"
+   ],
+   "temp": "both",
+   "mix": [
+    "egg",
+    "condensed-milk",
+    "sugar"
+   ],
+   "roast_best": [
+    "french",
+    "italian"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "ตีไข่แดงกับนมข้นหวานจนขึ้นฟูเป็นครีม แล้วโปะบนกาแฟเข้มที่ดริปด้วยฟิน",
+   "recipe_en": "Egg yolk whipped with sweetened condensed milk into a custard-like cream, spooned over strong phin-brewed coffee.",
+   "why_th": "ครีมไข่หวานมันมาก ต้องการกาแฟเข้มขมบอดี้หนัก (เดิมเป็นโรบัสต้าคั่วเข้ม) ไม่เปรี้ยว เพื่อตัดความเลี่ยน",
+   "why_en": "The egg cream is very rich and sweet, so it needs strong, bitter, heavy coffee (traditionally dark robusta) with little acidity to cut it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Egg_coffee"
+   ]
+  },
+  {
+   "id": "sea-salt-coffee",
+   "group": "fancy",
+   "th": "กาแฟครีมเกลือ (ซีซอลต์คอฟฟี่)",
+   "en": "Sea salt coffee (salted cream)",
+   "aliases": [
+    "sea salt coffee",
+    "salted cream coffee",
+    "salt coffee",
+    "sea salt latte",
+    "salted cream americano",
+    "กาแฟเกลือ",
+    "กาแฟครีมเกลือ",
+    "ซีซอลต์",
+    "ครีมเกลือ",
+    "ซีซอลท์"
+   ],
+   "temp": "iced",
+   "mix": [
+    "salt",
+    "cream",
+    "sugar"
+   ],
+   "roast_best": [
+    "fullcity",
+    "french"
+   ],
+   "roast_ok": [
+    "cityplus"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "อเมริกาโน่เย็นเติมความหวาน แล้วโปะวิปครีมผสมเกลือทะเลด้านบน",
+   "recipe_en": "A sweetened iced americano topped with sea-salt whipped cream.",
+   "why_th": "เกลือช่วยลดการรับรู้ความขมและขับความหวาน จึงเข้ากับกาแฟคั่วกลางค่อนเข้มถึงเข้มที่มีโทนคาราเมล ได้รสแบบซอลต์คาราเมล",
+   "why_en": "Salt suppresses perceived bitterness and boosts sweetness, so it pairs with medium-dark to dark caramelly coffee for a salted-caramel effect.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/85%C2%B0C_Bakery_Cafe"
+   ]
+  },
+  {
+   "id": "ca-phe-sua-da",
+   "group": "fancy",
+   "th": "กาแฟเวียดนามเย็น (ก่าเฟ่ซัวด๊า)",
+   "en": "Vietnamese iced coffee (cà phê sữa đá)",
+   "aliases": [
+    "ca phe sua da",
+    "cà phê sữa đá",
+    "vietnamese iced coffee",
+    "vietnamese coffee",
+    "กาแฟเวียดนาม",
+    "กาแฟเวียดนามเย็น",
+    "ก่าเฟ่ซัวด๊า",
+    "กาแฟนมข้นเวียดนาม"
+   ],
+   "temp": "iced",
+   "mix": [
+    "condensed-milk"
+   ],
+   "roast_best": [
+    "french",
+    "italian"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "ดริปกาแฟด้วยฟินลงบนนมข้นหวาน ~2–3 ช้อนโต๊ะ คนให้เข้ากัน แล้วเทลงแก้วน้ำแข็ง",
+   "recipe_en": "Phin-brewed coffee dripped onto ~2–3 tbsp sweetened condensed milk, stirred and poured over ice.",
+   "why_th": "นมข้นหวานจัดและน้ำแข็งต้องการกาแฟขมเข้มบอดี้หนัก นิยมใช้โรบัสต้าคั่วเข้ม (บางทีคั่วกับเนย) เปรี้ยวต่ำ",
+   "why_en": "Very sweet condensed milk plus ice need bitter, heavy coffee, traditionally dark-roasted robusta (sometimes butter-roasted) with low acidity.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+   ]
+  },
+  {
+   "id": "yuanyang",
+   "group": "fancy",
+   "th": "ยวนยาง (กาแฟผสมชานม)",
+   "en": "Yuenyeung (coffee with milk tea)",
+   "aliases": [
+    "yuanyang",
+    "yuenyeung",
+    "yuan yang",
+    "yin yong",
+    "coffee milk tea",
+    "ยวนยาง",
+    "หยวนหยาง",
+    "กาแฟชานม",
+    "ชานมกาแฟ"
+   ],
+   "temp": "both",
+   "mix": [
+    "tea",
+    "milk",
+    "sugar"
+   ],
+   "roast_best": [
+    "french",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "italian"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     2
+    ],
+    "body": [
+     3,
+     5
+    ],
+    "sweetness": [
+     2,
+     4
+    ]
+   },
+   "recipe_th": "กาแฟ 3 ส่วน + ชานมฮ่องกง 7 ส่วน เสิร์ฟร้อนหรือเย็น",
+   "recipe_en": "About 3 parts coffee to 7 parts Hong Kong-style milk tea, hot or iced.",
+   "why_th": "ชาดำเข้มและนมรสหนัก กาแฟต้องคั่วเข้มขมพอจะไม่ถูกชากลบ และความเปรี้ยวต่ำจะไม่ชนกับความฝาดของชา",
+   "why_en": "Strong black tea and milk are heavy, so the coffee must be dark enough not to vanish, with low acidity that won't clash with tea astringency.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuenyeung"
+   ]
+  },
+  {
+   "id": "oliang",
+   "group": "fancy",
+   "th": "โอเลี้ยง / กาแฟโบราณ",
+   "en": "Oliang (Thai traditional iced coffee)",
+   "aliases": [
+    "oliang",
+    "o-liang",
+    "oleang",
+    "thai iced coffee",
+    "thai traditional coffee",
+    "โอเลี้ยง",
+    "กาแฟโบราณ",
+    "โอยั๊วะ",
+    "กาแฟถุง",
+    "กาแฟถุงผ้า"
+   ],
+   "temp": "both",
+   "mix": [
+    "sugar"
+   ],
+   "roast_best": [
+    "french",
+    "italian"
+   ],
+   "roast_ok": [
+    "fullcity"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     1
+    ],
+    "body": [
+     4,
+     5
+    ],
+    "sweetness": [
+     1,
+     3
+    ]
+   },
+   "recipe_th": "ผงกาแฟโบราณ (โรบัสต้าคั่วเข้มผสมข้าวโพด ถั่วเหลือง งาคั่ว) ชงผ่านถุงผ้า (ถุงชง) เติมน้ำตาล เทใส่น้ำแข็ง (โอเลี้ยง) หรือดื่มร้อน (โอยั๊วะ)",
+   "recipe_en": "Traditional Thai coffee powder (dark robusta blended with roasted corn, soybeans and sesame) brewed through a cloth sock, sweetened and poured over ice (oliang) or drunk hot (oyua).",
+   "why_th": "ต้องการรสขมเข้ม หอมไหม้ บอดี้หนัก ไม่เปรี้ยวเลย จึงใช้โรบัสต้าคั่วเข้มมาก ส่วนธัญพืชคั่วช่วยเพิ่มกลิ่นหอมและบอดี้",
+   "why_en": "It wants intense bitterness, roasty aroma and heavy body with no acidity, hence very dark robusta; roasted grains add aroma and body.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oliang"
+   ]
+  },
+  {
+   "id": "matcha-espresso",
+   "group": "fancy",
+   "th": "มัทฉะเอสเปรสโซ (เดอร์ตี้มัทฉะ)",
+   "en": "Matcha espresso (dirty matcha)",
+   "aliases": [
+    "matcha espresso",
+    "dirty matcha",
+    "matcha espresso fusion",
+    "matcha coffee",
+    "มัทฉะเอสเปรสโซ",
+    "มัทฉะกาแฟ",
+    "เดอร์ตี้มัทฉะ",
+    "มัจฉะเอสเปรสโซ",
+    "ชาเขียวกาแฟ",
+    "มัทฉะลาเต้กาแฟ"
+   ],
+   "temp": "both",
+   "mix": [
+    "tea",
+    "milk"
+   ],
+   "roast_best": [
+    "cityplus",
+    "fullcity"
+   ],
+   "roast_ok": [
+    "city",
+    "french"
+   ],
+   "want": {
+    "acidity": [
+     1,
+     3
+    ],
+    "body": [
+     3,
+     4
+    ],
+    "sweetness": [
+     3,
+     5
+    ]
+   },
+   "recipe_th": "มัทฉะละลายน้ำร้อนเล็กน้อย + นม (และน้ำแข็ง) แล้วรินเอสเปรสโซลงด้านบนให้เป็นชั้น",
+   "recipe_en": "Matcha whisked with a little hot water + milk (and ice), with espresso poured on top in a layer.",
+   "why_th": "มัทฉะมีรสอูมามิ ขมฝาดแบบหญ้า กาแฟคั่วกลางถึงกลางค่อนเข้มรสถั่ว/คาราเมลหวานเข้ากันดี ความเปรี้ยวสูงจะชนกับมัทฉะและนม",
+   "why_en": "Matcha is grassy, umami and slightly bitter; nutty, caramelly medium to medium-dark coffee complements it, while high acidity clashes with matcha and milk.",
+   "sources": [
+    "https://japanesecoffeeco.com/blogs/japanese-coffee-blog/dirty-matcha",
+    "https://en.wikipedia.org/wiki/Matcha"
+   ]
+  },
+  {
+   "id": "green-coffee-drink",
+   "group": "fancy",
+   "th": "เครื่องดื่มสารสกัดกาแฟเขียว",
+   "en": "Green coffee extract drink",
+   "aliases": [
+    "green coffee",
+    "green coffee extract",
+    "green coffee drink",
+    "green bean coffee",
+    "กาแฟเขียว",
+    "สารสกัดกาแฟเขียว",
+    "กาแฟดิบ",
+    "เมล็ดกาแฟดิบ",
+    "กาแฟสีเขียว"
+   ],
+   "temp": "both",
+   "mix": [
+    "none"
+   ],
+   "roast_best": [
+    "green"
+   ],
+   "roast_ok": [],
+   "want": {
+    "acidity": [
+     2,
+     4
+    ],
+    "body": [
+     1,
+     2
+    ],
+    "sweetness": [
+     1,
+     2
+    ]
+   },
+   "recipe_th": "ใช้สารสกัดหรือผงจากเมล็ดกาแฟที่ไม่ผ่านการคั่ว ละลายน้ำหรือผสมเครื่องดื่ม (ไม่ใช่การชงกาแฟปกติ)",
+   "recipe_en": "Made from extract or powder of unroasted coffee beans dissolved in water or mixed into drinks; not normal coffee brewing.",
+   "why_th": "เป็นเมนูเดียวที่ใช้เมล็ดดิบ เพราะต้องการคงกรดคลอโรจีนิกที่สลายไปเมื่อคั่ว รสจึงออกเขียวแบบสมุนไพร บอดี้บาง ไม่มีกลิ่นกาแฟคั่ว",
+   "why_en": "The only drink using unroasted beans, to retain chlorogenic acids that roasting breaks down, so it tastes grassy and herbal with thin body and no roasted aroma.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Green_coffee_extract"
+   ]
+  }
+ ]
+}

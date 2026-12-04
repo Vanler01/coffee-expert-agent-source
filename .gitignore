@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+logs/
+answer_cache.json
+quota.json
+verdict_log.jsonl
+web/dist/
+web/build/
+node_modules/
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+.idea/

@@ -1,0 +1,891 @@
+[
+ {
+  "name": "empty",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bad enums",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "nope",
+   "roast_id": "dark"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bean accepted by alias",
+  "input": {
+   "origin_country": "",
+   "region": "Yirgacheffe",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "yirgacheffe",
+   "roast_id": "city"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "Yirgacheffe",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": "yirgacheffe",
+   "roast_id": "city"
+  }
+ },
+ {
+  "name": "bean accepted by thai alias",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "เกอิชา",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "geisha",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "เกอิชา",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": "geisha",
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bean rejected (not on label)",
+  "input": {
+   "origin_country": "Brazil",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "yirgacheffe",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "Brazil",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bean not guarded by other fields",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "Geisha",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "geisha",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "Geisha",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude ft to m",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "6000 ft",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1829",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude range",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "1800-2000 masl",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800–2000",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude en dash",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "1,800 – 2,000 m",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800–2000",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude range in feet",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "5000-6000 feet",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1524–1829",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude out of range",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "9000",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "altitude no number",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "high",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "date plain year",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "{YEAR}-05-01",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "{YEAR}-05-01",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "date buddhist year",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "12/05/{BE_YEAR}",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "12/05/{YEAR}",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "date old year",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "2010-01-01",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "date without year kept",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "12 May",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "12 May",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "truncation",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [
+    "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "n0",
+    "n1",
+    "n2",
+    "n3",
+    "n4",
+    "n5",
+    "n6",
+    "n7",
+    "n8",
+    "n9",
+    "n10",
+    "n11"
+   ],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": [
+     "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+     "n0",
+     "n1",
+     "n2",
+     "n3",
+     "n4",
+     "n5",
+     "n6"
+    ]
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "control chars",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "  A\u0000B\u001fC\n ",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [
+    "\u0007",
+    "ok\tfine",
+    ""
+   ],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "ABC",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": [
+     "okfine"
+    ]
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bad types",
+  "input": {
+   "origin_country": "",
+   "region": null,
+   "farm": 5,
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": "jasmine",
+   "bean_id": 7,
+   "roast_id": [
+    "city"
+   ]
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "thai digits altitude",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "๑๘๐๐ m",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "arabic digits altitude",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "١٨٠٠ m",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "dot thousands",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "1.800 m",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "negative altitude",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "-5",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "reversed range",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "2000-1800 masl",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "1800–2000",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "thai digits BE year",
+  "input": {
+   "origin_country": "",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "{BE_YEAR_TH}",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "{YEAR}",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ },
+ {
+  "name": "bom trimmed",
+  "input": {
+   "origin_country": "﻿Ethiopia",
+   "region": "",
+   "farm": "",
+   "producer": "",
+   "variety": "",
+   "process": "",
+   "roast_level": "",
+   "roast_date": "",
+   "altitude_m": "",
+   "tasting_notes": [],
+   "bean_id": "none",
+   "roast_id": "none"
+  },
+  "expected": {
+   "label": {
+    "origin_country": "Ethiopia",
+    "region": "",
+    "farm": "",
+    "producer": "",
+    "variety": "",
+    "process": "",
+    "roast_level": "",
+    "roast_date": "",
+    "altitude_m": "",
+    "tasting_notes": []
+   },
+   "bean_id": null,
+   "roast_id": null
+  }
+ }
+]

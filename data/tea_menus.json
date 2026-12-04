@@ -1,0 +1,332 @@
+{
+ "_note": "Tea menus for the tea.md knowledge base. Ids/aliases do not collide with pairings_menus.json or barista_menus.json (checked by script). Plain 'ชาเขียว'/'green tea' is deliberately NOT an alias of matcha-latte (green tea is not matcha). 'ชาเขียวนม' is left out because in Thailand it often means bottled green milk tea, so it is ambiguous. mix uses the same token list style as pairings_menus.json (milk, condensed-milk, sugar, tea, citrus, spice, none). Numbers cited from sources: usucha 2 g/60 ml/80 C and koicha 4 g/30 ml/80 C (Ippodo), sencha 10 g/210 ml/80 C/60 s and hojicha 10 g/240 ml/100 C/30 s (Ippodo), black tea 90-98 C 3-4 min (UKTIA), milk 55-65 C (SCA via Perfect Daily Grind). Milk/syrup/sugar amounts in matcha-latte, thai-tea, cha-manao, london-fog, masala-chai and hojicha-latte are typical cafe builds chosen by us, not standards (changeable). prep_s is an estimated seconds per cup in a cafe, not measured.",
+ "menus": [
+  {
+   "id": "matcha-latte",
+   "th": "มัทฉะลาเต้",
+   "en": "Matcha Latte",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "milk"
+   ],
+   "aliases": [
+    "matcha latte",
+    "hot matcha latte",
+    "macha latte",
+    "matcha milk",
+    "มัทฉะลาเต้",
+    "มัจฉะลาเต้",
+    "มัชฉะลาเต้",
+    "มัทฉะลาเต้ร้อน",
+    "มัทฉะนม",
+    "ลาเต้มัทฉะ",
+    "latte matcha",
+    "ลาเต้ มัทฉะ"
+   ],
+   "recipe_th": "มัทฉะ 2 g ร่อนใส่ถ้วย + น้ำ 40 ml ~80 °C ตีด้วยชะเซ็น 10–15 วินาที แล้วเติมนมนึ่ง 180 ml (55–65 °C) เสิร์ฟทันที",
+   "recipe_en": "2 g sifted matcha + 40 ml ~80 °C water, whisk 10–15 s, top with 180 ml steamed milk (55–65 °C); serve immediately.",
+   "prep_s": 120,
+   "sources": [
+    "https://www.baristamagazine.com/a-beginners-guide-to-making-cafe-quality-matcha-drinks-part-one/",
+    "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+    "https://perfectdailygrind.com/2019/02/what-temperature-should-your-cappuccino-milk-be/"
+   ]
+  },
+  {
+   "id": "iced-matcha-latte",
+   "th": "มัทฉะลาเต้เย็น",
+   "en": "Iced Matcha Latte",
+   "group": "tea",
+   "temp": "iced",
+   "mix": [
+    "milk"
+   ],
+   "aliases": [
+    "iced matcha latte",
+    "matcha latte iced",
+    "cold matcha latte",
+    "iced matcha",
+    "มัทฉะลาเต้เย็น",
+    "มัจฉะลาเต้เย็น",
+    "มัชฉะลาเต้เย็น",
+    "มัทฉะนมเย็น",
+    "มัทฉะเย็น",
+    "matcha iced latte",
+    "iced latte matcha",
+    "ลาเต้มัทฉะเย็น"
+   ],
+   "recipe_th": "มัทฉะ 2 g ร่อน + น้ำ ~80 °C 40 ml ตี 10–15 วินาที เทลงแก้วน้ำแข็ง แล้วเติมนมเย็น 150 ml",
+   "recipe_en": "2 g sifted matcha + 40 ml ~80 °C water, whisk 10–15 s, pour over ice, add 150 ml cold milk.",
+   "prep_s": 100,
+   "sources": [
+    "https://www.baristamagazine.com/a-beginners-guide-to-making-cafe-quality-matcha-drinks-part-one/",
+    "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+    "https://www.marukyu-koyamaen.co.jp/leaflet/enjoy_making_en.pdf"
+   ]
+  },
+  {
+   "id": "usucha",
+   "th": "อุสุฉะ (มัทฉะร้อนแบบญี่ปุ่น ไม่ใส่นม)",
+   "en": "Usucha (traditional thin matcha)",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "aliases": [
+    "usucha",
+    "thin matcha",
+    "traditional matcha",
+    "อุสุฉะ",
+    "อูสุฉะ",
+    "มัทฉะไม่ใส่นม",
+    "มัทฉะแบบญี่ปุ่น",
+    "มัทฉะดั้งเดิม"
+   ],
+   "recipe_th": "มัทฉะ 2 g ร่อน + น้ำ 60 ml ที่ 80 °C ตีด้วยชะเซ็นประมาณ 15 วินาทีจนมีฟองครีม (โคอิฉะ: 4 g กับ 30 ml 80 °C กวนช้า ๆ)",
+   "recipe_en": "2 g sifted matcha + 60 ml water at 80 °C, whisk ~15 s to a creamy foam (koicha: 4 g with 30 ml at 80 °C, stirred slowly).",
+   "prep_s": 90,
+   "sources": [
+    "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+    "https://ippodotea.com/blogs/recipes-to-brew-japanese-tea/koicha",
+    "https://www.marukyu-koyamaen.co.jp/leaflet/enjoy_making_en.pdf"
+   ]
+  },
+  {
+   "id": "hojicha-latte",
+   "th": "โฮจิฉะลาเต้",
+   "en": "Hojicha Latte",
+   "group": "tea",
+   "temp": "both",
+   "mix": [
+    "milk"
+   ],
+   "aliases": [
+    "hojicha latte",
+    "houjicha latte",
+    "hojicha milk tea",
+    "roasted green tea latte",
+    "โฮจิฉะลาเต้",
+    "โฮจิชะลาเต้",
+    "โฮจิฉะนม",
+    "ฮูจิฉะลาเต้",
+    "โฮจิฉะลาเต้เย็น"
+   ],
+   "recipe_th": "ใบโฮจิฉะ 10 g + น้ำ 100 ml 100 °C แช่ 30 วินาที (เข้มกว่าสูตรดื่มตรงของ Ippodo ที่ใช้น้ำ 240 ml) เติมนมนึ่ง 150 ml หรือเทเย็นบนน้ำแข็ง",
+   "recipe_en": "10 g hojicha leaves + 100 ml water at 100 °C, steep 30 s (stronger than Ippodo's 240 ml plain-cup recipe), add 150 ml steamed milk, or pour over ice with cold milk.",
+   "prep_s": 150,
+   "sources": [
+    "https://ippodotea.com/blogs/recipes-to-brew-japanese-tea/standard-hojicha-brew",
+    "https://perfectdailygrind.com/2019/02/what-temperature-should-your-cappuccino-milk-be/"
+   ]
+  },
+  {
+   "id": "thai-tea",
+   "th": "ชาไทย (ชาเย็น)",
+   "en": "Thai Iced Milk Tea (Cha Yen)",
+   "group": "tea",
+   "temp": "iced",
+   "mix": [
+    "tea",
+    "condensed-milk",
+    "milk",
+    "sugar"
+   ],
+   "aliases": [
+    "thai tea",
+    "thai iced tea",
+    "thai milk tea",
+    "thai iced milk tea",
+    "cha yen",
+    "cha yen thai tea",
+    "ชาไทย",
+    "ชาเย็น",
+    "ชานมเย็น",
+    "ชาไทยเย็น",
+    "ชาเย็นไทย"
+   ],
+   "recipe_th": "ชาดำชงเข้ม 120 ml + น้ำตาล 20 g + นมข้นหวาน 30 ml คนละลาย เทลงแก้วน้ำแข็งเต็มแก้ว ราดนมระเหยหรือนมสด 40 ml (สูตรร้านโดยประมาณ ปรับได้)",
+   "recipe_en": "120 ml strongly brewed black tea + 20 g sugar + 30 ml sweetened condensed milk, stir to dissolve, pour over a full glass of ice, float 40 ml evaporated or fresh milk (typical café build, adjustable).",
+   "prep_s": 90,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ]
+  },
+  {
+   "id": "thai-tea-hot",
+   "th": "ชาไทยร้อน (ชาร้อน)",
+   "en": "Thai Hot Milk Tea (Cha Ron)",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "tea",
+    "condensed-milk",
+    "milk",
+    "sugar"
+   ],
+   "aliases": [
+    "thai hot tea",
+    "hot thai tea",
+    "hot thai milk tea",
+    "cha ron",
+    "thai tea hot",
+    "ชาร้อน",
+    "ชานมร้อน",
+    "ชาไทยร้อน"
+   ],
+   "recipe_th": "ชาดำชงเข้ม 120 ml 95 °C + น้ำตาล 15 g + นมข้นหวาน 30 ml คนให้เข้ากัน เติมนมสดอุ่น 40 ml (สูตรร้านโดยประมาณ ปรับได้)",
+   "recipe_en": "120 ml strongly brewed black tea at 95 °C + 15 g sugar + 30 ml sweetened condensed milk, stir, add 40 ml warm milk (typical café build, adjustable).",
+   "prep_s": 90,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ]
+  },
+  {
+   "id": "cha-manao",
+   "th": "ชามะนาว",
+   "en": "Thai Lime Tea (Cha Manao)",
+   "group": "tea",
+   "temp": "iced",
+   "mix": [
+    "tea",
+    "citrus",
+    "sugar"
+   ],
+   "aliases": [
+    "cha manao",
+    "thai lime tea",
+    "thai lemon tea",
+    "thai iced lime tea",
+    "lime tea",
+    "ชามะนาว",
+    "ชามะนาวเย็น",
+    "ชาดำมะนาว",
+    "ชามะนาวไทย"
+   ],
+   "recipe_th": "ชาดำชงเข้ม 120 ml + น้ำเชื่อม 20 ml + น้ำมะนาว 20 ml เทบนน้ำแข็งเต็มแก้ว ไม่ใส่นม อาจเพิ่มใบสะระแหน่ (สูตรร้านโดยประมาณ ปรับได้)",
+   "recipe_en": "120 ml strongly brewed black tea + 20 ml sugar syrup + 20 ml lime juice over a full glass of ice, no milk, optional mint (typical café build, adjustable).",
+   "prep_s": 75,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thai_tea"
+   ]
+  },
+  {
+   "id": "earl-grey",
+   "th": "ชาเอิร์ลเกรย์",
+   "en": "Earl Grey Tea",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "aliases": [
+    "earl grey",
+    "earl grey tea",
+    "hot earl grey",
+    "เอิร์ลเกรย์",
+    "เอิร์ลเกรย",
+    "เอิร์ลเกรย์ร้อน",
+    "ชาเอิร์ลเกรย์"
+   ],
+   "recipe_th": "ใบเอิร์ลเกรย์ 1 ช้อนชาพูน (หรือ 1 ถุง) + น้ำ 240 ml ที่ 90–98 °C แช่ 3–4 นาที ยกใบออก เติมนมทีหลังถ้าต้องการ",
+   "recipe_en": "1 rounded teaspoon (or 1 bag) Earl Grey + 240 ml water at 90–98 °C, steep 3–4 min, remove leaves; add milk afterwards if wanted.",
+   "prep_s": 240,
+   "sources": [
+    "https://www.tea.co.uk/news/article/slow-down-to-perfect-tea-pace-7-expert-tips-for-the-ultimate-brew",
+    "https://en.wikipedia.org/wiki/Earl_Grey_tea"
+   ]
+  },
+  {
+   "id": "london-fog",
+   "th": "ลอนดอนฟ็อก (เอิร์ลเกรย์ลาเต้วานิลลา)",
+   "en": "London Fog (Earl Grey Latte)",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "tea",
+    "milk",
+    "sugar"
+   ],
+   "aliases": [
+    "london fog",
+    "london fog latte",
+    "earl grey latte",
+    "earl grey london fog",
+    "vanilla earl grey latte",
+    "ลอนดอนฟ็อก",
+    "ลอนดอนฟอก",
+    "เอิร์ลเกรย์ลาเต้",
+    "ลอนดอนฟ็อกลาเต้"
+   ],
+   "recipe_th": "ชาเอิร์ลเกรย์เข้ม 120 ml (ใบ 2 ช้อนชา แช่ 3–4 นาที) + ไซรัปวานิลลา 15 ml + นมนึ่ง 120 ml (55–65 °C)",
+   "recipe_en": "120 ml strong Earl Grey (2 tsp leaves, steep 3–4 min) + 15 ml vanilla syrup + 120 ml steamed milk (55–65 °C).",
+   "prep_s": 270,
+   "sources": [
+    "https://en.wikipedia.org/wiki/London_fog_(drink)",
+    "https://www.tea.co.uk/news/article/slow-down-to-perfect-tea-pace-7-expert-tips-for-the-ultimate-brew",
+    "https://perfectdailygrind.com/2019/02/what-temperature-should-your-cappuccino-milk-be/"
+   ]
+  },
+  {
+   "id": "masala-chai",
+   "th": "มาซาลาชาย (ชาเครื่องเทศอินเดีย)",
+   "en": "Masala Chai",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "tea",
+    "milk",
+    "spice",
+    "sugar"
+   ],
+   "aliases": [
+    "masala chai",
+    "chai",
+    "chai tea",
+    "indian chai",
+    "indian spiced tea",
+    "spiced milk tea",
+    "chai latte",
+    "มาซาลาชาย",
+    "มาซาล่าชาย",
+    "มาซาลาชา",
+    "ชาอินเดีย",
+    "ชาเครื่องเทศ"
+   ],
+   "recipe_th": "ต้มน้ำ 120 ml กับนม 120 ml พร้อมกระวาน ขิง อบเชย 3–5 นาที ใส่ชาอัสสัมร่วน 1 ช้อนชา ต้มต่อ 1–2 นาที ใส่น้ำตาลตามชอบ แล้วกรอง",
+   "recipe_en": "Simmer 120 ml water with 120 ml milk plus cardamom, ginger and cinnamon for 3–5 min, add 1 tsp loose Assam tea and simmer 1–2 min more, sweeten to taste, strain.",
+   "prep_s": 300,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Masala_chai"
+   ]
+  },
+  {
+   "id": "sencha",
+   "th": "เซนฉะ (ชาเขียวญี่ปุ่น)",
+   "en": "Sencha (Japanese green tea)",
+   "group": "tea",
+   "temp": "hot",
+   "mix": [
+    "none"
+   ],
+   "aliases": [
+    "sencha",
+    "japanese green tea",
+    "japanese sencha",
+    "sencha tea",
+    "เซนฉะ",
+    "เซนชะ",
+    "ชาเซนฉะ",
+    "ชาเขียวญี่ปุ่น",
+    "เซ็นฉะ"
+   ],
+   "recipe_th": "ใบเซนฉะ 10 g + น้ำ 210 ml ที่ 80 °C แช่ 60 วินาที ไม่คนใบ รินออกให้หมด (สูตร Ippodo)",
+   "recipe_en": "10 g sencha leaves + 210 ml water at 80 °C, steep 60 s without stirring, pour out every drop (Ippodo recipe).",
+   "prep_s": 150,
+   "sources": [
+    "https://ippodotea.com/blogs/recipes-to-brew-japanese-tea/standard-sencha-brew"
+   ]
+  }
+ ]
+}

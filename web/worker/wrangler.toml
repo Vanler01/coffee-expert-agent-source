@@ -1,0 +1,22 @@
+# Cloudflare Worker: ตัวกลางเก็บคีย์ Gemini ของเว็บ Coffee Expert Agent (ดู worker.js)
+# deploy: cd web/worker && npx wrangler deploy · วิธีตั้งค่าทั้งหมดดู วิธีตั้งค่าตัวกลาง.txt
+name = "vanler01"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+workers_dev = true
+
+# รูปเมล็ด/เมนู (Wikimedia Commons ย่อเป็น WebP) — Cloudflare เสิร์ฟไฟล์ใน public/ ตรง ๆ ก่อนถึงโค้ด worker.js
+# (ไม่นับโควตา/ไม่ตรวจ Origin) · รูปไม่อยู่ในแอป แอปมีแค่รายการใน data/images_*.json
+[assets]
+directory = "./public"
+
+[vars]
+ALLOWED_ORIGINS = "https://vanler01.github.io"
+MODELS = "gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.7-flash"
+IP_DAILY_LIMIT = "40"
+EMBED_MODELS = "gemini-embedding-001"
+IP_DAILY_EMBED_LIMIT = "80"
+
+[[kv_namespaces]]
+binding = "QUOTA"
+id = "d68f0f5eed2148baa8c08380f6c48cf0"

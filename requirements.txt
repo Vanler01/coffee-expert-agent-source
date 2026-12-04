@@ -1,0 +1,5 @@
+# ล็อกเวอร์ชันแบบตายตัว เพราะโค้ดเรียกใช้ kwargs ใหม่ของ SDK (betas, fallbacks, output_config)
+# ถ้าอัปเวอร์ชันแล้วพัง ให้ย้อนกลับมาที่เวอร์ชันนี้
+anthropic==1.6.0
+openai==3.14.0   # ใช้กับ Gemini และ Ollama (ผ่าน API รูปแบบ OpenAI)
+pywebview==6.2.1; sys_platform == "darwin"   # หน้าต่างแอป native (v10.2) · ไม่มีก็กลับไปเปิดเบราว์เซอร์

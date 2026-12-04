@@ -1,0 +1,1115 @@
+{
+ "_note": "Drink photos from Wikimedia Commons under free licenses (CC0 / Public domain / CC BY / CC BY-SA), downloaded as Commons thumbnails, resized to max 800px and converted to WebP; attribution (credit + license) is required when shown.",
+ "items": [
+  {
+   "kind": "menu",
+   "id": "espresso",
+   "file": "img/menu-espresso.webp",
+   "width": 800,
+   "height": 659,
+   "bytes": 16916,
+   "subject_th": "เอสเปรสโซในถ้วยเล็ก",
+   "subject_en": "Espresso in a small cup",
+   "look_th": "เสิร์ฟร้อนในถ้วยเล็ก (เดมิทัส) ราว 25–30 มล. น้ำกาแฟสีเข้ม มีครีมาสีน้ำตาลทองปิดผิวด้านบน",
+   "look_en": "Served hot in a small demitasse, about 25–30 ml: a dark body topped with a layer of golden-brown crema.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Espresso"
+   ],
+   "credit": "Lemone",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg/1280px-Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "ristretto",
+   "file": "img/menu-ristretto.webp",
+   "width": 800,
+   "height": 586,
+   "bytes": 7802,
+   "subject_th": "ริสเตรตโตในแก้วช็อต",
+   "subject_en": "Ristretto in a small glass",
+   "look_th": "ช็อตสั้นกว่าเอสเปรสโซ ราว 20 มล. ในถ้วยหรือแก้วช็อตเล็ก สีเข้มข้นมาก มีครีมาด้านบน",
+   "look_en": "A very short, dense shot of about 20 ml in a small cup or shot glass, dark with crema on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Ristretto"
+   ],
+   "credit": "Weetjesman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ristretto_in_a_glass.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ristretto_in_a_glass.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ristretto_in_a_glass.jpg/1280px-Ristretto_in_a_glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "lungo",
+   "file": "img/menu-lungo.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 74630,
+   "subject_th": "ลุงโก้ในถ้วยสีฟ้า",
+   "subject_en": "Lungo in a blue cup",
+   "look_th": "เอสเปรสโซแบบยาว ราว 50–70 มล. ในถ้วยเอสเปรสโซหรือถ้วยเล็ก สีอ่อนกว่าเอสเปรสโซเล็กน้อย มีครีมาบาง ๆ",
+   "look_en": "A long espresso of about 50–70 ml in a small cup; slightly lighter than an espresso with a thin crema.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Lungo"
+   ],
+   "credit": "Olga Ignatyeva",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lungo_coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lungo_coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Lungo_coffee.jpg/1280px-Lungo_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "doppio",
+   "file": "img/menu-doppio.webp",
+   "width": 800,
+   "height": 535,
+   "bytes": 15906,
+   "subject_th": "ดอปปิโอกำลังสกัดลงถ้วย",
+   "subject_en": "Doppio being pulled into a cup",
+   "look_th": "ช็อตคู่ราว 60 มล. ในถ้วยเอสเปรสโซ น้ำกาแฟสีเข้มมีครีมาหนาสีน้ำตาลทอง",
+   "look_en": "A double shot of about 60 ml in an espresso cup, dark with a thick golden-brown crema.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Doppio"
+   ],
+   "credit": "Osman Bas",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doppio.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Doppio.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Doppio.jpg/1280px-Doppio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "americano",
+   "file": "img/menu-americano.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 40146,
+   "subject_th": "อเมริกาโน่ในแก้วมีหูจับ",
+   "subject_en": "Americano in a glass mug",
+   "look_th": "กาแฟดำในถ้วยหรือแก้วขนาดกลาง เอสเปรสโซเติมน้ำร้อน สีน้ำตาลเข้มใส ครีมาบางหรือแตกกระจาย มีแบบเย็นใส่น้ำแข็งด้วย",
+   "look_en": "Black coffee in a medium cup or glass: espresso topped up with hot water, dark brown with little or broken crema; also served over ice.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_americano"
+   ],
+   "credit": "Sameer.siddhanti",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Espresso_Americano.jpeg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Espresso_Americano.jpeg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Espresso_Americano.jpeg/1280px-Espresso_Americano.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "long-black",
+   "file": "img/menu-long-black.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 21278,
+   "subject_th": "ลองแบล็กกับน้ำเปล่า",
+   "subject_en": "Long black with a glass of water",
+   "look_th": "กาแฟดำในถ้วยเล็ก ราว 100–120 มล. เทเอสเปรสโซช็อตคู่ลงบนน้ำร้อน จึงเห็นครีมาชัดกว่าอเมริกาโน่",
+   "look_en": "Black coffee in a small cup, about 100–120 ml: a double espresso poured onto hot water, so the crema stays more pronounced than an americano.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Long_black"
+   ],
+   "credit": "anthony_p_c",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nero_Espresso_long_black_(3168418775).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nero_Espresso_long_black_%283168418775%29.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nero_Espresso_long_black_%283168418775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "latte",
+   "file": "img/menu-latte.webp",
+   "width": 800,
+   "height": 691,
+   "bytes": 32770,
+   "subject_th": "ลาเต้ในแก้วพร้อมลาเต้อาร์ต",
+   "subject_en": "Latte in a glass with latte art",
+   "look_th": "เสิร์ฟร้อนในแก้วหรือถ้วยใหญ่ราว 230 มล. สีน้ำตาลอ่อนนวล มีฟองนมละเอียดชั้นบางด้านบน มักเทลาเต้อาร์ต",
+   "look_en": "Served hot in a large glass or cup (around 230 ml), pale milky brown with a thin layer of fine microfoam, often with latte art.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Latte"
+   ],
+   "credit": "B adger1",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caffe_Latte_at_Pulse_Cafe.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/1280px-Caffe_Latte_at_Pulse_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "iced-latte",
+   "file": "img/menu-iced-latte.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 12512,
+   "subject_th": "ลาเต้เย็นในแก้วใส",
+   "subject_en": "Iced latte in a glass",
+   "look_th": "ลาเต้เย็นในแก้วใสใส่น้ำแข็ง นมเย็นสีขาวด้านล่าง เอสเปรสโซเทด้านบนเป็นชั้นสีน้ำตาลก่อนคนผสม",
+   "look_en": "In a clear glass with ice: cold white milk below and espresso poured on top as a brown layer until stirred.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Latte",
+    "https://en.wikipedia.org/wiki/Iced_coffee"
+   ],
+   "credit": "Kritzolina",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iced_latte.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Iced_latte.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Iced_latte.jpg/1280px-Iced_latte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "cappuccino",
+   "file": "img/menu-cappuccino.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 17330,
+   "subject_th": "คาปูชิโน่ในถ้วย",
+   "subject_en": "Cappuccino in a cup",
+   "look_th": "เสิร์ฟร้อน รวมเอสเปรสโซกับนมและฟองราว 150–180 มล. มีฟองนมหนาด้านบน บางที่โรยผงโกโก้หรืออบเชย",
+   "look_en": "Served hot; espresso plus milk and foam total about 150–180 ml, with a thick layer of milk foam, sometimes dusted with cocoa or cinnamon.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cappuccino"
+   ],
+   "credit": "Vee Satayamas",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cappuccino_in_original.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/1280px-Cappuccino_in_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "iced-cappuccino",
+   "file": "img/menu-iced-cappuccino.webp",
+   "width": 602,
+   "height": 800,
+   "bytes": 47746,
+   "subject_th": "คาปูชิโน่เย็นในแก้วสูง",
+   "subject_en": "Iced cappuccino in a tall glass",
+   "look_th": "ในแก้วใสใส่น้ำแข็ง นมเย็นกับเอสเปรสโซ ปิดหน้าด้วยฟองนมเย็นชั้นหนาสีขาว",
+   "look_en": "In a clear glass over ice: cold milk and espresso capped with a thick white layer of cold milk foam.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cappuccino",
+    "https://en.wikipedia.org/wiki/Iced_coffee"
+   ],
+   "credit": "Andy Li",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iced_Cappuccino_-_Caff%C3%A8_Nero_2025-07-18.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Iced_Cappuccino_-_Caff%C3%A8_Nero_2025-07-18.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Iced_Cappuccino_-_Caff%C3%A8_Nero_2025-07-18.jpg/1280px-Iced_Cappuccino_-_Caff%C3%A8_Nero_2025-07-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "flat-white",
+   "file": "img/menu-flat-white.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 28326,
+   "subject_th": "แฟลตไวท์ลายขนนก",
+   "subject_en": "Flat white with feather latte art",
+   "look_th": "เสิร์ฟร้อนในถ้วยเล็กกว่าลาเต้ เอสเปรสโซช็อตคู่กับนมสตีม ฟองนมบางราว 5 มม. ผิวเรียบ มักมีลาเต้อาร์ต",
+   "look_en": "Served hot in a cup smaller than a latte: double espresso with steamed milk and a thin (about 5 mm) flat microfoam, often with latte art.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Flat_white"
+   ],
+   "credit": "GeorgeMichaelFarewell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_with_pretty_feather_pattern.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Flat_white_coffee_with_pretty_feather_pattern.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Flat_white_coffee_with_pretty_feather_pattern.jpg/1280px-Flat_white_coffee_with_pretty_feather_pattern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "cortado",
+   "file": "img/menu-cortado.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 14280,
+   "subject_th": "คอร์ตาโดในแก้วเล็ก",
+   "subject_en": "Cortado in a small glass",
+   "look_th": "ในแก้วหรือถ้วยเล็ก เอสเปรสโซผสมนมอุ่นปริมาณพอ ๆ กัน สีน้ำตาลกลาง ฟองน้อยมาก",
+   "look_en": "A small glass or cup of espresso cut with a roughly equal amount of warm milk: medium brown with very little foam.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cortado"
+   ],
+   "credit": "Charles Haynes",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9Cortado(Tallat).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Caf%C3%A9Cortado%28Tallat%29.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Caf%C3%A9Cortado%28Tallat%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "gibraltar",
+   "file": "img/menu-gibraltar.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 42076,
+   "subject_th": "กิบรอลตาร์ในแก้วกิบรอลตาร์",
+   "subject_en": "Gibraltar in a Gibraltar glass",
+   "look_th": "คอร์ตาโดที่เสิร์ฟในแก้วกิบรอลตาร์ใบเล็กราว 135 มล. ชั้นกาแฟสีเข้มด้านล่าง นมสตีมและฟองบางด้านบน",
+   "look_en": "A cortado served in a small Gibraltar glass of about 135 ml: dark coffee at the bottom, steamed milk with a thin foam on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cortado"
+   ],
+   "credit": "Brett L.",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gibraltar_coffee,_Ritual_Roasters.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Gibraltar_coffee%2C_Ritual_Roasters.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Gibraltar_coffee%2C_Ritual_Roasters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "piccolo",
+   "file": "img/menu-piccolo.webp",
+   "width": 800,
+   "height": 800,
+   "bytes": 49600,
+   "subject_th": "พิคโคโล่ลาเต้ลายหัวใจ",
+   "subject_en": "Piccolo latte with latte art",
+   "look_th": "ในแก้วทัมเบลอร์ใบเล็กหรือถ้วยเอสเปรสโซ ริสเตรตโตหนึ่งช็อตเติมนมสตีม ฟองนมเนียนบาง ทำลาเต้อาร์ตได้",
+   "look_en": "In a mini tumbler or espresso cup: one ristretto topped with steamed milk and a silky thin microfoam, latte art possible.",
+   "look_sources": [
+    "https://www.latteartguide.com/what-is-a-piccolo-coffee/",
+    "https://en.wikipedia.org/wiki/Cortado"
+   ],
+   "credit": "Bex Walton",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Piccolo_latte_art_(20200464344).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Piccolo_latte_art_%2820200464344%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Piccolo_latte_art_%2820200464344%29.jpg/1280px-Piccolo_latte_art_%2820200464344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "macchiato",
+   "file": "img/menu-macchiato.webp",
+   "width": 800,
+   "height": 597,
+   "bytes": 29194,
+   "subject_th": "มัคคิอาโต้ลายหัวใจ",
+   "subject_en": "Macchiato with a heart",
+   "look_th": "ถ้วยเอสเปรสโซเล็ก กาแฟสีเข้มที่แต้มนมหรือฟองนมเพียงเล็กน้อยไว้ตรงกลาง",
+   "look_en": "A small espresso cup of dark espresso 'marked' with just a spot of milk or milk foam in the middle.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_macchiato"
+   ],
+   "credit": "Jen Arrr",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchiato_(7199366530).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Macchiato_%287199366530%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Macchiato_%287199366530%29.jpg/1280px-Macchiato_%287199366530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "latte-macchiato",
+   "file": "img/menu-latte-macchiato.webp",
+   "width": 558,
+   "height": 800,
+   "bytes": 4904,
+   "subject_th": "ลาเต้มัคคิอาโต้ในแก้วสูงเป็นชั้น",
+   "subject_en": "Layered latte macchiato in a tall glass",
+   "look_th": "ในแก้วทรงสูงใส เห็นเป็นชั้น นมขาวด้านล่าง เอสเปรสโซเป็นแถบสีน้ำตาลตรงกลาง และฟองนมด้านบน",
+   "look_en": "In a tall clear glass with visible layers: white milk below, a band of espresso in the middle and milk foam on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Latte_macchiato"
+   ],
+   "credit": "א (Aleph)",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Latte_macchiato_with_coffee_beans.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Latte_macchiato_with_coffee_beans.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Latte_macchiato_with_coffee_beans.jpg/1280px-Latte_macchiato_with_coffee_beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "mocha",
+   "file": "img/menu-mocha.webp",
+   "width": 800,
+   "height": 800,
+   "bytes": 20510,
+   "subject_th": "มอคค่าในแก้วสองใบ",
+   "subject_en": "Two mochas in glasses",
+   "look_th": "ลาเต้รสช็อกโกแลต มักเสิร์ฟร้อนในแก้ว สีน้ำตาลช็อกโกแลต บางร้านแต่งหน้าด้วยวิปครีม",
+   "look_en": "A chocolate-flavoured latte, commonly served hot in a glass, chocolate-brown and often topped with whipped cream.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_mocha"
+   ],
+   "credit": "Ernst Vikne",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mocha_coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mocha_coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mocha_coffee.jpg/1280px-Mocha_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "breve",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "เอสเปรสโซกับฮาล์ฟแอนด์ฮาล์ฟ (นมผสมครีม) สตีม สีนวลครีม เนื้อข้นกว่าลาเต้ ขนาดแก้วไม่ตายตัว",
+   "look_en": "Espresso with steamed half-and-half (milk and cream): creamy pale brown and richer-looking than a latte; serving size varies.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Milk_coffee"
+   ],
+   "reason": "ไม่พบภาพบน Commons ที่ระบุชัดว่าเป็น caffè breve (ค้น 'breve coffee', 'cafe breve', 'half and half latte')",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Caff%C3%A8%20breve"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "red-eye",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "กาแฟดริปหนึ่งแก้วหรือแก้วมัก เติมเอสเปรสโซหนึ่งช็อต หน้าตาเหมือนกาแฟดำทั่วไปแต่สีเข้มกว่า",
+   "look_en": "A mug of drip coffee with a shot of espresso added; looks like regular black coffee, only darker.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/List_of_coffee_drinks"
+   ],
+   "reason": "ไม่พบภาพบน Commons ที่เป็นเครื่องดื่ม red eye จริง (ผลค้นเป็นตาแดง/ชื่อร้าน)",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Red%20eye%20coffee"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "pour-over",
+   "file": "img/menu-pour-over.webp",
+   "width": 450,
+   "height": 800,
+   "bytes": 16736,
+   "subject_th": "ดริปกาแฟด้วยกรวย Hario V60",
+   "subject_en": "Pour-over brewing with a Hario V60 cone",
+   "look_th": "กาแฟดำใสสีน้ำตาลแดงถึงเข้ม ชงผ่านกรวยกระดาษลงเหยือกหรือถ้วย ไม่มีครีมา ไม่มีตะกอน",
+   "look_en": "Clear black coffee, reddish to dark brown, brewed through a paper cone into a carafe or cup; no crema, no sediment.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Drip_coffee",
+    "https://en.wikipedia.org/wiki/Chemex_Coffeemaker"
+   ],
+   "credit": "GorillaWarfare",
+   "license": "CC BY-SA 1.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_pour_over_using_Hario_cone.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Coffee_pour_over_using_Hario_cone.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Coffee_pour_over_using_Hario_cone.jpg/1280px-Coffee_pour_over_using_Hario_cone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "siphon",
+   "file": "img/menu-siphon.webp",
+   "width": 800,
+   "height": 800,
+   "bytes": 41132,
+   "subject_th": "ไซฟอนกับถ้วยกาแฟ",
+   "subject_en": "Siphon brewer with a cup of coffee",
+   "look_th": "ชงในกาลักน้ำแก้วสองโถ แล้วรินกาแฟดำใสลงถ้วย สีน้ำตาลใส สะอาดตา",
+   "look_en": "Brewed in a two-chamber glass vacuum pot, then poured into a cup as a clear, clean-looking black coffee.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Vacuum_coffee_maker"
+   ],
+   "credit": "Kenny Louie",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rocanini,_Siphon_Coffee_(5910298498).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rocanini%2C_Siphon_Coffee_%285910298498%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rocanini%2C_Siphon_Coffee_%285910298498%29.jpg/1280px-Rocanini%2C_Siphon_Coffee_%285910298498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "clever-dripper",
+   "file": "img/menu-clever-dripper.webp",
+   "width": 800,
+   "height": 450,
+   "bytes": 24050,
+   "subject_th": "กาแฟใน Clever Dripper",
+   "subject_en": "Coffee in a Clever Dripper",
+   "look_th": "กาแฟดำสไตล์ฟิลเตอร์ในแก้วมัก ใสไม่มีตะกอน แต่บอดี้เต็มคล้ายเฟรนช์เพรส",
+   "look_en": "Filter-style black coffee in a mug: sediment-free and clear, yet with a fuller body like a French press.",
+   "look_sources": [
+    "https://www.pactcoffee.com/brew-guides/cleverdripper"
+   ],
+   "credit": "Clever-NikkyH",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clever_Dripper.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Clever_Dripper.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Clever_Dripper.jpg/1280px-Clever_Dripper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "french-press",
+   "file": "img/menu-french-press.webp",
+   "width": 533,
+   "height": 800,
+   "bytes": 16974,
+   "subject_th": "เฟรนช์เพรส",
+   "subject_en": "French press",
+   "look_th": "กาแฟดำในเหยือกแก้วมีก้านกด รินลงถ้วย สีเข้มขุ่นเล็กน้อย มีน้ำมันกาแฟและตะกอนละเอียด",
+   "look_en": "Black coffee from a glass plunger pot, poured into a cup: dark and slightly cloudy with coffee oils and fine sediment.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/French_press"
+   ],
+   "credit": "KoeppiK",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/French_press_2020.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/French_press_2020.jpg/1280px-French_press_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "moka-pot",
+   "file": "img/menu-moka-pot.webp",
+   "width": 800,
+   "height": 763,
+   "bytes": 21620,
+   "subject_th": "โมก้าพอทกำลังชง",
+   "subject_en": "Moka pot brewing",
+   "look_th": "กาแฟเข้มสีดำจากหม้อต้มอะลูมิเนียมทรงแปดเหลี่ยม รินลงถ้วยเล็ก ครีมาบางหรือไม่มี",
+   "look_en": "Strong dark coffee from an octagonal aluminium stovetop pot, poured into small cups, with little or no crema.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Moka_pot"
+   ],
+   "credit": "Jordon Smith",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moka_brewing.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Moka_brewing.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Moka_brewing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "aeropress",
+   "file": "img/menu-aeropress.webp",
+   "width": 533,
+   "height": 800,
+   "bytes": 20148,
+   "subject_th": "กดกาแฟด้วยแอโรเพรส",
+   "subject_en": "Brewing with an AeroPress",
+   "look_th": "กดผ่านกระบอกพลาสติกใสลงถ้วยหรือเหยือก ได้กาแฟดำใส ทำได้ทั้งแบบเข้มคล้ายเอสเปรสโซหรือแบบฟิลเตอร์",
+   "look_en": "Pressed through a clear plastic cylinder into a cup or jug: clean black coffee, either espresso-strength or filter-strength.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/AeroPress"
+   ],
+   "credit": "Craft Coffee Spot",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brewing_Coffee_with_AeroPress.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Brewing_Coffee_with_AeroPress.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brewing_Coffee_with_AeroPress.jpg/1280px-Brewing_Coffee_with_AeroPress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "turkish",
+   "file": "img/menu-turkish.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 27664,
+   "subject_th": "กาแฟตุรกีสองถ้วย",
+   "subject_en": "Two cups of Turkish coffee",
+   "look_th": "ในถ้วยกระเบื้องใบเล็กปากบาง กาแฟดำข้นมีฟองหนาด้านบน ไม่กรองกาก เสิร์ฟพร้อมน้ำเปล่าและขนมหวาน",
+   "look_en": "In small thin-rimmed porcelain cups: thick black coffee with a layer of froth, unfiltered grounds, served with water and a sweet.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Turkish_coffee"
+   ],
+   "credit": "Alet123",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Two_Turkish_coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Two_Turkish_coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Two_Turkish_coffee.jpg/1280px-Two_Turkish_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "cold-brew",
+   "file": "img/menu-cold-brew.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 30088,
+   "subject_th": "โคลด์บรูว์ใส่น้ำแข็ง",
+   "subject_en": "Iced cold brew",
+   "look_th": "กาแฟดำเย็นในแก้วใส่น้ำแข็ง สีน้ำตาลเข้มใส ไม่มีครีมา อาจผสมนมหรือน้ำ",
+   "look_en": "Cold black coffee in a glass, often over ice: clear dark brown with no crema, sometimes diluted with water or milk.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cold_brew_coffee"
+   ],
+   "credit": "Roland Tanglao",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iced_cold_brew_coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Iced_cold_brew_coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Iced_cold_brew_coffee.jpg/1280px-Iced_cold_brew_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "nitro-cold-brew",
+   "file": "img/menu-nitro-cold-brew.webp",
+   "width": 576,
+   "height": 800,
+   "bytes": 16544,
+   "subject_th": "ไนโตรโคลด์บรูว์มีฟองด้านบน",
+   "subject_en": "Nitro cold brew with foam head",
+   "look_th": "กดจากหัวจ่ายแบบเบียร์สด ไม่ใส่น้ำแข็ง กาแฟสีดำเข้มมีฟองครีมสีน้ำตาลอ่อนชั้นหนาด้านบนคล้ายเบียร์ดำ",
+   "look_en": "Poured from a beer-style tap without ice: near-black coffee with a thick, creamy light-brown head like a stout.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cold_brew_coffee"
+   ],
+   "credit": "Ems1960",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nitro_Cold_Brew.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nitro_Cold_Brew.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nitro_Cold_Brew.jpg/1280px-Nitro_Cold_Brew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "cold-drip",
+   "file": "img/menu-cold-drip.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 49582,
+   "subject_th": "โคลด์ดริปในแก้ว",
+   "subject_en": "Cold drip coffee in a glass",
+   "look_th": "หยดน้ำเย็นผ่านผงกาแฟในหอดริปทีละหยดหลายชั่วโมง เสิร์ฟเย็นในแก้ว สีน้ำตาลเข้มใส",
+   "look_en": "Made by dripping cold water through coffee in a drip tower over many hours; served chilled in a glass, clear dark brown.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Cold_brew_coffee"
+   ],
+   "credit": "Misaochan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cold_drip_coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cold_drip_coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cold_drip_coffee.jpg/1280px-Cold_drip_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "japanese-iced",
+   "file": "img/menu-japanese-iced.webp",
+   "width": 533,
+   "height": 800,
+   "bytes": 23052,
+   "subject_th": "รินกาแฟดริปญี่ปุ่นลงแก้ว",
+   "subject_en": "Pouring Japanese-method iced coffee",
+   "look_th": "ดริปร้อนลงบนน้ำแข็งโดยตรง ได้กาแฟดำเย็นใสในแก้ว มีน้ำแข็ง สีน้ำตาลแดงใส",
+   "look_en": "Hot pour-over brewed straight onto ice: clear, reddish-brown iced black coffee served in a glass with ice.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Iced_coffee"
+   ],
+   "credit": "Robijuniarta",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Japanese_Iced_Coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Japanese_Iced_Coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Japanese_Iced_Coffee.jpg/1280px-Japanese_Iced_Coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "phin",
+   "file": "img/menu-phin.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 38334,
+   "subject_th": "ฟินวางบนถ้วยกาแฟ",
+   "subject_en": "Phin filter dripping onto a cup",
+   "look_th": "ที่กรองโลหะ (ฟิน) วางบนถ้วยหรือแก้ว กาแฟหยดช้า ๆ ลงบนนมข้นหวานที่อยู่ก้นแก้ว เห็นเป็นสองชั้นก่อนคน",
+   "look_en": "A metal phin filter sits on a cup or glass, slowly dripping dark coffee onto condensed milk at the bottom, two layers before stirring.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+   ],
+   "credit": "Dragfyre",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Highlands_Coffee_drip_filter_and_cup.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Highlands_Coffee_drip_filter_and_cup.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Highlands_Coffee_drip_filter_and_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "espresso-con-panna",
+   "file": "img/menu-espresso-con-panna.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 33930,
+   "subject_th": "เอสเปรสโซคอนพันนาวิปครีม",
+   "subject_en": "Espresso con panna with whipped cream",
+   "look_th": "เอสเปรสโซช็อตเดี่ยวหรือคู่ในถ้วยเล็ก ปิดหน้าด้วยวิปครีมสีขาวกองนูน",
+   "look_en": "A single or double espresso in a small cup, crowned with a dollop of white whipped cream.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Espresso_con_panna"
+   ],
+   "credit": "Xipirho",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Espresso_con_panna.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Espresso_con_panna.JPG",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Espresso_con_panna.JPG/1280px-Espresso_con_panna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "espresso-romano",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "เอสเปรสโซในถ้วยเล็ก เสิร์ฟพร้อมเปลือกหรือชิ้นเลมอนที่ขอบถ้วยหรือบนจานรอง",
+   "look_en": "An espresso in a small cup served with a lemon peel or wedge on the rim or the saucer.",
+   "look_sources": [
+    "https://www.brewcoffeehome.com/espresso-romano/",
+    "https://en.wikipedia.org/wiki/List_of_coffee_drinks"
+   ],
+   "reason": "ไม่พบภาพเอสเปรสโซกับเลมอนที่ระบุชัดบน Commons",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Espresso%20Romano"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "affogato",
+   "file": "img/menu-affogato.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 21002,
+   "subject_th": "อัฟโฟกาโต้ในถ้วย",
+   "subject_en": "Affogato in a cup",
+   "look_th": "ไอศกรีมวานิลลาหรือเจลาโตหนึ่งลูกในแก้วหรือถ้วย ราดเอสเปรสโซร้อน ไอศกรีมค่อย ๆ ละลายเป็นสีน้ำตาลครีม",
+   "look_en": "A scoop of vanilla gelato in a glass or cup drowned in hot espresso, melting into a creamy brown pool.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Affogato"
+   ],
+   "credit": "Ewan Munro",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vinoteca,_Smithfield,_London_(4485849609).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Vinoteca%2C_Smithfield%2C_London_%284485849609%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Vinoteca%2C_Smithfield%2C_London_%284485849609%29.jpg/1280px-Vinoteca%2C_Smithfield%2C_London_%284485849609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "shakerato",
+   "file": "img/menu-shakerato.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 27634,
+   "subject_th": "ชาเคอราโต้ในแก้วมาร์ตินี่",
+   "subject_en": "Shakerato in a martini glass",
+   "look_th": "เขย่าเอสเปรสโซกับน้ำแข็งแล้วกรองลงแก้วมาร์ตินี่ที่แช่เย็น ไม่มีน้ำแข็ง สีน้ำตาลเข้มมีฟองละเอียดด้านบน",
+   "look_en": "Espresso shaken with ice and strained into a chilled martini glass without ice: dark brown with a fine foam on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Caff%C3%A8_shakerato"
+   ],
+   "credit": "Jdlrobson",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shakerato_in_a_martini_glass.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Shakerato_in_a_martini_glass.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Shakerato_in_a_martini_glass.jpg/1280px-Shakerato_in_a_martini_glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "freddo-espresso",
+   "file": "img/menu-freddo-espresso.webp",
+   "width": 635,
+   "height": 800,
+   "bytes": 26450,
+   "subject_th": "เฟรดโด้เอสเปรสโซ",
+   "subject_en": "Freddo espresso",
+   "look_th": "เอสเปรสโซช็อตคู่ปั่นกับน้ำแข็งจนมีฟอง เทลงแก้วใส่น้ำแข็งใหม่ สีน้ำตาลเข้ม มีฟองครีมด้านบน",
+   "look_en": "Double espresso blended with ice until frothy and poured over fresh ice: dark brown with a creamy foam on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/List_of_coffee_drinks"
+   ],
+   "credit": "Irini Xasiotou",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Espresso_freddo.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Espresso_freddo.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Espresso_freddo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "freddo-cappuccino",
+   "file": "img/menu-freddo-cappuccino.webp",
+   "width": 602,
+   "height": 800,
+   "bytes": 15022,
+   "subject_th": "เฟรดโด้คาปูชิโน่",
+   "subject_en": "Freddo cappuccino",
+   "look_th": "เฟรดโด้เอสเปรสโซในแก้วใส่น้ำแข็ง ปิดหน้าด้วยฟองนมเย็น (อาโฟรกาลา) ชั้นหนาสีขาว",
+   "look_en": "A freddo espresso over ice topped with a thick white layer of cold milk froth (afrógala).",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/List_of_coffee_drinks"
+   ],
+   "credit": "Andy Li",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FREDDO_CAPPUCCINO_-_Vios_2025-08-08.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/FREDDO_CAPPUCCINO_-_Vios_2025-08-08.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/FREDDO_CAPPUCCINO_-_Vios_2025-08-08.jpg/1280px-FREDDO_CAPPUCCINO_-_Vios_2025-08-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "vienna",
+   "file": "img/menu-vienna.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 31928,
+   "subject_th": "ไอน์ชเปนเนอร์ในแก้ว (Café Landtmann)",
+   "subject_en": "Einspänner in a glass (Café Landtmann)",
+   "look_th": "กาแฟดำหรือเอสเปรสโซในแก้ว ปิดหน้าด้วยวิปครีมกองสูง ดื่มผ่านครีมโดยไม่คน",
+   "look_en": "Black coffee or espresso served in a glass under a tall cap of whipped cream, sipped through the cream unstirred.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Einsp%C3%A4nner",
+    "https://en.wikipedia.org/wiki/Milk_coffee"
+   ],
+   "credit": "בר",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsp%C3%A4nner_Kaffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Einsp%C3%A4nner_Kaffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Einsp%C3%A4nner_Kaffee.jpg/1280px-Einsp%C3%A4nner_Kaffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "irish-coffee",
+   "file": "img/menu-irish-coffee.webp",
+   "width": 532,
+   "height": 800,
+   "bytes": 10058,
+   "subject_th": "ไอริชคอฟฟี่ในแก้วก้าน",
+   "subject_en": "Irish coffee in a stemmed glass",
+   "look_th": "ในแก้วก้านทรงสูงใส กาแฟดำผสมวิสกี้สีเข้มด้านล่าง มีครีมสีขาวลอยเป็นชั้นด้านบน",
+   "look_en": "In a clear stemmed glass: dark whiskey-laced coffee below with a white layer of cream floated on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Irish_coffee"
+   ],
+   "credit": "jules / stone soup",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irish_coffee_glass.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Irish_coffee_glass.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Irish_coffee_glass.jpg/1280px-Irish_coffee_glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "bicerin",
+   "file": "img/menu-bicerin.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 21504,
+   "subject_th": "บิเชอริน (แบบวิปครีม) ที่ตูริน",
+   "subject_en": "Bicerin (whipped-cream variant) in Turin",
+   "look_th": "ในแก้วใบเล็ก เป็นชั้นไม่คน ช็อกโกแลตข้นด้านล่าง เอสเปรสโซตรงกลาง และนมหรือครีมด้านบน",
+   "look_en": "In a small glass, layered and unstirred: thick chocolate at the bottom, espresso in the middle and milk or cream on top.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Bicerin"
+   ],
+   "credit": "Takeaway",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016_1128_Turin_Bicerin_02.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/2016_1128_Turin_Bicerin_02.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2016_1128_Turin_Bicerin_02.jpg/1280px-2016_1128_Turin_Bicerin_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "cafe-de-olla",
+   "file": "img/menu-cafe-de-olla.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 50636,
+   "subject_th": "กาเฟเดโอยาในถ้วยดินเผา",
+   "subject_en": "Café de olla in a clay mug",
+   "look_th": "กาแฟดำร้อนสีน้ำตาลเข้มต้มกับอบเชยและน้ำตาลปิลอนซิลโล เสิร์ฟในถ้วยดินเผา",
+   "look_en": "Hot dark coffee simmered with cinnamon and piloncillo, served in an earthenware clay mug.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Caf%C3%A9_de_olla"
+   ],
+   "credit": "Luisalvaz",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_olla.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Caf%C3%A9_de_olla.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Caf%C3%A9_de_olla.jpg/1280px-Caf%C3%A9_de_olla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "dirty-coffee",
+   "file": "img/menu-dirty-coffee.webp",
+   "width": 800,
+   "height": 601,
+   "bytes": 19568,
+   "subject_th": "เดอร์ตี้คอฟฟี่ในแก้ว",
+   "subject_en": "Dirty coffee in a glass",
+   "look_th": "ในแก้วเล็กแช่เย็น ไม่มีน้ำแข็ง นมเย็นสีขาวด้านล่าง เอสเปรสโซร้อนลอยเป็นวงสีน้ำตาลด้านบนแล้วค่อย ๆ ไหลลง",
+   "look_en": "In a small chilled glass without ice: cold white milk with hot espresso floating on top as a brown ring that slowly sinks.",
+   "look_sources": [
+    "https://perfectdailygrind.com/2024/09/dirty-coffee-espresso-signature-beverages/"
+   ],
+   "credit": "Suginami",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E6%9D%AF%E2%80%9CDirty%E2%80%9D%E5%92%96%E5%95%A1.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E4%B8%80%E6%9D%AF%E2%80%9CDirty%E2%80%9D%E5%92%96%E5%95%A1.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%E4%B8%80%E6%9D%AF%E2%80%9CDirty%E2%80%9D%E5%92%96%E5%95%A1.jpg/1280px-%E4%B8%80%E6%9D%AF%E2%80%9CDirty%E2%80%9D%E5%92%96%E5%95%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "espresso-tonic",
+   "file": "img/menu-espresso-tonic.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 35482,
+   "subject_th": "เอสเปรสโซโทนิกเป็นชั้น",
+   "subject_en": "Layered espresso tonic",
+   "look_th": "ในแก้วทรงสูงใส่น้ำแข็ง โทนิกใสด้านล่าง เอสเปรสโซสีน้ำตาลลอยเป็นชั้นด้านบน มีฟองฟู่ บางร้านแต่งเลมอน",
+   "look_en": "In a tall glass with ice: clear tonic below and espresso floating on top as a brown layer, fizzy, sometimes with a lemon garnish.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Espresso_and_tonic"
+   ],
+   "credit": "Tail furry",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Espresso_and_tonic,_COFFEE_CITEN,_Akiha,_Niigata,_Niigata,_Japan,_May_2023.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Espresso_and_tonic%2C_COFFEE_CITEN%2C_Akiha%2C_Niigata%2C_Niigata%2C_Japan%2C_May_2023.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Espresso_and_tonic%2C_COFFEE_CITEN%2C_Akiha%2C_Niigata%2C_Niigata%2C_Japan%2C_May_2023.jpg/1280px-Espresso_and_tonic%2C_COFFEE_CITEN%2C_Akiha%2C_Niigata%2C_Niigata%2C_Japan%2C_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "yuzu-espresso",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ในแก้วทรงสูงใส่น้ำแข็ง น้ำเชื่อมยูซุสีเหลืองกับโทนิกหรือโซดา แล้วเทเอสเปรสโซด้านบน อาจแต่งใบมิ้นต์",
+   "look_en": "In a tall glass with ice: yuzu syrup with tonic or soda, topped with a shot of espresso, sometimes garnished with mint.",
+   "look_sources": [
+    "https://danielfooddiary.com/2020/05/10/yuzuespressotonic/"
+   ],
+   "reason": "ไม่พบภาพยูซุเอสเปรสโซ/ยูซุโทนิกบน Commons",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Yuzu%20espresso"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "coco-espresso",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ในแก้วทรงสูงใส่น้ำแข็ง น้ำมะพร้าวใสด้านล่าง เอสเปรสโซสีน้ำตาลเข้มเป็นชั้นด้านบน อาจใส่เนื้อมะพร้าว",
+   "look_en": "In a tall glass with ice: clear coconut water below and a dark espresso layer on top, sometimes with pieces of coconut flesh.",
+   "look_sources": [
+    "https://www.profitec-espresso.com/en/blog/espresso-drink-coconut",
+    "https://www.brewcoffeehome.com/coconut-water-coffee-recipe/"
+   ],
+   "reason": "ไม่พบภาพเอสเปรสโซกับน้ำมะพร้าวบน Commons",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Coco%20espresso"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "orange-espresso",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ในแก้วใส่น้ำแข็ง น้ำส้มสีเหลืองทองด้านล่าง เอสเปรสโซสีเข้มลอยด้านบน ดูเหมือนพระอาทิตย์ขึ้นในแก้ว",
+   "look_en": "In a glass with ice: a bright golden orange-juice base with dark espresso floating above, like a sunrise in a glass.",
+   "look_sources": [
+    "https://musocoffee.com/news/orange-bumble-coffee"
+   ],
+   "reason": "ไม่พบภาพ bumble/orange espresso บน Commons (ผลค้นเป็นกาแฟคู่น้ำส้มคนละแก้ว)",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Orange%20espresso"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "dalgona",
+   "file": "img/menu-dalgona.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 19218,
+   "subject_th": "ดัลโกน่าในแก้วใส",
+   "subject_en": "Dalgona coffee in a glass",
+   "look_th": "ในแก้วใส นมเย็น (มักใส่น้ำแข็ง) สีขาวด้านล่าง ปิดหน้าด้วยฟองกาแฟวิปข้นสีน้ำตาลคาราเมล",
+   "look_en": "In a clear glass: cold milk (often with ice) below, topped with a thick caramel-brown cloud of whipped coffee.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Dalgona_coffee"
+   ],
+   "credit": "Wikieditkid",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homemade_Dalgona_Coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Homemade_Dalgona_Coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Homemade_Dalgona_Coffee.jpg/1280px-Homemade_Dalgona_Coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "egg-coffee",
+   "file": "img/menu-egg-coffee.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 17038,
+   "subject_th": "กาแฟไข่ที่ร้าน Café Giảng ฮานอย",
+   "subject_en": "Egg coffee at Café Giảng, Hanoi",
+   "look_th": "ในถ้วยเล็ก กาแฟดำด้านล่าง ปิดด้วยครีมไข่ตีสีเหลืองนวลข้น บางร้านวางถ้วยในชามน้ำร้อนให้อุ่น",
+   "look_en": "In a small cup: dark coffee under a thick pale-yellow whipped egg cream; the cup is sometimes set in a bowl of hot water to keep warm.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Egg_coffee"
+   ],
+   "credit": "travel oriented",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg/1280px-C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "sea-salt-coffee",
+   "file": "img/menu-sea-salt-coffee.webp",
+   "width": 800,
+   "height": 800,
+   "bytes": 23050,
+   "subject_th": "กาแฟครีมเกลือ (ขวา) กับชาเขียวมะลิครีมเกลือ ร้าน 85°C",
+   "subject_en": "Sea salt iced coffee (right) with sea salt jasmine tea, 85°C",
+   "look_th": "อเมริกาโน่เย็นใส่น้ำตาลในแก้วใส ปิดหน้าด้วยวิปครีมเกลือสีขาวชั้นหนา",
+   "look_en": "A sweetened iced americano in a clear cup, topped with a thick white layer of sea-salt whipped cream.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/85%C2%B0C_Bakery_Cafe"
+   ],
+   "credit": "Arnold Gatilao",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sea_Salt_Iced_Jasmine_Green_Tea_and_Sea_Salt_Iced_Coffee_(15555748908).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sea_Salt_Iced_Jasmine_Green_Tea_and_Sea_Salt_Iced_Coffee_%2815555748908%29.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sea_Salt_Iced_Jasmine_Green_Tea_and_Sea_Salt_Iced_Coffee_%2815555748908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "ca-phe-sua-da",
+   "file": "img/menu-ca-phe-sua-da.webp",
+   "width": 800,
+   "height": 778,
+   "bytes": 36898,
+   "subject_th": "ฟินหยดลงนมข้น ข้างแก้วน้ำแข็ง",
+   "subject_en": "Phin dripping onto condensed milk beside a glass of ice",
+   "look_th": "ดริปด้วยฟินลงบนนมข้นหวาน คนให้เข้ากันแล้วเทลงแก้วทรงสูงที่ใส่น้ำแข็งเต็ม ได้กาแฟนมสีน้ำตาลอ่อน",
+   "look_en": "Phin-dripped onto sweetened condensed milk, stirred and poured into a tall glass full of ice: a light-brown milky iced coffee.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+   ],
+   "credit": "Mike Verdone",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viet-coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Viet-coffee.jpg",
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Viet-coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "kind": "menu",
+   "id": "yuanyang",
+   "file": "img/menu-yuanyang.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 10138,
+   "subject_th": "ยวนยางเย็นในแก้ว",
+   "subject_en": "Iced yuenyeung in a glass",
+   "look_th": "กาแฟผสมชานมฮ่องกง สีน้ำตาลนมขุ่น เสิร์ฟร้อนในถ้วยหรือเย็นในแก้วใส่น้ำแข็ง",
+   "look_en": "Coffee mixed with Hong Kong-style milk tea: an opaque milky brown, served hot in a cup or iced in a glass.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Yuenyeung"
+   ],
+   "credit": "OhanaUnited",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yuanyang_(drink).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Yuanyang_%28drink%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Yuanyang_%28drink%29.jpg/1280px-Yuanyang_%28drink%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "oliang",
+   "file": "img/menu-oliang.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 34550,
+   "subject_th": "โอเลี้ยงในแก้วพลาสติก",
+   "subject_en": "Oliang in a plastic cup",
+   "look_th": "กาแฟดำเย็นใส่น้ำตาลในแก้วหรือแก้วพลาสติกใส่น้ำแข็งเต็ม สีดำเข้ม บางทีเสิร์ฟพร้อมนมข้นหรือนมสด",
+   "look_en": "Sweet black iced coffee in a glass or plastic cup packed with ice, very dark, sometimes served with condensed or evaporated milk.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Oliang"
+   ],
+   "credit": "Chainwit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oliang_%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87_oleang_olieng_Thai_iced_coffee_at_Ayutthaya.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oliang_%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87_oleang_olieng_Thai_iced_coffee_at_Ayutthaya.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Oliang_%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87_oleang_olieng_Thai_iced_coffee_at_Ayutthaya.jpg/1280px-Oliang_%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87_oleang_olieng_Thai_iced_coffee_at_Ayutthaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "kind": "menu",
+   "id": "matcha-espresso",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ในแก้วใสใส่น้ำแข็ง ชั้นมัทฉะผสมนมสีเขียวด้านล่าง เอสเปรสโซสีน้ำตาลเข้มเทด้านบนไหลเป็นลายลงมา",
+   "look_en": "In a clear glass with ice: green matcha and milk below with a dark espresso shot poured on top, streaking down through the green.",
+   "look_sources": [
+    "https://japanesecoffeeco.com/blogs/japanese-coffee-blog/dirty-matcha",
+    "https://en.wikipedia.org/wiki/Matcha"
+   ],
+   "reason": "ภาพเดียวที่ชื่อ 'Dirty Matcha.jpg' คำอธิบายบอกว่าเป็น iced matcha latte ไม่มีเอสเปรสโซ จึงไม่ใช้",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Matcha%20espresso"
+   }
+  },
+  {
+   "kind": "menu",
+   "id": "green-coffee-drink",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ไม่ใช่กาแฟชงทั่วไป ทำจากสารสกัดหรือผงเมล็ดกาแฟดิบละลายน้ำหรือชงแบบอินฟิวชันจากเมล็ดดิบ",
+   "look_en": "Not regular brewed coffee: green coffee extract or powder dissolved in water, or an infusion of unroasted beans.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Green_coffee_extract"
+   ],
+   "reason": "ไม่มีภาพเครื่องดื่มสารสกัดกาแฟเขียวบน Commons",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Green%20coffee%20extract%20drink"
+   }
+  }
+ ]
+}

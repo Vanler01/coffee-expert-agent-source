@@ -1,0 +1,1076 @@
+{
+ "_note": "Bean images: Wikimedia Commons files (CC0/PD/CC BY/CC BY-SA, licence checked via Commons API), resized to max 800px WebP; look_th/look_en are appearance notes from the listed sources. file=null means no correct free photo was found.",
+ "items": [
+  {
+   "kind": "bean",
+   "id": "typica",
+   "file": "img/bean-typica.webp",
+   "width": 600,
+   "height": 800,
+   "bytes": 42158,
+   "subject_th": "ผลกาแฟสุกสีแดงบนกิ่ง (ไฟล์อยู่ในหมวด Typica บน Commons)",
+   "subject_en": "Ripe red coffee cherries on the branch (file is categorised as Typica on Commons)",
+   "look_th": "ต้นสูง ใบอ่อนปลายยอดสีทองแดง เมล็ดขนาดใหญ่ ให้ผลผลิตต่ำมาก",
+   "look_en": "Tall plant with bronze young leaf tips and large beans; very low yielding.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/typica"
+   ],
+   "credit": "Scot Nelson",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_cherries.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Coffee_cherries.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Coffee_cherries.jpg/1280px-Coffee_cherries.jpg",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/typica"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "bourbon",
+   "file": "img/bean-bourbon.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 43386,
+   "subject_th": "ผลกาแฟ Yellow Bourbon สุกสีเหลือง ที่ Minas Gerais บราซิล",
+   "subject_en": "Ripe Yellow Bourbon cherries in Minas Gerais, Brazil",
+   "look_th": "ต้นสูง ใบอ่อนสีเขียว ผลกลมกว่า Typica เมล็ดขนาดกลาง ผลสุกเป็นสีแดง เหลือง หรือชมพูตามสายย่อย (Red/Yellow/Pink Bourbon)",
+   "look_en": "Tall plant with green leaf tips; cherries rounder than Typica, average-size beans; ripe cherries red, yellow or pink depending on the sub-type.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/bourbon",
+    "https://en.wikipedia.org/wiki/Bourbon_coffee",
+    "https://colipsecoffee.com/blogs/coffee/bourbon"
+   ],
+   "credit": "Marcelo Corrêa (uploaded by FCRebelo)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bourbon_Coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bourbon_Coffee.jpg",
+   "thumb_url": null,
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "caturra",
+   "file": "img/bean-caturra.webp",
+   "width": 540,
+   "height": 720,
+   "bytes": 80354,
+   "subject_th": "ต้น Caturra ผลเหลือง (Caturra amarillo) ที่ผลสุกเต็มกิ่ง",
+   "subject_en": "A yellow Caturra (Caturra amarillo) plant laden with ripe cherries",
+   "look_th": "ต้นเตี้ยกะทัดรัดจากการกลายพันธุ์ยีนเดียวของ Bourbon ใบอ่อนสีเขียว เมล็ดขนาดกลาง ปลูกชิดกันได้",
+   "look_en": "Dwarf/compact plant from a single-gene mutation of Bourbon; green leaf tips, average-size beans, can be planted densely.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/caturra"
+   ],
+   "credit": "Gabby Abad",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caturra_amarillo.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Caturra_amarillo.JPG",
+   "thumb_url": null,
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/caturra"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "catuai",
+   "file": "img/bean-catuai.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 53178,
+   "subject_th": "ผล Catuaí เหลืองสุกเต็มกิ่ง ที่ Manhuaçu, Minas Gerais บราซิล",
+   "subject_en": "Ripe Yellow Catuai cherries in Manhuacu, Minas Gerais, Brazil",
+   "look_th": "ต้นเตี้ยกะทัดรัด ปลูกได้ถี่เกือบสองเท่าของ Bourbon ใบอ่อนสีเขียว เมล็ดขนาดกลาง มีทั้งชนิดผลสุกสีเหลืองและสีแดง",
+   "look_en": "Compact plant that can be planted at nearly double Bourbon's density; green leaf tips, average beans; yellow- and red-fruited types exist.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/catuai"
+   ],
+   "credit": "Fernando Rebêlo",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CoffeeFruitsShow.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/CoffeeFruitsShow.jpg",
+   "thumb_url": null,
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/catuai"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "mundo-novo",
+   "file": "img/bean-mundo-novo.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 34368,
+   "subject_th": "ผลกาแฟ Mundo Novo สุกพร้อมเก็บในไร่",
+   "subject_en": "Ripe Mundo Novo coffee berries ready for harvest",
+   "look_th": "ต้นสูง โตเร็วแข็งแรงมาก ใบอ่อนปลายยอดสีเขียวหรือทองแดง เมล็ดขนาดกลาง",
+   "look_en": "Tall, very vigorous plant; leaf tips green or bronze; average-size beans.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo"
+   ],
+   "credit": "Jonathan Wilkins",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Coffee_Berries.jpg",
+   "thumb_url": null,
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "sl28",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นสูง กิ่งตั้งเฉียงแล้วลู่ลงเมื่อแก่ เมล็ดใหญ่ SL28 ยอดอ่อนส่วนใหญ่สีเขียว ส่วน SL34 ยอดอ่อนสีทองแดงเข้ม",
+   "look_en": "Tall plants with semi-erect branches that droop with age and large beans; SL28 shoot tips mostly green, SL34 dark bronze.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/sl28",
+    "https://varieties.worldcoffeeresearch.org/varieties/sl34"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพบน Commons ที่ระบุว่าเป็น SL28/SL34 (ไม่ใช้ภาพกาแฟทั่วไปแทนพันธุ์เฉพาะ)",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/sl28"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "geisha",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นสูงเกิน 3 เมตร มักมีลำต้นหลักเดียว กิ่งโค้งรูปตัว S ยอดอ่อนสีเขียวหรือทองแดง ผลรูปไข่ เมล็ดขนาดกลาง",
+   "look_en": "Tall (over 3 m), usually a single main stem with S-shaped branches; green or bronze shoot tips, oval fruit, average-size beans.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama",
+    "https://cienciasagricolas.inifap.gob.mx/index.php/agricolas/article/download/3403/6863/37050"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "บน Commons มีแค่ภาพถ้วยกาแฟ/ดริปที่ติดชื่อ Geisha ไม่มีภาพต้น ผล หรือเมล็ดที่ยืนยันได้ว่าเป็น Geisha",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-panama"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "pacamara",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นเตี้ยกะทัดรัด ยอดอ่อนสีเขียวหรือทองแดง เมล็ดใหญ่มากตามสาย Maragogipe และต้นยังไม่สม่ำเสมอในแต่ละรุ่น",
+   "look_en": "Dwarf/compact plant with green or bronze leaf tips and very large beans from its Maragogipe parent; not stable between generations.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/pacamara"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพต้นหรือเมล็ด Pacamara บน Commons (เจอแค่ร้านกาแฟชื่อ Pacamara)",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/pacamara"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "maragogipe",
+   "file": "img/bean-maragogipe.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 31102,
+   "subject_th": "เมล็ด Maragogipe คั่วแล้ววางเทียบไม้บรรทัด เห็นขนาดเมล็ดใหญ่",
+   "subject_en": "Roasted Maragogipe beans next to a ruler, showing their large size",
+   "look_th": "ต้นสูง ใบใหญ่และข้อปล้องห่างผิดปกติ ยอดอ่อนสีทองแดง เมล็ดใหญ่มาก แต่ผลผลิตต่ำมาก",
+   "look_en": "Tall plant with unusually large leaves and long internodes, bronze leaf tips and very large beans; very low yielding.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/maragogipe"
+   ],
+   "credit": "Raminagrobis",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maragogipe_Coffee.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Maragogipe_Coffee.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Maragogipe_Coffee.jpg/1280px-Maragogipe_Coffee.jpg",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/maragogipe"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "pacas",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นเตี้ยกะทัดรัดจากการกลายพันธุ์ยีนเดียวของ Bourbon ปลูกชิดกันได้ ใบอ่อนสีเขียว เมล็ดขนาดกลาง",
+   "look_en": "Dwarf/compact single-gene Bourbon mutant that can be planted close together; green leaf tips, average-size beans.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/pacas"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพบน Commons ที่ระบุว่าเป็น Pacas",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/pacas"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "villa-sarchi",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นเตี้ยกะทัดรัด กลายพันธุ์แคระของ Bourbon จากคอสตาริกา ใบอ่อนสีเขียว เมล็ดเล็กกว่าค่าเฉลี่ย",
+   "look_en": "Dwarf/compact Bourbon mutant from Costa Rica; green leaf tips, below-average bean size.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพบน Commons ที่ระบุว่าเป็น Villa Sarchi",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "java-variety",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ต้นสูง ใบอ่อนปลายยอดสีทองแดง เมล็ดขนาดใหญ่",
+   "look_en": "Tall plant with bronze leaf tips and large beans.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/java"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพพันธุ์ Java บน Commons (เจอแค่ภาพเกาะชวา/ภาพเก่า)",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/java"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "ruiru",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "Ruiru 11 ต้นเตี้ยกะทัดรัด เมล็ดใหญ่ ส่วน Batian ต้นสูง เมล็ดใหญ่มาก ยอดอ่อนทั้งคู่สีเขียวหรือทองแดง",
+   "look_en": "Ruiru 11 is compact with large beans; Batian is tall with very large beans; both have green or bronze leaf tips.",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11",
+    "https://varieties.worldcoffeeresearch.org/varieties/batian"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพต้น Ruiru 11/Batian ที่ใช้ได้บน Commons (เจอแค่ภาพเก่าของสถานีวิจัย Ruiru)",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "catimor",
+   "file": "img/bean-catimor.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 77564,
+   "subject_th": "ต้นกาแฟ Catimor กำลังออกดอกขาว ที่ Dak Lak เวียดนาม",
+   "subject_en": "Catimor coffee plants in white bloom, Dak Lak, Vietnam",
+   "look_th": "ต้นเตี้ยกะทัดรัด ให้ผลดก ใบอ่อนสีเขียว เมล็ดใหญ่ (ข้อมูลสาย Catimor 129)",
+   "look_en": "Compact, high-yielding plant with green leaf tips and large beans (data for the Catimor 129 line).",
+   "look_sources": [
+    "https://varieties.worldcoffeeresearch.org/varieties/catimor-129"
+   ],
+   "credit": "DXLINH",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hoacaphecatimo.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hoacaphecatimo.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Hoacaphecatimo.jpg/1280px-Hoacaphecatimo.jpg",
+   "more_photos": {
+    "site": "World Coffee Research",
+    "url": "https://varieties.worldcoffeeresearch.org/varieties/catimor-129"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "castillo",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "พันธุ์ที่ Cenicafé ปล่อยปี 2005 ผสม Caturra กับ Timor Hybrid ต้นเตี้ยกะทัดรัดแบบ Caturra ทนราสนิม ปลูกแทน Caturra ในโคลอมเบีย",
+   "look_en": "Released by Cenicafé in 2005 from Caturra × Timor Hybrid; compact like Caturra, rust resistant, planted to replace Caturra in Colombia.",
+   "look_sources": [
+    "https://mycoffeeexplorer.com/glossary/castillo",
+    "https://varieties.worldcoffeeresearch.org/varieties/caturra"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพบน Commons ที่ระบุว่าเป็น Castillo",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Castillo%20coffee"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "heirloom",
+   "file": "img/bean-heirloom.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 81684,
+   "subject_th": "เกษตรกรรายย่อยตรวจต้นกาแฟในสวนที่ Awassa ทางใต้ของเอธิโอเปีย (ภาพระดับประเทศ ไม่ระบุสายพันธุ์)",
+   "subject_en": "A smallholder checking his coffee trees in Awassa, southern Ethiopia (country-level photo; variety not specified)",
+   "look_th": "ต้นกาแฟป่าและพันธุ์ท้องถิ่นหลากหลายสายพันธุ์ ขึ้นกลางป่าลึกที่ระดับ 1,400–2,100 เมตร (เขตคัฟฟา) และปลูกเป็นกาแฟสวนรอบบ้าน",
+   "look_en": "Diverse wild and local coffee trees growing in deep forest at 1,400-2,100 m (Kaffa) and as garden coffee around homesteads.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia"
+   ],
+   "credit": "DFID - UK Department for International Development",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_start_of_your_morning_coffee_(5984450578).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_start_of_your_morning_coffee_%285984450578%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_start_of_your_morning_coffee_%285984450578%29.jpg/1280px-The_start_of_your_morning_coffee_%285984450578%29.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "laurina",
+   "file": "img/bean-laurina.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 73092,
+   "subject_th": "ต้น Bourbon Pointu (Laurina) ทรงพุ่มกรวย ที่ไร่ Sliti เกาะเรอูนียง",
+   "subject_en": "Conical Bourbon Pointu (Laurina) trees at Sliti farm, Reunion Island",
+   "look_th": "ต้นแคระ ทรงพุ่มเป็นกรวยคล้ายต้นคริสต์มาส เมล็ดเรียวแคบปลายแหลม คาเฟอีนต่ำกว่า Bourbon",
+   "look_en": "Dwarf plant with a characteristic conical Christmas-tree shape; narrow, pointed beans; lower caffeine than Bourbon.",
+   "look_sources": [
+    "https://www.documentation.ird.fr/hor/fdi:010061873",
+    "https://www.documentation.ird.fr/hor/fdi:010046129",
+    "https://colipsecoffee.com/blogs/coffee/bourbon"
+   ],
+   "credit": "AdrienChatenay",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffea_arabica_%27bourbon_pointu%27_from_Sliti_farm_in_Reunion_island.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Coffea_arabica_%27bourbon_pointu%27_from_Sliti_farm_in_Reunion_island.jpg",
+   "thumb_url": null
+  },
+  {
+   "kind": "bean",
+   "id": "robusta",
+   "file": "img/bean-robusta.webp",
+   "width": 800,
+   "height": 800,
+   "bytes": 49884,
+   "subject_th": "ผลโรบัสต้ากำลังสุกบนต้น ที่ Coorg รัฐกรณาฏกะ อินเดีย",
+   "subject_en": "Ripening Robusta cherries on the bush in Coorg, Karnataka, India",
+   "look_th": "ไม้พุ่มหรือต้นไม้แข็งแรงสูงได้ราว 10 เมตร ผลใช้เวลาสุก 10–11 เดือน เมล็ดรูปไข่",
+   "look_en": "Robust shrub or tree up to about 10 m; berries take 10-11 months to ripen; oval-shaped beans.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffea_canephora"
+   ],
+   "credit": "Timothy A. Gonsalves",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg/1280px-Ripe_Seeds_Coffee_Robusta_Coorg_Karnataka_India_Feb24_D72_25688.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "liberica",
+   "file": "img/bean-liberica.webp",
+   "width": 500,
+   "height": 477,
+   "bytes": 37836,
+   "subject_th": "เมล็ด Liberica คั่วจาก Mindoro ฟิลิปปินส์ เห็นรูปทรงเมล็ดที่หลากหลายและไม่สมมาตร",
+   "subject_en": "Roasted Liberica beans from Mindoro, Philippines, showing their varied, asymmetric shapes",
+   "look_th": "ต้นสูงได้ถึง 20 เมตร ต้องใช้บันไดเก็บ ใบ ผล และเมล็ดใหญ่ที่สุดกลุ่มหนึ่ง เมล็ดไม่สมมาตร ปลายงองุ้ม ร่องกลางขรุขระ",
+   "look_en": "Trees up to 20 m, harvested with ladders; among the largest leaves, cherries and beans; beans asymmetric with a hooked tip and jagged furrow.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffea_liberica"
+   ],
+   "credit": "HaztechGuy",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liberica_coffee_beans,_roasted.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Liberica_coffee_beans%2C_roasted.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Liberica_coffee_beans%2C_roasted.jpg/500px-Liberica_coffee_beans%2C_roasted.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "excelsa",
+   "file": "img/bean-excelsa.webp",
+   "width": 250,
+   "height": 187,
+   "bytes": 14212,
+   "subject_th": "ผลกาแฟเอ็กซ์เซลซาบนกิ่ง (อินโดนีเซีย) ไฟล์ต้นฉบับความละเอียดต่ำ",
+   "subject_en": "Excelsa coffee cherries on the branch (Indonesia); low-resolution original",
+   "look_th": "ต้นใหญ่คล้าย Liberica แต่ผลเล็กกว่า เปลือกบางเนื้อนิ่มคล้ายอาราบิก้า ผลออกเป็นกระจุกแน่นที่ข้อและสุกพร้อมกัน",
+   "look_en": "Tree resembles Liberica but with smaller cherries, thin skin and soft pulp like Arabica; fruits cluster tightly at nodes and ripen together.",
+   "look_sources": [
+    "https://sprudge.com/meet-excelsa-a-very-old-coffee-variety-offering-new-hope-for-coffees-survival-195304.html",
+    "https://en.wikipedia.org/wiki/Coffea_liberica"
+   ],
+   "credit": "Qomar nurusy syamsu",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kopi_Ekselsa.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kopi_Ekselsa.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kopi_Ekselsa.jpg/250px-Kopi_Ekselsa.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "yirgacheffe",
+   "file": "img/bean-yirgacheffe.webp",
+   "width": 800,
+   "height": 755,
+   "bytes": 62546,
+   "subject_th": "สารกาแฟ (green beans) เยอกาเชฟจากเอธิโอเปีย บรรจุถุงจำหน่ายในญี่ปุ่น",
+   "subject_en": "Green Yirgacheffe coffee beans from Ethiopia, packed for sale in Japan",
+   "look_th": "ปลูกบนที่ราบสูงทางใต้ของเอธิโอเปียในกลุ่มเดียวกับซิดามา สูงได้ถึงราว 2,200 เมตร",
+   "look_en": "Grown in the southern Ethiopian highlands within the Sidama group, at up to about 2,200 m.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia"
+   ],
+   "credit": "Yoshi Canopus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irgachefe_coffee%E3%80%81Ethiopia.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Irgachefe_coffee%E3%80%81Ethiopia.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Irgachefe_coffee%E3%80%81Ethiopia.jpg/1280px-Irgachefe_coffee%E3%80%81Ethiopia.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "sidamo",
+   "file": "img/bean-sidamo.webp",
+   "width": 560,
+   "height": 441,
+   "bytes": 80686,
+   "subject_th": "คัดผลกาแฟตากแห้งใกล้เมือง Hawassa เขตซิดามา เอธิโอเปีย",
+   "subject_en": "Sorting dried coffee cherries near Hawassa, Sidama, Ethiopia",
+   "look_th": "ปลูกบนที่ราบสูงเขตซิดามา สูงได้ถึงราว 2,200 เมตร การตากและแปรรูปส่วนใหญ่ยังทำด้วยมือ",
+   "look_en": "Grown in the Sidama highlands at up to about 2,200 m; drying and processing are still largely manual.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia"
+   ],
+   "credit": "Niels Van Iperen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_berry_sorting_process,_near_Hawassa.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Coffee_berry_sorting_process%2C_near_Hawassa.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Coffee_berry_sorting_process%2C_near_Hawassa.jpg/1280px-Coffee_berry_sorting_process%2C_near_Hawassa.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "guji",
+   "file": "img/bean-guji.webp",
+   "width": 800,
+   "height": 671,
+   "bytes": 78456,
+   "subject_th": "เกษตรกรหญิงกับตะกร้าผลกาแฟสุกในเอธิโอเปีย (ภาพระดับประเทศ ไม่ได้ระบุว่าเป็นกูจิ)",
+   "subject_en": "Female coffee farmer with a basket of ripe cherries in Ethiopia (country-level photo, not specifically Guji)",
+   "look_th": "อยู่ในกลุ่มกาแฟที่สูงทางใต้ของเอธิโอเปียเช่นเดียวกับซิดามา ปลูกบนพื้นที่สูงได้ถึงราว 2,200 เมตร",
+   "look_en": "Part of southern Ethiopia's high-grown coffees alongside Sidama, grown at elevations up to about 2,200 m.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia"
+   ],
+   "credit": "USAID Africa Bureau",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Female_coffee_farmer_in_Ethiopia_(5762538117).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Female_coffee_farmer_in_Ethiopia_%285762538117%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Female_coffee_farmer_in_Ethiopia_%285762538117%29.jpg/960px-Female_coffee_farmer_in_Ethiopia_%285762538117%29.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "harrar",
+   "file": "img/bean-harrar.webp",
+   "width": 589,
+   "height": 800,
+   "bytes": 68488,
+   "subject_th": "ร้านคั่วและบดกาแฟฮาราร์ในเมืองฮาราร์ เอธิโอเปีย",
+   "subject_en": "A roasting and grinding shop for Harar coffee in Harar, Ethiopia",
+   "look_th": "ที่ราบสูงทางตะวันออก ตากแห้งทั้งผล (dry process) คัดแยกด้วยมือเกือบทั้งหมด เมล็ดขนาดกลาง สีเขียวอมเหลือง",
+   "look_en": "Eastern highlands; dry-processed with sorting done almost entirely by hand; medium-size beans with a greenish-yellow colour.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia"
+   ],
+   "credit": "Rod Waddington from Kergunyah, Australia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Harar_Coffee,_Ethiopia_(10699688106).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Harar_Coffee%2C_Ethiopia_%2810699688106%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harar_Coffee%2C_Ethiopia_%2810699688106%29.jpg/1280px-Harar_Coffee%2C_Ethiopia_%2810699688106%29.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "kenya",
+   "file": "img/bean-kenya.webp",
+   "width": 560,
+   "height": 420,
+   "bytes": 80800,
+   "subject_th": "แถวต้นกาแฟบนดินภูเขาไฟสีแดง ใกล้ Kawaida Falls เขต Kiambu เคนยา",
+   "subject_en": "Rows of coffee on red volcanic soil near Kawaida Falls, Kiambu County, Kenya",
+   "look_th": "ปลูกบนที่สูงตอนกลางของเคนยา ดินเป็นกรด ราว 70% มาจากไร่รายย่อย",
+   "look_en": "Grown in the central Kenyan highlands on acidic soil; about 70% comes from small farms.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Kenya"
+   ],
+   "credit": "Lebu Ayiga",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_plantation_near_Kawaida_Falls,_Cianda,_Kiambu_County_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Coffee_plantation_near_Kawaida_Falls%2C_Cianda%2C_Kiambu_County_01.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Coffee_plantation_near_Kawaida_Falls%2C_Cianda%2C_Kiambu_County_01.jpg/1280px-Coffee_plantation_near_Kawaida_Falls%2C_Cianda%2C_Kiambu_County_01.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "rwanda",
+   "file": null,
+   "width": null,
+   "height": null,
+   "bytes": null,
+   "subject_th": "",
+   "subject_en": "",
+   "look_th": "ปลูกบนเนินเขาสูง ดินภูเขาไฟ เก็บผลสุกด้วยมือ ตากแดดและคัดอย่างพิถีพิถัน ส่วนใหญ่เป็นพันธุ์ Bourbon",
+   "look_en": "High-altitude hillside farms on volcanic soil; ripe cherries hand-picked, sun-dried and carefully sorted; mostly Bourbon.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Rwanda"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "รูปที่มีบน Commons ผู้ถ่าย (SteveRwanda) กับผู้ให้สัญญาอนุญาต (Amakuru) เป็นคนละคน สิทธิ์ไม่ชัด จึงไม่ใช้",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Rwanda%20coffee"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "burundi",
+   "file": "img/bean-burundi.webp",
+   "width": 720,
+   "height": 480,
+   "bytes": 81782,
+   "subject_th": "ต้นกาแฟติดผลบนเนินเขา Ngozi บุรุนดี (สูงกว่า 1,800 เมตร)",
+   "subject_en": "Coffee trees with cherries on the hills of Ngozi, Burundi (above 1,800 m)",
+   "look_th": "ปลูก Bourbon บนเนินเขาราว 1,700 เมตร (Kayanza, Ngozi) ชาวสวนรายย่อยส่งผลสุกเข้าโรงล้าง (washing station) ส่วนกลาง",
+   "look_en": "Mainly Bourbon grown on hills around 1,700 m (Kayanza, Ngozi); smallholders bring ripe cherry to communal washing stations.",
+   "look_sources": [
+    "https://coffee-infos.com/en/origins/burundi"
+   ],
+   "credit": "Edouard mhg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Burundi_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Caf%C3%A9_Burundi_01.jpg",
+   "thumb_url": null
+  },
+  {
+   "kind": "bean",
+   "id": "tanzania",
+   "file": "img/bean-tanzania.webp",
+   "width": 500,
+   "height": 327,
+   "bytes": 33220,
+   "subject_th": "แปลงเพาะกล้ากาแฟที่ Two Bridges Estate เมือง Moshi มีภูเขาคิลิมันจาโรเป็นฉากหลัง (ปี 1964)",
+   "subject_en": "Coffee seedbeds at Two Bridges Estate, Moshi, with Mount Kilimanjaro behind (1964)",
+   "look_th": "North Kilimanjaro เป็นแหล่งปลูกอาราบิก้าหลัก ขึ้นชื่อเรื่อง peaberry เมล็ดเดี่ยวทรงรีคล้ายเม็ดถั่ว (ราว 5% ของผลผลิต)",
+   "look_en": "North Kilimanjaro is a main Arabica region; Tanzania is known for peaberries, single oval pea-shaped beans (around 5% of a harvest).",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Tanzania",
+    "https://en.wikipedia.org/wiki/Peaberry"
+   ],
+   "credit": "Unknown photographer, Collectie Wereldmuseum (Tropenmuseum)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Koffie_kweekbedden_op_de_Two_Bridges_Estate_te_Moshi_met_op_de_achtergrond_de_Kilimanjaro_TMnr_20014607.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/COLLECTIE_TROPENMUSEUM_Koffie_kweekbedden_op_de_Two_Bridges_Estate_te_Moshi_met_op_de_achtergrond_de_Kilimanjaro_TMnr_20014607.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/COLLECTIE_TROPENMUSEUM_Koffie_kweekbedden_op_de_Two_Bridges_Estate_te_Moshi_met_op_de_achtergrond_de_Kilimanjaro_TMnr_20014607.jpg/500px-COLLECTIE_TROPENMUSEUM_Koffie_kweekbedden_op_de_Two_Bridges_Estate_te_Moshi_met_op_de_achtergrond_de_Kilimanjaro_TMnr_20014607.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "colombia",
+   "file": "img/bean-colombia.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 50044,
+   "subject_th": "ผลกาแฟหลายระดับความสุกบนต้นในโคลอมเบีย",
+   "subject_en": "Coffee cherries of varying ripeness on a tree in Colombia",
+   "look_th": "ปลูกบนเทือกเขาแอนดีสหลายแนว ภูมิทัศน์ไร่กาแฟ (Coffee Cultural Landscape) ได้เป็นมรดกโลก UNESCO ปี 2011",
+   "look_en": "Grown across Colombia's mountain ranges; its Coffee Cultural Landscape became a UNESCO World Heritage Site in 2011.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Colombia"
+   ],
+   "credit": "U. S. Fish and Wildlife Service - Northeast Region",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_cherries_of_varying_ripeness,_on_a_tree_in_Colombia_(by_Brian_Smith).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg/1280px-Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "brazil",
+   "file": "img/bean-brazil.webp",
+   "width": 350,
+   "height": 263,
+   "bytes": 26524,
+   "subject_th": "ตากผลกาแฟบนลานซีเมนต์ของไร่ใน Alto Jequitibá, Minas Gerais (ไฟล์ต้นฉบับเล็ก)",
+   "subject_en": "Coffee cherries drying on a farm patio in Alto Jequitiba, Minas Gerais (small original)",
+   "look_th": "ส่วนใหญ่แปรรูปแบบแห้ง ตากผลกาแฟทั้งผลบนลานกลางแจ้ง 8–10 วัน ไร่หลักอยู่ที่ Minas Gerais เซาเปาลู และปารานา",
+   "look_en": "Mostly dry-processed: whole cherries sun-dried on patios for 8-10 days; main farms in Minas Gerais, Sao Paulo and Parana.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
+   ],
+   "credit": "Hugovianabarros",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_no_terreiro_de_pedra.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Caf%C3%A9_no_terreiro_de_pedra.jpg",
+   "thumb_url": null
+  },
+  {
+   "kind": "bean",
+   "id": "peru",
+   "file": "img/bean-peru.webp",
+   "width": 800,
+   "height": 437,
+   "bytes": 79908,
+   "subject_th": "ตากสารกาแฟกะลาบนลานตาก ที่ Villa Rica เปรู",
+   "subject_en": "Drying parchment coffee on a patio in Villa Rica, Peru",
+   "look_th": "ไร่รายย่อยบนเนินตะวันออกของแอนดีส ราว 1,000–1,800 เมตร เก็บด้วยมือ แปรรูปแบบเปียกในไร่ มีกาแฟออร์แกนิกจำนวนมาก",
+   "look_en": "Small farms on the eastern Andean slopes at about 1,000-1,800 m; hand-picked, wet-milled on the farm; much is organic.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Peru"
+   ],
+   "credit": "Jocheche",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Secado_de_Cafe_en_Tendal_-_Cafe_Bernaola.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Secado_de_Cafe_en_Tendal_-_Cafe_Bernaola.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Secado_de_Cafe_en_Tendal_-_Cafe_Bernaola.jpg/1280px-Secado_de_Cafe_en_Tendal_-_Cafe_Bernaola.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "guatemala",
+   "file": "img/bean-guatemala.webp",
+   "width": 640,
+   "height": 434,
+   "bytes": 78176,
+   "subject_th": "ไร่กาแฟใต้ร่มไม้แบบดั้งเดิมในกัวเตมาลา",
+   "subject_en": "A traditional shade-grown coffee plantation in Guatemala",
+   "look_th": "ไร่ส่วนใหญ่สูง 500–1,500 เมตร ที่ต่ำต้องปลูกใต้ร่มไม้ แอนทีกัวเป็นแหล่งปลูกดั้งเดิมทางตะวันตกเฉียงใต้",
+   "look_en": "Farms mostly at 500-1,500 m, with shade needed at lower elevations; Antigua is one of the original south-western areas.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Guatemala"
+   ],
+   "credit": "John Blake",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shade_grown_coffee_in_Guatemala.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Shade_grown_coffee_in_Guatemala.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Shade_grown_coffee_in_Guatemala.jpg/960px-Shade_grown_coffee_in_Guatemala.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "costa-rica",
+   "file": "img/bean-costa-rica.webp",
+   "width": 720,
+   "height": 540,
+   "bytes": 81782,
+   "subject_th": "ตากผลกาแฟสุกและสารกาแฟกลางแดด ที่ San Marcos de Tarrazú คอสตาริกา",
+   "subject_en": "Coffee cherries and beans drying in the sun at San Marcos de Tarrazu, Costa Rica",
+   "look_th": "กาแฟชั้นดีปลูกสูง 1,200–1,700 เมตร หมักในถังน้ำเพื่อล้างเมือกแล้วตากแดด แหล่งดังคือ Tarrazú",
+   "look_en": "Finest coffee grown at 1,200-1,700 m; fermented in water tanks to remove mucilage, then sun-dried; Tarrazu is the best-known region.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Costa_Rica"
+   ],
+   "credit": "Tarrazu at en.wikipedia",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+   "thumb_url": null
+  },
+  {
+   "kind": "bean",
+   "id": "honduras",
+   "file": "img/bean-honduras.webp",
+   "width": 330,
+   "height": 233,
+   "bytes": 24422,
+   "subject_th": "ตากกาแฟออร์แกนิกบนแคร่ที่ San Juancito ฮอนดูรัส (ไฟล์ต้นฉบับเล็ก)",
+   "subject_en": "Drying organic coffee on raised trays in San Juancito, Honduras (small original)",
+   "look_th": "แบ่งเกรดตามความสูง: Strictly High Grown สูงกว่า 4,400 ฟุต, High Grown 3,900–4,400 ฟุต ปลูก Bourbon, Caturra, Catuai, Pacas เป็นต้น",
+   "look_en": "Graded by altitude: Strictly High Grown above 4,400 ft, High Grown 3,900-4,400 ft; varieties include Bourbon, Caturra, Catuai and Pacas.",
+   "look_sources": [
+    "https://www.homegrounds.co/honduran-coffee/"
+   ],
+   "credit": "Jeremy Slezak",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffeebeansorting.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Coffeebeansorting.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Coffeebeansorting.jpg/330px-Coffeebeansorting.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "el-salvador",
+   "file": "img/bean-el-salvador.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 66944,
+   "subject_th": "ภาพเก่า: ตากกาแฟบนลานของไร่ในเอลซัลวาดอร์",
+   "subject_en": "Archival photo: drying coffee on a plantation patio in El Salvador",
+   "look_th": "ปลูกบนดินภูเขาไฟอุดมแร่ธาตุ กว่า 90% เป็นไร่กาแฟใต้ร่มไม้ (shade-grown)",
+   "look_en": "Grown in mineral-rich volcanic soils; over 90% is shade-grown under tree canopy.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_El_Salvador"
+   ],
+   "credit": "State Government Photographer",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drying_coffee_on_a_plantation_in_El_Salvador(GN03500).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Drying_coffee_on_a_plantation_in_El_Salvador%28GN03500%29.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Drying_coffee_on_a_plantation_in_El_Salvador%28GN03500%29.jpg/1280px-Drying_coffee_on_a_plantation_in_El_Salvador%28GN03500%29.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "panama",
+   "file": "img/bean-panama.webp",
+   "width": 720,
+   "height": 540,
+   "bytes": 76582,
+   "subject_th": "ตากกาแฟกลางแดดแบบดั้งเดิมที่ Boquete ปานามา",
+   "subject_en": "Traditional sun-drying of coffee in Boquete, Panama",
+   "look_th": "แหล่งดีที่สุดคือ Boquete บนที่สูงชิรีกีและเนินภูเขาไฟบารู",
+   "look_en": "The best coffee comes from Boquete in the Chiriqui highlands and the slopes of Volcan Baru.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Panama"
+   ],
+   "credit": "Dirk van der Made (DirkvdM)",
+   "license": "CC BY 1.0",
+   "license_url": "https://creativecommons.org/licenses/by/1.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_drying_panama.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Coffee_drying_panama.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coffee_drying_panama.jpg/1280px-Coffee_drying_panama.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "mexico",
+   "file": "img/bean-mexico.webp",
+   "width": 800,
+   "height": 535,
+   "bytes": 67172,
+   "subject_th": "ผลกาแฟบนต้นที่ Hacienda La Chonita รัฐตาบัสโก เม็กซิโก (ไม่ใช่เชียปัส)",
+   "subject_en": "Coffee berries at Hacienda La Chonita, Tabasco, Mexico (not Chiapas)",
+   "look_th": "ปลูกมากทางใต้ โดย Chiapas เป็นแหล่งหลัก โดยเฉพาะเขต Soconusco ใกล้ชายแดนกัวเตมาลา ส่วนใหญ่เป็นอาราบิก้า",
+   "look_en": "Concentrated in the south, with Chiapas the main region, especially Soconusco near the Guatemalan border; mostly Arabica.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Mexico"
+   ],
+   "credit": "AlejandroLinaresGarcia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CoffeeberriesLaChonita.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/CoffeeberriesLaChonita.JPG",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/CoffeeberriesLaChonita.JPG/1280px-CoffeeberriesLaChonita.JPG"
+  },
+  {
+   "kind": "bean",
+   "id": "sumatra",
+   "file": "img/bean-sumatra.webp",
+   "width": 800,
+   "height": 360,
+   "bytes": 78186,
+   "subject_th": "สวนกาแฟอาราบิก้าในเขต Mandailing Natal สุมาตราเหนือ",
+   "subject_en": "An Arabica coffee garden in Mandailing Natal, North Sumatra",
+   "look_th": "กะเทาะเปลือกขณะเมล็ดยังเปียก (wet-hulled / giling basah) ทำให้สารกาแฟมีสีเขียวอมฟ้าเป็นเอกลักษณ์",
+   "look_en": "Wet-hulled (giling basah) while still moist, giving the green beans a distinctive bluish-green colour.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Indonesia"
+   ],
+   "credit": "AHMatondang",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gambar_ni_kobun_kopi_arabika_i_Mandailing.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gambar_ni_kobun_kopi_arabika_i_Mandailing.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gambar_ni_kobun_kopi_arabika_i_Mandailing.jpg/960px-Gambar_ni_kobun_kopi_arabika_i_Mandailing.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "java",
+   "file": "img/bean-java.webp",
+   "width": 800,
+   "height": 233,
+   "bytes": 63514,
+   "subject_th": "ไร่กาแฟใต้ร่มไม้บนภูเขา Gumitir ชวาตะวันออก (ไม่ใช่ที่ราบสูง Ijen โดยตรง)",
+   "subject_en": "Shaded coffee plantation on Mount Gumitir, East Java (not the Ijen Plateau itself)",
+   "look_th": "ไร่เก่าแก่บนที่ราบสูง Ijen สูงกว่า 1,400 เมตร แปรรูปแบบเปียก บางไร่บ่มเมล็ดในกระสอบจนจากสีเขียวเป็นน้ำตาลอ่อน (Old Java)",
+   "look_en": "Old estates on the Ijen Plateau above 1,400 m; wet-processed; some lots are aged in sacks until beans turn from green to light brown (Old Java).",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Java_coffee"
+   ],
+   "credit": "Okkisafire",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_plantation_on_Gumitir.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Coffee_plantation_on_Gumitir.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Coffee_plantation_on_Gumitir.jpg/1280px-Coffee_plantation_on_Gumitir.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "toraja",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ปลูกบนที่สูงของสุลาเวสี ซื้อขายผ่านเมือง Kalosi ใช้วิธี giling basah แบบเดียวกับสุมาตรา",
+   "look_en": "Grown in the Sulawesi highlands and traded via Kalosi; processed with the same giling basah wet-hulling as Sumatra.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Indonesia"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ผลค้นบน Commons เป็นแค่ถ้วยกาแฟและโรบัสต้าคั่วในตลาด ไม่มีภาพไร่หรือเมล็ดอาราบิก้าโทราจา",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Indonesia%20Sulawesi%20Toraja%20coffee"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "yemen",
+   "file": "img/bean-yemen.webp",
+   "width": 603,
+   "height": 800,
+   "bytes": 55892,
+   "subject_th": "ต้นกาแฟติดผลกำลังสุกในพื้นที่ปลูกบนที่สูงของเยเมน",
+   "subject_en": "Coffee plant with ripening cherries in a high-altitude growing area of Yemen",
+   "look_th": "เมล็ดเล็กมาก แข็ง ทรงกลมไม่สม่ำเสมอ สีเขียวมะกอกถึงเหลืองซีด ปลูกในเขตภูเขา เช่น Jabal Haraz",
+   "look_en": "Beans are very small, hard and irregularly round, olive-green to pale yellow; grown in mountain districts such as Jabal Haraz.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Mocha_coffee_bean"
+   ],
+   "credit": "Luai Al-Mamari",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yemeni_Coffee_Plant.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Yemeni_Coffee_Plant.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Yemeni_Coffee_Plant.jpg/960px-Yemeni_Coffee_Plant.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "india-malabar",
+   "file": "img/bean-india-malabar.webp",
+   "width": 800,
+   "height": 600,
+   "bytes": 33484,
+   "subject_th": "สารกาแฟ Monsooned Malabar ก่อนคั่ว สีซีดอมทอง",
+   "subject_en": "Unroasted Monsooned Malabar beans, pale and golden",
+   "look_th": "ผึ่งสารกาแฟในโกดังรับลมมรสุม 12–16 สัปดาห์ เมล็ดดูดความชื้นจนพองใหญ่ขึ้นชัดเจนและซีดเป็นสีทองอ่อน",
+   "look_en": "Green beans are exposed to monsoon winds in warehouses for 12-16 weeks, swelling noticeably and turning a pale golden colour.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Monsooned_Malabar"
+   ],
+   "credit": "Takeaway",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_0117_Monsooned_Malabar_beans_unroosted.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2015_0117_Monsooned_Malabar_beans_unroosted.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2015_0117_Monsooned_Malabar_beans_unroosted.jpg/1280px-2015_0117_Monsooned_Malabar_beans_unroosted.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "jamaica",
+   "file": "img/bean-jamaica.webp",
+   "width": 800,
+   "height": 560,
+   "bytes": 46928,
+   "subject_th": "ต้นกาแฟช่วงเก็บเกี่ยวบนเทือกเขาบลูเมาน์เทน จาเมกา",
+   "subject_en": "Coffee plants at harvest time in the Blue Mountains, Jamaica",
+   "look_th": "ปลูกบนเทือกเขาบลูเมาน์เทนที่สูงถึง 2,256 เมตร อากาศเย็น มีหมอกและฝนชุก ดินระบายน้ำดี",
+   "look_en": "Grown in the Blue Mountains, rising to 2,256 m, with a cool, misty, rainy climate and well-drained rich soil.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Jamaican_Blue_Mountain_Coffee"
+   ],
+   "credit": "Paul Dober",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jamaica_blue_mountain_during_harvest_-_panoramio.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamaica_blue_mountain_during_harvest_-_panoramio.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jamaica_blue_mountain_during_harvest_-_panoramio.jpg/1280px-Jamaica_blue_mountain_during_harvest_-_panoramio.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "kona",
+   "file": "img/bean-kona.webp",
+   "width": 800,
+   "height": 533,
+   "bytes": 63878,
+   "subject_th": "ตากเมล็ดกาแฟบนชั้น hoshidana ที่เกาะฮาวาย",
+   "subject_en": "Coffee beans drying on a hoshidana rack on the Big Island, Hawaii",
+   "look_th": "ปลูกบนเนินภูเขาไฟ Hualalai และ Mauna Loa ราว 500–3,200 ฟุต ตากเมล็ดบนชั้นตาก hoshidana ที่มีหลังคาเลื่อนได้",
+   "look_en": "Grown on the slopes of Hualalai and Mauna Loa at about 500-3,200 ft; beans dried on hoshidana racks with rolling roofs.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Kona_coffee"
+   ],
+   "credit": "Paul Harrison",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_beans_drying,_Big_Island,_hawaii_3566.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Coffee_beans_drying%2C_Big_Island%2C_hawaii_3566.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Coffee_beans_drying%2C_Big_Island%2C_hawaii_3566.jpg/1280px-Coffee_beans_drying%2C_Big_Island%2C_hawaii_3566.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "vietnam",
+   "file": "img/bean-vietnam.webp",
+   "width": 800,
+   "height": 531,
+   "bytes": 80874,
+   "subject_th": "ต้นกาแฟติดผลใกล้เมืองดาลัต ที่ราบสูงตอนกลาง เวียดนาม",
+   "subject_en": "Coffee plant with cherries near Da Lat, Central Highlands, Vietnam",
+   "look_th": "แหล่งหลักอยู่ที่ราบสูงตอนกลาง (Dak Lak, Buon Ma Thuot) โรบัสต้าคิดเป็นราว 97% ของผลผลิต",
+   "look_en": "Centred on the Central Highlands (Dak Lak, Buon Ma Thuot); Robusta makes up about 97% of output.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Vietnam"
+   ],
+   "credit": "P. Hughes",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vietnam_-_Coffee_plant.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Vietnam_-_Coffee_plant.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vietnam_-_Coffee_plant.jpg/1280px-Vietnam_-_Coffee_plant.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "thailand-north",
+   "file": "img/bean-thailand-north.webp",
+   "width": 640,
+   "height": 426,
+   "bytes": 79594,
+   "subject_th": "เกลี่ยผลกาแฟ/สารกาแฟระหว่างแปรรูปที่บ้านดอยช้าง เชียงราย",
+   "subject_en": "Raking coffee during processing at Ban Doi Chang, Chiang Rai",
+   "look_th": "ปลูกบนดอยสูงราว 800–1,200 เมตร มีทั้งใต้ร่มไม้และกลางแจ้ง มักปลูกแซมกับไม้ผล ดอยช้างและดอยตุงได้ PDO จาก EU",
+   "look_en": "Grown on northern highlands at about 800-1,200 m, both shaded and in full sun, often intercropped with fruit trees; Doi Chang and Doi Tung hold EU PDO status.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Thailand"
+   ],
+   "credit": "LannaPhoto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DoiChang1.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/DoiChang1.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DoiChang1.jpg/1280px-DoiChang1.jpg"
+  },
+  {
+   "kind": "bean",
+   "id": "thailand-robusta",
+   "file": null,
+   "subject_th": null,
+   "subject_en": null,
+   "look_th": "ปลูกเป็นหลักในจังหวัดภาคใต้ เช่น ชุมพร สุราษฎร์ธานี นครศรีธรรมราช กระบี่ พังงา และระนอง",
+   "look_en": "Grown mainly in the southern provinces of Chumphon, Surat Thani, Nakhon Si Thammarat, Krabi, Phang Nga and Ranong.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Thailand"
+   ],
+   "credit": null,
+   "license": null,
+   "license_url": null,
+   "source_page": null,
+   "original_url": null,
+   "thumb_url": null,
+   "reason": "ไม่พบภาพไร่โรบัสต้าชุมพร/ระนอง หรือภาคใต้ของไทยบน Commons",
+   "more_photos": {
+    "site": "Google Images",
+    "url": "https://www.google.com/search?tbm=isch&q=Southern%20Thai%20Robusta%20coffee"
+   }
+  },
+  {
+   "kind": "bean",
+   "id": "laos",
+   "file": "img/bean-laos.webp",
+   "width": 560,
+   "height": 420,
+   "bytes": 80270,
+   "subject_th": "ต้นกาแฟติดผลในไร่บนที่ราบสูงโบลาเวน ลาว",
+   "subject_en": "Coffee trees bearing fruit on the Bolaven Plateau, Laos",
+   "look_th": "ที่ราบสูงโบลาเวนสูง 800–1,350 เมตร อากาศเย็น ดินภูเขาไฟอุดมแร่ธาตุ ปลูกโรบัสต้าในที่สูงกว่าประเทศอื่น",
+   "look_en": "Bolaven Plateau at 800-1,350 m with a cool climate and mineral-rich volcanic soil; Robusta is grown unusually high.",
+   "look_sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Laos"
+   ],
+   "credit": "Christophe95",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coffee_plantations_Bolaven_Plateau_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Coffee_plantations_Bolaven_Plateau_01.jpg",
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_plantations_Bolaven_Plateau_01.jpg/1280px-Coffee_plantations_Bolaven_Plateau_01.jpg"
+  }
+ ]
+}

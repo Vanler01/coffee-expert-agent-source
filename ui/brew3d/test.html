@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>brew3d test</title>
+<!-- หน้าทดสอบฉาก 3D (ไม่ได้ใช้ในแอป) · เปิดผ่าน http เท่านั้น: test.html?m=espresso&s=3&lang=th&lines=step&calc=strength:1,water:200
+     ?check=all → วนทุกเครื่องทุกขั้น ผลอยู่ใน window.CHECK (plan §4.11 ตรวจรับ) -->
+<style>
+  :root{--panel:#fffaf4; --line:#e4d8cb; --text:#2b211a; --muted:#8a7b6e; --brand:#8a5a33; --brand-soft:#f3e7da; --err:#c0392b}
+  html,body{margin:0; height:100%; font-family:-apple-system, "Sukhumvit Set", sans-serif; background:#f6efe6}
+  #bar{position:fixed; top:0; left:0; right:0; z-index:9; display:flex; gap:6px; padding:6px; flex-wrap:wrap}
+  #bar button{font:inherit; padding:4px 10px; border-radius:8px; border:1px solid var(--line); background:#fff}
+  #stage{position:absolute; top:40px; left:0; right:0; bottom:0}
+  button{font:inherit; border:1px solid var(--line); color:var(--text)}
+</style>
+<script src="../machines_data.js"></script>
+<script src="../brewcalc.js"></script>
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.js" } }</script>
+</head>
+<body>
+<div id="bar"></div>
+<div id="stage"></div>
+<script type="module">
+import { mount } from "./core.js";
+const IDS = ["moka", "espresso", "drip", "frenchpress", "aeropress"];
+const qs = new URLSearchParams(location.search);
+const lang = qs.get("lang") || "th";
+// &calc=strength:1,water:200 → BrewCalc.recommend ของเครื่องที่เปิด
+function calcFor(id) {
+  if (!qs.get("calc")) return null;
+  const o = { machine: id };
+  for (const kv of qs.get("calc").split(",")) { const [k, v] = kv.split(":"); o[k === "water" ? "water_ml" : k] = Number(v); }
+  return window.BrewCalc.recommend(window.MACHINES, o);
+}
+window.view = null;
+async function open(id, step = 0) {
+  if (window.view) { window.view.destroy(); window.view = null; }
+  const mod = await import(`./${id}.js`);
+  const m = window.MACHINES.machines.find((x) => x.id === id);
+  window.view = mount(document.getElementById("stage"), mod.default,
+    { step, lang, steps: m.steps, sources: m.sources, parts: m.parts, data: window.MACHINES, calc: calcFor(id),
+      preserve: true, onHide: () => {}, touch: false });
+  if (qs.get("lines")) window.view._test.setLines(qs.get("lines"));
+  const keep = ["lang", "lines", "calc"].filter((k) => qs.get(k)).map((k) => `&${k}=${qs.get(k)}`).join("");
+  if (!qs.has("check")) history.replaceState(null, "", `?m=${id}&s=${step}${keep}`);
+  return window.view.ok;
+}
+window.openBrew = open;
+document.getElementById("bar").innerHTML = IDS.map((id) => `<button data-id="${id}">${id}</button>`).join("");
+document.getElementById("bar").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) open(b.dataset.id); });
+
+// ---- ตรวจรับอัตโนมัติ (ต้องเปิดหน้าต่างให้มองเห็น ไม่งั้น rAF หยุด)
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function settle(max = 6000) { const t0 = performance.now(); await sleep(60); while (window.view._test.busy && performance.now() - t0 < max) await sleep(50); await sleep(80); }
+async function checkAll(ids = IDS) {
+  const out = { width: innerWidth, lang, machines: {} };
+  for (const id of ids) {
+    await open(id, 0); await settle();
+    const t = window.view._test, m = window.MACHINES.machines.find((x) => x.id === id);
+    const r = { missingParts: t.missingParts, badAnchors: t.badAnchors, drawCallsMax: 0, steps: [], idleFrames: 0, toggleFrames: [] };
+    for (let s = 0; s < m.steps.length; s++) {
+      window.view.step(s); await settle();
+      const f0 = t.frames; await sleep(400); if (!t.continuous) r.idleFrames = Math.max(r.idleFrames, t.frames - f0);   // ขั้นที่มีของไหลวาดต่อเนื่องโดยตั้งใจ
+      const cs = t.callouts();
+      r.drawCallsMax = Math.max(r.drawCallsMax, t.drawCalls);
+      r.steps.push({ s, lines: cs.filter((c) => c.mode === "label").length, badges: cs.filter((c) => c.mode === "badge").length,
+                     hidden: cs.filter((c) => c.mode === "hidden").map((c) => c.part), occluded: cs.filter((c) => c.occluded).map((c) => c.part), invisible: cs.filter((c) => c.invisible).map((c) => c.part),
+                     issues: t.layoutIssues() });
+    }
+    window.view.step(0); await settle();                    // ขั้น 0 ไม่มีของไหล → นับเฟรมตอนกดปุ่มได้ตรง
+    for (const mode of ["all", "off", "step"]) { const f0 = t.frames; t.setLines(mode); await settle(); await sleep(150); r.toggleFrames.push(t.frames - f0); }
+    out.machines[id] = r;
+  }
+  window.CHECK = out; document.title = "CHECK done"; return out;
+}
+window.checkAll = checkAll;
+if (qs.get("check")) checkAll(qs.get("check") === "all" ? IDS : qs.get("check").split(","));
+else open(IDS.includes(qs.get("m")) ? qs.get("m") : "moka", +(qs.get("s") || 0));
+</script>
+</body>
+</html>

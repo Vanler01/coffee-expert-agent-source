@@ -1,0 +1,813 @@
+{
+ "_note": "Spread of coffee as a graph. confidence: documented = supported by a source we fetched; traditional = legend/tradition; disputed = sources disagree or the story is partly legend. Main sources: Wikipedia History of coffee and country pages. Via points of sea/land edges are approximate illustrations, not evidence of exact routes.",
+ "nodes": [
+  {
+   "id": "ethiopia-kaldi",
+   "th": "ที่ราบสูงเอธิโอเปียและตำนาน Kaldi",
+   "en": "Ethiopian highlands and the Kaldi legend",
+   "era": "ตำนาน (บันทึกเก่าสุดปี 1671)",
+   "era_en": "Legend (earliest written 1671)",
+   "confidence": "traditional",
+   "summary_th": "กาแฟอาราบิก้าเป็นพืชถิ่นเดิมของที่ราบสูงตะวันตกเฉียงใต้ของเอธิโอเปีย ตำนานเล่าว่าคนเลี้ยงแพะสังเกตเห็นแพะคึกคักหลังกินผลไม้ ฉบับเก่าสุดที่พบอยู่ในงานเขียนปี 1671 จึงน่าจะเป็นเรื่องเล่า ชื่อ Kaldi ดูเหมือนเพิ่มเข้ามาในศตวรรษที่ 20 และยังไม่มีหลักฐานยืนยันว่าดื่มกาแฟก่อนศตวรรษที่ 15",
+   "summary_en": "Coffea arabica is native to the southwestern highlands of Ethiopia. The legend says a goatherd noticed his goats full of energy after eating berries. The oldest known version is from 1671, so it is probably apocryphal. The name Kaldi seems to be a 20th-century addition. No confirmed evidence of coffee as a drink exists before the 15th century.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Coffea_arabica"
+   ],
+   "emoji": "🐐",
+   "short_th": "ตำนาน Kaldi",
+   "short_en": "Kaldi legend",
+   "geo": {
+    "lat": 7.3,
+    "lon": 36.0,
+    "countries": [
+     "Ethiopia"
+    ],
+    "place_th": "ที่ราบสูงตะวันตกเฉียงใต้ของเอธิโอเปีย (เขต Kaffa โดยประมาณ)",
+    "place_en": "Southwestern Ethiopian highlands (Kaffa area, approximate)"
+   }
+  },
+  {
+   "id": "yemen-mocha",
+   "th": "เยเมนและท่าเรือมอคค่า",
+   "en": "Yemen and the port of Mocha",
+   "era": "กลางศตวรรษที่ 15–17",
+   "era_en": "Mid-15th to 17th century",
+   "confidence": "documented",
+   "summary_th": "หลักฐานน่าเชื่อถือเก่าสุดของการดื่มกาแฟอยู่ราวกลางศตวรรษที่ 15 ในอารามซูฟีของเยเมน ซึ่งใช้กาแฟช่วยให้ตื่นตัวระหว่างสวดตอนกลางคืน (อาจเก่ากว่านั้น) ปี 1414 กาแฟเป็นที่รู้จักในมักกะฮ์แล้ว ศาลศาสนาในมักกะฮ์สั่งห้ามปี 1511 และสุลต่านสุลัยมานที่ 1 ยกเลิกคำสั่งในปี 1524 จนปลายศตวรรษที่ 17 ท่าเรือมอคค่าเป็นประตูส่งออกกาแฟแห่งเดียวของโลก",
+   "summary_en": "The earliest credible evidence of coffee drinking is from the mid-15th century, in Sufi circles in Yemen, who used it to stay alert during night devotions (it may be older). By 1414 coffee was known in Mecca. A Mecca court banned it in 1511 and Suleiman I overturned the ban in 1524. Until the end of the 17th century the port of Mocha was the world's only gateway for coffee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Yemeni_coffee"
+   ],
+   "emoji": "⛵",
+   "short_th": "เยเมน · มอคค่า",
+   "short_en": "Yemen · Mocha",
+   "geo": {
+    "lat": 13.3,
+    "lon": 43.25,
+    "countries": [
+     "Yemen"
+    ],
+    "place_th": "ท่าเรือมอคค่า (Mokha) ชายฝั่งทะเลแดงของเยเมน",
+    "place_en": "Port of Mocha (Mokha), Red Sea coast of Yemen"
+   }
+  },
+  {
+   "id": "cairo-mamluk",
+   "th": "ไคโรในสมัยมัมลุก",
+   "en": "Cairo under the Mamluks",
+   "era": "ต้นศตวรรษที่ 16",
+   "era_en": "Early 16th century",
+   "confidence": "documented",
+   "summary_th": "ต้นศตวรรษที่ 16 กาแฟแพร่จากเยเมนไปยังอียิปต์สมัยมัมลุก ร้านกาแฟผุดขึ้นรอบมหาวิทยาลัยอัลอัซฮาร์ในไคโร และต่อไปยังซีเรียโดยเฉพาะอเลปโป แต่ไคโรก็มีคำสั่งห้ามกาแฟในปี 1532 เช่นกัน",
+   "summary_en": "In the early 1500s coffee spread from Yemen to Mamluk Egypt. Coffeehouses appeared around Al-Azhar University in Cairo and then in Syria, especially Aleppo. Cairo also issued a ban on coffee in 1532.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🏛️",
+   "short_th": "ไคโร",
+   "short_en": "Cairo",
+   "geo": {
+    "lat": 30.04,
+    "lon": 31.24,
+    "countries": [
+     "Egypt"
+    ],
+    "place_th": "ไคโร อียิปต์",
+    "place_en": "Cairo, Egypt"
+   }
+  },
+  {
+   "id": "istanbul-1554",
+   "th": "อิสตันบูลและร้านกาแฟแห่งแรก",
+   "en": "Istanbul and the first coffeehouse",
+   "era": "ปี 1554",
+   "era_en": "1554",
+   "confidence": "documented",
+   "summary_th": "ตามบันทึกของนักประวัติศาสตร์ออตโตมัน İbrahim Peçevi กาแฟมาถึงอิสตันบูลปี 1554 เมื่อพ่อค้าชาวอาหรับสองคน คือ Hakem จากอเลปโปและ Shems จากดามัสกัส เปิดร้านกาแฟแห่งแรกในย่าน Tahtakale",
+   "summary_en": "According to the Ottoman chronicler Ibrahim Pecevi, coffee reached Istanbul in 1554, when two Arab merchants, Hakem of Aleppo and Shems of Damascus, opened the first coffeehouse in the Tahtakale district.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "☕",
+   "short_th": "อิสตันบูล",
+   "short_en": "Istanbul",
+   "geo": {
+    "lat": 41.02,
+    "lon": 28.97,
+    "countries": [
+     "Turkey"
+    ],
+    "place_th": "ย่าน Tahtakale อิสตันบูล",
+    "place_en": "Tahtakale district, Istanbul"
+   }
+  },
+  {
+   "id": "venice",
+   "th": "เวนิสและยุโรปแผ่นดินใหญ่",
+   "en": "Venice and mainland Europe",
+   "era": "ราวปี 1580–1645",
+   "era_en": "c. 1580–1645",
+   "confidence": "documented",
+   "summary_th": "การค้าระหว่างสาธารณรัฐเวนิสกับอียิปต์และตะวันออกพากาแฟเข้ามา พ่อค้าเวนิสนำไปขายให้คนมั่งมีในราคาแพง นับเป็นจุดเริ่มของกาแฟในยุโรปแผ่นดินใหญ่ ปี 1591 Prospero Alpini ตีพิมพ์คำบรรยายต้นกาแฟเป็นคนแรกในยุโรป และปี 1645 ร้านกาแฟแห่งแรกของยุโรปแผ่นดินใหญ่เปิดที่เวนิส เรื่องที่ว่าสันตะปาปาอวยพรกาแฟปี 1600 ยังไม่แน่ชัดว่าจริงหรือไม่",
+   "summary_en": "Trade between the Republic of Venice and Egypt and the East brought coffee in; Venetian merchants sold it to the wealthy at high prices, its introduction to mainland Europe. In 1591 Prospero Alpini was the first to publish a description of the plant in Europe, and in 1645 the first mainland European coffeehouse opened in Venice. Whether the pope blessed coffee in 1600 is unclear.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🛶",
+   "short_th": "เวนิส",
+   "short_en": "Venice",
+   "geo": {
+    "lat": 45.44,
+    "lon": 12.33,
+    "countries": [
+     "Italy"
+    ],
+    "place_th": "เวนิส อิตาลี",
+    "place_en": "Venice, Italy"
+   }
+  },
+  {
+   "id": "london-oxford",
+   "th": "อ็อกซ์ฟอร์ดและลอนดอน",
+   "en": "Oxford and London",
+   "era": "ปี 1650–1652",
+   "era_en": "1650–1652",
+   "confidence": "documented",
+   "summary_th": "ร้านกาแฟแห่งแรกในอังกฤษเปิดที่อ็อกซ์ฟอร์ดปี 1650 ส่วนร้านแรกในลอนดอนเปิดที่ St. Michael's Alley ย่าน Cornhill (ใบปลิวปี 1652) เจ้าของคือ Pasqua Rosée คนรับใช้ของ Daniel Edwards พ่อค้าสินค้าตุรกีที่นำเข้ากาแฟ ต่อมาในศตวรรษที่ 17 กาแฟยังเข้ามาทางบริษัทอีสต์อินเดียของอังกฤษและดัตช์",
+   "summary_en": "The first coffeehouse in England opened in Oxford in 1650. The first in London opened in St. Michael's Alley, Cornhill (handbill of 1652). Its proprietor was Pasqua Rosee, servant of Daniel Edwards, a trader in Turkish goods who imported the coffee. In the 17th century coffee also arrived via the British and Dutch East India Companies.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🏠",
+   "short_th": "อ็อกซ์ฟอร์ด · ลอนดอน",
+   "short_en": "Oxford · London",
+   "geo": {
+    "lat": 51.51,
+    "lon": -0.09,
+    "countries": [
+     "United Kingdom"
+    ],
+    "place_th": "ลอนดอน (ย่าน Cornhill) อังกฤษ",
+    "place_en": "London (Cornhill), England"
+   }
+  },
+  {
+   "id": "amsterdam",
+   "th": "อัมสเตอร์ดัมและสวนพฤกษศาสตร์",
+   "en": "Amsterdam and the Hortus Botanicus",
+   "era": "ปี 1616–1658",
+   "era_en": "1616–1658",
+   "confidence": "documented",
+   "summary_th": "ปี 1616 พ่อค้าชาวดัตช์ Pieter van den Broecke ได้ต้นกาแฟที่เฝ้าเก็บหวงแหนจากมอคค่าไปปลูกในสวนพฤกษศาสตร์ Hortus Botanicus ของอัมสเตอร์ดัม ต้นเหล่านี้เจริญงอกงามในเรือนกระจก ปี 1658 ชาวดัตช์เริ่มปลูกกาแฟในซีลอน (ศรีลังกา) ก่อนจะย้ายไปเน้นที่ชวา",
+   "summary_en": "In 1616 the Dutch merchant Pieter van den Broecke obtained closely guarded coffee bushes from Mocha and took them to the Hortus Botanicus in Amsterdam, where they thrived in the greenhouses. In 1658 the Dutch began cultivation in Ceylon (Sri Lanka), later focusing on Java.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🌷",
+   "short_th": "อัมสเตอร์ดัม",
+   "short_en": "Amsterdam",
+   "geo": {
+    "lat": 52.37,
+    "lon": 4.9,
+    "countries": [
+     "Netherlands"
+    ],
+    "place_th": "อัมสเตอร์ดัม เนเธอร์แลนด์",
+    "place_en": "Amsterdam, Netherlands"
+   }
+  },
+  {
+   "id": "india-baba-budan",
+   "th": "เนินเขา Baba Budan อินเดียใต้",
+   "en": "Baba Budan hills, southern India",
+   "era": "ต้นศตวรรษที่ 17 (ตามประเพณี)",
+   "era_en": "Early 17th century (traditional)",
+   "confidence": "traditional",
+   "summary_th": "ตามเรื่องเล่า นักบุญมุสลิม Baba Budan ลักลอบนำเมล็ดกาแฟเจ็ดเมล็ดซ่อนในเครา กลับจากแสวงบุญที่มักกะฮ์ผ่านมอคค่า ไปปลูกที่เนินเขา Chandragiri (Baba Budangiri) ในรัฐกรณาฏกะ ซึ่งเป็นการปลูกกาแฟครั้งแรกในอินเดียตามประเพณี การส่งออกเมล็ดดิบถูกห้ามในเวลานั้น รายละเอียดเป็นเรื่องเล่าที่ไม่มีเอกสารร่วมสมัยยืนยันในแหล่งที่เราเปิดอ่าน",
+   "summary_en": "Tradition says the Muslim saint Baba Budan smuggled seven coffee beans, hidden in his beard, from Mocha on his way back from pilgrimage to Mecca and planted them in the Chandragiri hills (Baba Budangiri) of Karnataka, the traditional start of coffee growing in India. Export of raw beans was forbidden at the time. The details are tradition; the sources we read give no contemporary document.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Coffee_production_in_India"
+   ],
+   "emoji": "📿",
+   "short_th": "บาบา บูดัน",
+   "short_en": "Baba Budan",
+   "geo": {
+    "lat": 13.39,
+    "lon": 75.72,
+    "countries": [
+     "India"
+    ],
+    "place_th": "เนินเขา Baba Budangiri เมือง Chikmagalur กรณาฏกะ",
+    "place_en": "Baba Budangiri hills, Chikmagalur, Karnataka"
+   }
+  },
+  {
+   "id": "java-batavia",
+   "th": "ชวา ภายใต้ดัตช์",
+   "en": "Dutch Java",
+   "era": "ปี 1696–1717",
+   "era_en": "1696–1717",
+   "confidence": "documented",
+   "summary_th": "ชาวดัตช์ลองส่งต้นกาแฟอาราบิก้าจากเยเมนไปบาตาเวีย (จาการ์ตา) ปี 1696 ล้มเหลวเพราะน้ำท่วม ล็อตที่สองปี 1699 ปลูกได้ ปี 1711 บริษัท VOC ส่งกาแฟจากชวาไปยุโรปเป็นครั้งแรก และปี 1717 ส่งได้ราว 2,000 ปอนด์ รายงานแต่ละฉบับบอกที่มาของต้นกล้าไม่ตรงกัน (ผ่านมาลาบาร์ในอินเดีย หรือตรงจากมอคค่า)",
+   "summary_en": "The Dutch tried to send Arabica seedlings from Yemen to Batavia (Jakarta) in 1696; the first failed due to flooding, the second shipment in 1699 grew. In 1711 the VOC sent the first Java coffee to Europe, and 2,000 pounds in 1717. Accounts differ on the seedlings' route (via Malabar in India or directly from Mocha).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Java_coffee"
+   ],
+   "emoji": "🚢",
+   "short_th": "ชวา (ดัตช์)",
+   "short_en": "Dutch Java",
+   "geo": {
+    "lat": -6.2,
+    "lon": 106.82,
+    "countries": [
+     "Indonesia"
+    ],
+    "place_th": "บาตาเวีย (จาการ์ตา) เกาะชวา",
+    "place_en": "Batavia (Jakarta), Java"
+   }
+  },
+  {
+   "id": "paris-jardin",
+   "th": "ปารีสและ Jardin du Roi",
+   "en": "Paris and the Jardin du Roi",
+   "era": "ปี 1669 และต้นศตวรรษที่ 18",
+   "era_en": "1669 and the early 18th century",
+   "confidence": "documented",
+   "summary_th": "ปี 1669 ทูต Soleiman Agha จากสุลต่าน Mehmed IV นำเมล็ดกาแฟมาปารีสจำนวนมากและช่วยให้ชาวปารีสนิยมดื่ม ต่อมาผู้แทนชาวดัตช์ในการเจรจาที่นำไปสู่สนธิสัญญา Utrecht มอบต้นกาแฟแก่ฝรั่งเศส ซึ่งถูกเลี้ยงต่อที่ Jardin du Roi (บรรพบุรุษของ Jardin des Plantes) ในปารีส",
+   "summary_en": "In 1669 Soleiman Agha, ambassador of Sultan Mehmed IV, arrived in Paris with a large quantity of coffee beans and helped make coffee fashionable there. Later Dutch representatives at the negotiations leading to the Treaty of Utrecht presented the French with a coffee plant, grown on at the Jardin du Roi (predecessor of the Jardin des Plantes) in Paris.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🌿",
+   "short_th": "ปารีส",
+   "short_en": "Paris",
+   "geo": {
+    "lat": 48.85,
+    "lon": 2.35,
+    "countries": [
+     "France"
+    ],
+    "place_th": "ปารีส ฝรั่งเศส",
+    "place_en": "Paris, France"
+   }
+  },
+  {
+   "id": "martinique-declieu",
+   "th": "มาร์ตินีกและกัปตัน de Clieu",
+   "en": "Martinique and Captain de Clieu",
+   "era": "ปี 1720",
+   "era_en": "1720",
+   "confidence": "disputed",
+   "summary_th": "ปี 1720 Gabriel de Clieu นำต้นกล้ากาแฟไปมาร์ตินีกในแคริบเบียน โดยได้กิ่งตอนจากนักพฤกษศาสตร์ Antoine de Jussieu ที่ไม่ค่อยเต็มใจให้ ราว 50 ปีต่อมามี 18,680 ต้น แล้วแพร่ไปซัง-โดแม็งก์ (เฮติ) ปี 1734 เม็กซิโกและเกาะอื่น เรื่องเล่าว่าเขาแบ่งน้ำดื่มให้ต้นกล้าและต้องปกป้องจากชาวดัตช์เป็นเกร็ดที่ยังไม่มีหลักฐานยืนยัน",
+   "summary_en": "In 1720 Gabriel de Clieu brought coffee seedlings to Martinique, with cuttings from the reluctant botanist Antoine de Jussieu. About 50 years later there were 18,680 trees, and coffee spread to Saint-Domingue (Haiti) from 1734, Mexico and other islands. The tale that he shared his water ration with the plants and guarded them from a Dutchman is an unverified anecdote.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee"
+   ],
+   "emoji": "🌴",
+   "short_th": "มาร์ตินีก",
+   "short_en": "Martinique",
+   "geo": {
+    "lat": 14.64,
+    "lon": -61.02,
+    "countries": [],
+    "place_th": "มาร์ตินีก หมู่เกาะแคริบเบียน (ดินแดนของฝรั่งเศส)",
+    "place_en": "Martinique, Caribbean (French territory)"
+   }
+  },
+  {
+   "id": "brazil-palheta",
+   "th": "บราซิลและ Palheta",
+   "en": "Brazil and Palheta",
+   "era": "ปี 1727 และศตวรรษที่ 19",
+   "era_en": "1727 and the 19th century",
+   "confidence": "disputed",
+   "summary_th": "ปี 1727 ร้อยโท Francisco de Melo Palheta ปลูกต้นกาแฟต้นแรกในบราซิลที่รัฐปารา ด้วยเมล็ดจากเฟรนช์เกียนา กษัตริย์ John V ของโปรตุเกสส่งเขาไป เรื่องที่ภรรยาผู้ว่าการแอบส่งเมล็ดในช่อดอกไม้เป็นตำนาน การปลูกเริ่มคึกคักหลังเอกราชปี 1822 และบราซิลเป็นผู้ผลิตอันดับหนึ่งของโลกกลางศตวรรษที่ 19 (แหล่งให้ปีต่างกัน ตั้งแต่ทศวรรษ 1830 ถึง 1852)",
+   "summary_en": "In 1727 Lt. Col. Francisco de Melo Palheta planted the first coffee in Brazil, in Para, with seeds from French Guiana; King John V of Portugal sent him. The story that the governor's wife slipped him seeds in a bouquet is a legend. Cultivation gathered momentum after independence in 1822, and Brazil became the world's top producer in the mid-19th century (sources give dates from the 1830s to 1852).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
+   ],
+   "emoji": "🇧🇷",
+   "short_th": "บราซิล",
+   "short_en": "Brazil",
+   "geo": {
+    "lat": -1.46,
+    "lon": -48.5,
+    "countries": [
+     "Brazil"
+    ],
+    "place_th": "เบเลง รัฐปารา บราซิล",
+    "place_en": "Belem, Para, Brazil"
+   }
+  },
+  {
+   "id": "vietnam-french",
+   "th": "เวียดนามสมัยฝรั่งเศสและยุคปฏิรูป",
+   "en": "Vietnam: French era and Doi Moi",
+   "era": "ปี 1857–1999",
+   "era_en": "1857–1999",
+   "confidence": "disputed",
+   "summary_th": "เชื่อกันว่ามิชชันนารีฝรั่งเศสนำกาแฟเข้าเวียดนามปี 1857 ส่วนไร่แห่งแรกตั้งขึ้นปี 1888 ที่นิญบิ่ญและกว๋างบิ่ญในตังเกี๋ย ทศวรรษ 1920 ฝรั่งเศสเปิดเขตปลูกในที่ราบสูงตอนกลาง โดยเฉพาะ Dak Lak หลังการปฏิรูป Doi Moi ปี 1986 ผลผลิตพุ่ง และเวียดนามแซงโคลอมเบียเป็นผู้ผลิตอันดับสองของโลกปี 1999",
+   "summary_en": "It is believed that French missionaries first brought coffee to Vietnam in 1857; the first plantations were set up in 1888 in Ninh Binh and Quang Binh provinces of Tonkin. In the 1920s the French opened production zones in the Central Highlands, mainly Dak Lak. After the Doi Moi reforms of 1986 output surged, and in 1999 Vietnam overtook Colombia as the second-largest producer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Vietnam"
+   ],
+   "emoji": "🇻🇳",
+   "short_th": "เวียดนาม",
+   "short_en": "Vietnam",
+   "geo": {
+    "lat": 12.67,
+    "lon": 108.05,
+    "countries": [
+     "Vietnam"
+    ],
+    "place_th": "ที่ราบสูงตอนกลาง จ.Dak Lak เวียดนาม",
+    "place_en": "Central Highlands, Dak Lak, Vietnam"
+   }
+  },
+  {
+   "id": "thailand-royal",
+   "th": "ไทย โครงการหลวงภาคเหนือ",
+   "en": "Thailand: northern royal projects",
+   "era": "ทศวรรษ 1970–2015",
+   "era_en": "1970s–2015",
+   "confidence": "documented",
+   "summary_th": "ไทยเป็นผู้ผลิตกาแฟรายหลังๆ ทศวรรษ 1970 พระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดชทรงริเริ่มโครงการกาแฟทางภาคเหนือ เพื่อให้ชุมชนมีพืชเศรษฐกิจแทนการปลูกฝิ่น ไทยเริ่มส่งออกกาแฟปี 1976 และปี 2015 สหภาพยุโรปให้สถานะ PDO แก่กาแฟดอยตุงและดอยช้าง แหล่งที่เราอ่านไม่ระบุว่าใครนำกาแฟเข้าไทยเป็นครั้งแรก จึงไม่วาดเส้นเชื่อม",
+   "summary_en": "Thailand was a relatively late entrant. In the 1970s King Bhumibol Adulyadej launched coffee projects in the north to give communities a cash crop instead of opium poppies. Thailand became a coffee exporter in 1976, and in 2015 the EU granted Doi Tung and Doi Chang coffees PDO status. The sources we read do not say who first brought coffee to Thailand, so no link is drawn.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coffee_production_in_Thailand"
+   ],
+   "emoji": "🏔️",
+   "short_th": "ไทย · โครงการหลวง",
+   "short_en": "Thailand · royal",
+   "geo": {
+    "lat": 20.33,
+    "lon": 99.82,
+    "countries": [
+     "Thailand"
+    ],
+    "place_th": "ดอยตุง เชียงราย",
+    "place_en": "Doi Tung, Chiang Rai"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "ethiopia-kaldi",
+   "to": "yemen-mocha",
+   "th": "กาแฟข้ามทะเลแดงสู่เยเมน (ตามประเพณี)",
+   "en": "Coffee crosses the Red Sea to Yemen (traditional)",
+   "era": "ก่อนศตวรรษที่ 15 ไม่ทราบปีแน่ชัด",
+   "confidence": "traditional",
+   "era_en": "Before the 15th century, date unknown",
+   "mode": "sea",
+   "via": [
+    [
+     14.2,
+     41.6
+    ]
+   ],
+   "how_th": "ไม่พบเอกสารที่ระบุเส้นทางและปีแน่ชัด แหล่งที่เปิดอ่านบอกเพียงว่าหลักฐานดื่มกาแฟที่น่าเชื่อถือเก่าสุดอยู่ในเยเมนกลางศตวรรษที่ 15",
+   "how_en": "No document gives the route or exact year. The sources we read only say the earliest credible evidence of drinking is in Yemen in the mid-15th century."
+  },
+  {
+   "from": "yemen-mocha",
+   "to": "cairo-mamluk",
+   "th": "กาแฟแพร่จากเยเมนสู่อียิปต์",
+   "en": "Coffee spreads from Yemen to Egypt",
+   "era": "ต้นศตวรรษที่ 16",
+   "confidence": "documented",
+   "era_en": "Early 16th century",
+   "mode": "sea",
+   "via": [
+    [
+     16.0,
+     41.2
+    ],
+    [
+     20.0,
+     38.4
+    ],
+    [
+     24.0,
+     36.0
+    ],
+    [
+     27.0,
+     34.6
+    ]
+   ],
+   "how_th": "กาแฟแพร่ผ่านผู้แสวงบุญสู่มักกะฮ์ แล้วไปยังอียิปต์สมัยมัมลุกต้นศตวรรษที่ 16 เส้นสีฟ้าตามทะเลแดงเป็นเส้นทางโดยประมาณ ไม่ใช่หลักฐานของเรือลำใดลำหนึ่ง",
+   "how_en": "Pilgrims to Mecca spread coffee, and in the early 1500s it reached Mamluk Egypt. The blue line along the Red Sea is an approximate route, not evidence of a specific ship."
+  },
+  {
+   "from": "cairo-mamluk",
+   "to": "istanbul-1554",
+   "th": "กาแฟสู่อิสตันบูลผ่านพ่อค้าซีเรีย",
+   "en": "Coffee reaches Istanbul via Syrian merchants",
+   "era": "ปี 1554",
+   "confidence": "documented",
+   "era_en": "1554",
+   "mode": "land",
+   "via": [
+    [
+     33.5,
+     36.3
+    ],
+    [
+     36.2,
+     37.2
+    ]
+   ],
+   "how_th": "พ่อค้าจากอเลปโปและดามัสกัสเปิดร้านกาแฟแห่งแรกในอิสตันบูลปี 1554 จุดผ่านบนเส้นเป็นเมืองต้นทางของพ่อค้า ไม่ใช่เส้นทางเดินทางที่ยืนยัน",
+   "how_en": "Merchants from Aleppo and Damascus opened Istanbul's first coffeehouse in 1554. The via points are the merchants' home cities, not a confirmed travel route."
+  },
+  {
+   "from": "cairo-mamluk",
+   "to": "venice",
+   "th": "กาแฟสู่เวนิสทางทะเลจากอียิปต์",
+   "en": "Coffee reaches Venice by sea from Egypt",
+   "era": "ราวปี 1580",
+   "confidence": "documented",
+   "era_en": "c. 1580",
+   "mode": "sea",
+   "via": [
+    [
+     33.0,
+     28.0
+    ],
+    [
+     36.5,
+     19.0
+    ],
+    [
+     41.5,
+     17.0
+    ],
+    [
+     43.5,
+     14.5
+    ]
+   ],
+   "how_th": "การค้าของเวนิสกับอียิปต์และตะวันออกพากาแฟมาถึงเวนิส เรือในเส้นเป็นเส้นทางโดยประมาณ",
+   "how_en": "Venice's trade with Egypt and the East brought coffee to Venice. The sea line is an approximate route."
+  },
+  {
+   "from": "istanbul-1554",
+   "to": "london-oxford",
+   "th": "พ่อค้าสินค้าตุรกีนำกาแฟสู่อังกฤษ",
+   "en": "A trader in Turkish goods brings coffee to England",
+   "era": "ปี 1650–1652",
+   "confidence": "documented",
+   "era_en": "1650–1652",
+   "mode": "idea",
+   "via": [],
+   "how_th": "Daniel Edwards พ่อค้าสินค้าตุรกีนำเข้ากาแฟเพื่อร้านแรกในลอนดอน เส้นนี้เป็นเส้นแนวคิดเท่านั้น เราไม่พบแหล่งที่ระบุเส้นทางเดินเรือ",
+   "how_en": "Daniel Edwards, a trader in Turkish goods, imported the coffee for London's first coffeehouse. This is an idea line only; we found no source for the shipping route."
+  },
+  {
+   "from": "yemen-mocha",
+   "to": "amsterdam",
+   "th": "ต้นกาแฟจากมอคค่าสู่อัมสเตอร์ดัม",
+   "en": "Coffee bushes from Mocha to Amsterdam",
+   "era": "ปี 1616",
+   "confidence": "documented",
+   "era_en": "1616",
+   "mode": "sea",
+   "via": [
+    [
+     11.5,
+     46.0
+    ],
+    [
+     2.0,
+     55.0
+    ],
+    [
+     -30.0,
+     50.0
+    ],
+    [
+     -37,
+     35
+    ],
+    [
+     -38,
+     20
+    ],
+    [
+     -16,
+     -5
+    ],
+    [
+     0,
+     -12
+    ],
+    [
+     15,
+     -26
+    ],
+    [
+     43,
+     -13
+    ],
+    [
+     46,
+     -6
+    ],
+    [
+     50,
+     -1
+    ],
+    [
+     50.4,
+     0.3
+    ],
+    [
+     51.7,
+     2.3
+    ],
+    [
+     52.4,
+     3.1
+    ]
+   ],
+   "how_th": "Pieter van den Broecke ได้ต้นกาแฟจากมอคค่ากลับอัมสเตอร์ดัมปี 1616 เส้นทางรอบแหลมกู๊ดโฮปเป็นการประมาณ",
+   "how_en": "Pieter van den Broecke obtained bushes at Mocha and took them to Amsterdam in 1616. The route around the Cape of Good Hope is approximate."
+  },
+  {
+   "from": "yemen-mocha",
+   "to": "india-baba-budan",
+   "th": "Baba Budan ลักลอบนำเมล็ดสู่อินเดีย (เรื่องเล่า)",
+   "en": "Baba Budan smuggles beans to India (tradition)",
+   "era": "ต้นศตวรรษที่ 17",
+   "confidence": "traditional",
+   "era_en": "Early 17th century",
+   "mode": "legend",
+   "via": [],
+   "how_th": "เรื่องเล่าตามประเพณี ไม่ใช่เส้นทางที่ยืนยัน",
+   "how_en": "A traditional story, not a confirmed route."
+  },
+  {
+   "from": "india-baba-budan",
+   "to": "java-batavia",
+   "th": "ต้นกล้าจากมาลาบาร์สู่บาตาเวีย (บางแหล่ง)",
+   "en": "Seedlings from Malabar to Batavia (some accounts)",
+   "era": "ปี 1696 และ 1699",
+   "confidence": "disputed",
+   "era_en": "1696 and 1699",
+   "mode": "sea",
+   "via": [
+    [
+     6.0,
+     80.5
+    ],
+    [
+     3.0,
+     88.0
+    ],
+    [
+     -5.5,
+     101.8
+    ],
+    [
+     -7.8,
+     104.0
+    ]
+   ],
+   "how_th": "หน้า Java coffee ใน Wikipedia ว่าผู้ว่าการดัตช์ที่มาลาบาร์ส่งต้นกล้าจากเยเมนไปบาตาเวีย แต่หน้า History of coffee บอกว่า Witsen เร่งให้ได้ต้นกล้าจากมอคค่าโดยตรง สองบันทึกไม่ตรงกัน จึงทำเครื่องหมาย disputed",
+   "how_en": "Wikipedia's Java coffee page says the Dutch governor in Malabar sent seedlings from Yemen to Batavia, while its History of coffee page says Witsen urged getting plants directly from Mocha. The accounts differ, so this edge is disputed."
+  },
+  {
+   "from": "java-batavia",
+   "to": "amsterdam",
+   "th": "กาแฟชวาส่งออกสู่ยุโรป",
+   "en": "Java coffee exported to Europe",
+   "era": "ปี 1711–1717",
+   "confidence": "documented",
+   "era_en": "1711–1717",
+   "mode": "sea",
+   "via": [
+    [
+     -8.0,
+     104.0
+    ],
+    [
+     -12.0,
+     85.0
+    ],
+    [
+     -25.0,
+     60.0
+    ],
+    [
+     -37,
+     35
+    ],
+    [
+     -38,
+     20
+    ],
+    [
+     -16,
+     -5
+    ],
+    [
+     0,
+     -12
+    ],
+    [
+     15,
+     -26
+    ],
+    [
+     43,
+     -13
+    ],
+    [
+     46,
+     -6
+    ],
+    [
+     50,
+     -1
+    ],
+    [
+     50.4,
+     0.3
+    ],
+    [
+     51.7,
+     2.3
+    ],
+    [
+     52.4,
+     3.1
+    ]
+   ],
+   "how_th": "VOC ส่งกาแฟชวาไปยุโรปครั้งแรกปี 1711 และ 2,000 ปอนด์ปี 1717 เส้นทางเรือเป็นการประมาณ",
+   "how_en": "The VOC shipped the first Java coffee to Europe in 1711 and 2,000 pounds in 1717. The sea route is approximate."
+  },
+  {
+   "from": "amsterdam",
+   "to": "paris-jardin",
+   "th": "ต้นกาแฟเป็นของขวัญในการเจรจา Utrecht",
+   "en": "A coffee plant presented during the Utrecht negotiations",
+   "era": "ราวปี 1713",
+   "confidence": "documented",
+   "era_en": "c. 1713",
+   "mode": "land",
+   "via": [
+    [
+     51.2,
+     4.4
+    ],
+    [
+     50.6,
+     3.1
+    ]
+   ],
+   "how_th": "ผู้แทนชาวดัตช์มอบต้นกาแฟแก่ฝรั่งเศส ปีที่แน่นอนไม่ได้ระบุในแหล่งที่เปิดอ่าน (สนธิสัญญา Utrecht ลงนามปี 1713) เส้นบกเป็นการประมาณ",
+   "how_en": "Dutch representatives presented the plant to the French. The exact year is not stated in the source we read (the Treaty of Utrecht dates from 1713). The land line is approximate."
+  },
+  {
+   "from": "paris-jardin",
+   "to": "martinique-declieu",
+   "th": "de Clieu นำกิ่งตอนข้ามแอตแลนติก",
+   "en": "De Clieu carries cuttings across the Atlantic",
+   "era": "ปี 1720",
+   "confidence": "disputed",
+   "era_en": "1720",
+   "mode": "sea",
+   "via": [
+    [
+     50.0,
+     -1.0
+    ],
+    [
+     48.5,
+     -6.0
+    ],
+    [
+     44.0,
+     -14.0
+    ],
+    [
+     33.0,
+     -30.0
+    ],
+    [
+     25.0,
+     -45.0
+    ],
+    [
+     17.0,
+     -58.0
+    ]
+   ],
+   "how_th": "ปี 1720 เป็นข้อเท็จจริงที่ Wikipedia ให้ไว้ แต่เกร็ดระหว่างเดินทาง (แบ่งน้ำ ถูกชาวดัตช์ขัดขวาง) ไม่มีหลักฐานยืนยัน เส้นทางเรือเป็นการประมาณ",
+   "how_en": "The 1720 date is given by Wikipedia, but the anecdotes about the voyage (shared water, a Dutchman) are unverified. The sea route is approximate."
+  },
+  {
+   "from": "java-batavia",
+   "to": "brazil-palheta",
+   "th": "สายพันธุ์ต้นกาแฟบราซิลสืบจากชวาในทางพันธุกรรม",
+   "en": "Brazilian coffee descends genetically from Java",
+   "era": "ปี 1727",
+   "confidence": "disputed",
+   "era_en": "1727",
+   "mode": "idea",
+   "via": [],
+   "how_th": "Wikipedia ว่าเมล็ดที่ Palheta ลักลอบนำเข้าสืบเชื้อสายจากต้นที่นำจากเยเมนไปบาตาเวีย โดยผ่านเฟรนช์เกียนา เส้นนี้แสดงสายพันธุ์ ไม่ใช่เส้นทางเรือ และเราไม่พบแหล่งที่อธิบายทุกช่วง",
+   "how_en": "Wikipedia says the seeds Palheta smuggled descend from plants taken from Yemen to Batavia, via French Guiana. This line shows lineage, not a ship route, and we found no source covering every step."
+  },
+  {
+   "from": "paris-jardin",
+   "to": "vietnam-french",
+   "th": "มิชชันนารีฝรั่งเศสนำกาแฟสู่เวียดนาม (เชื่อกัน)",
+   "en": "French missionaries bring coffee to Vietnam (believed)",
+   "era": "ปี 1857",
+   "confidence": "disputed",
+   "era_en": "1857",
+   "mode": "idea",
+   "via": [],
+   "how_th": "Wikipedia ใช้คำว่า 'เชื่อกันว่า' ไม่ได้ระบุต้นทางของต้นกล้า เส้นนี้เป็นเส้นแนวคิดเท่านั้น",
+   "how_en": "Wikipedia says 'it is believed' and does not name the source of the plants. This is an idea line only."
+  }
+ ],
+ "regions": [
+  {
+   "id": "horn-arabia",
+   "th": "เอธิโอเปียและอาหรับ",
+   "en": "Ethiopia and Arabia",
+   "cont_th": "แอฟริกา / เอเชียตะวันตก",
+   "cont_en": "Africa / West Asia",
+   "nodes": [
+    "ethiopia-kaldi",
+    "yemen-mocha"
+   ]
+  },
+  {
+   "id": "ottoman-world",
+   "th": "โลกออตโตมัน",
+   "en": "Ottoman world",
+   "cont_th": "แอฟริกาเหนือ / เอเชียตะวันตก",
+   "cont_en": "North Africa / West Asia",
+   "nodes": [
+    "cairo-mamluk",
+    "istanbul-1554"
+   ]
+  },
+  {
+   "id": "europe",
+   "th": "ยุโรป",
+   "en": "Europe",
+   "cont_th": "ยุโรป",
+   "cont_en": "Europe",
+   "nodes": [
+    "venice",
+    "london-oxford",
+    "amsterdam",
+    "paris-jardin"
+   ]
+  },
+  {
+   "id": "colonial-asia",
+   "th": "เอเชียยุคอาณานิคม",
+   "en": "Colonial Asia",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "india-baba-budan",
+    "java-batavia"
+   ]
+  },
+  {
+   "id": "americas",
+   "th": "อเมริกา",
+   "en": "The Americas",
+   "cont_th": "อเมริกา",
+   "cont_en": "Americas",
+   "nodes": [
+    "martinique-declieu",
+    "brazil-palheta"
+   ]
+  },
+  {
+   "id": "se-asia",
+   "th": "เอเชียตะวันออกเฉียงใต้แผ่นดินใหญ่",
+   "en": "Mainland Southeast Asia",
+   "cont_th": "เอเชีย",
+   "cont_en": "Asia",
+   "nodes": [
+    "vietnam-french",
+    "thailand-royal"
+   ]
+  }
+ ]
+}
